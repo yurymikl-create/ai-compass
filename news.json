@@ -1,12 +1,20 @@
 {
-  "last_updated": "2026-11-28 15:32",
+  "last_updated": "2026-11-28 23:41",
   "news": [
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 304,
+      "score": 884,
+      "category": "model"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "date": "2026-11-28",
+      "score": 557,
       "category": "model"
     },
     {
@@ -14,7 +22,15 @@
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 84,
+      "score": 247,
+      "category": "model"
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "date": "2026-11-28",
+      "score": 91,
       "category": "model"
     },
     {
@@ -37,7 +53,7 @@
       "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 507,
+      "score": 593,
       "category": "model"
     },
     {
@@ -45,7 +61,7 @@
       "url": "https://neuralnetworksanddeeplearning.com/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 614,
+      "score": 657,
       "category": "model"
     },
     {
@@ -53,7 +69,7 @@
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 743,
+      "score": 783,
       "category": "model"
     },
     {
@@ -61,15 +77,7 @@
       "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 204,
-      "category": "model"
-    },
-    {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 84,
+      "score": 210,
       "category": "model"
     },
     {
@@ -77,26 +85,31 @@
       "url": "https://construct22.com/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 722,
+      "score": 729,
       "category": "model"
     },
     {
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 115,
-      "category": "model"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "date": "2026-11-26",
-      "source": "Hugging Face",
+      "score": 86,
       "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "Лаборатории ИИ скрывают сенсационные открытия, которые могут вызвать глобальный хаос - СМИ",
+      "url": "https://belta.by/world/view/laboratorii-ii-skryvajut-sensatsionnye-otkrytija-kotorye-mogut-vyzvat-globalnyj-haos-smi-813119-2026/",
+      "date": "2026-11-28",
+      "source": "БелТА"
+    },
+    {
+      "title": "Промышленная робототехника и поставки оборудования. Губернатор Челябинской области о сотрудничестве с Беларусью",
+      "url": "https://belta.by/economics/view/promyshlennaja-robototehnika-i-postavki-oborudovanija-gubernator-cheljabinskoj-oblasti-o-813114-2026/",
+      "date": "2026-11-28",
+      "source": "БелТА"
+    },
     {
       "title": "Обмен опытом и модернизация промышленности. Селиверстов посетил челябинский Завод роботов и обсудил сотрудничество",
       "url": "https://belta.by/economics/view/obmen-opytom-i-modernizatsija-promyshlennosti-seliverstov-posetil-cheljabinskij-zavod-robotov-i-813000-2026/",
@@ -143,18 +156,6 @@
       "title": "Верификация и защита информации, обработка научно-технических данных: какие задачи стоят перед учеными в эпоху развития ИИ",
       "url": "https://belta.by/society/view/verifikatsija-i-zaschita-informatsii-obrabotka-nauchno-tehnicheskih-dannyh-kakie-zadachi-stojat-pered-811730-2026/",
       "date": "2026-11-19",
-      "source": "БелТА"
-    },
-    {
-      "title": "ИИ требует осмысления и с духовно-нравственной точки зрения - митрополит Вениамин",
-      "url": "https://belta.by/society/view/ii-trebuet-osmyslenija-i-s-duhovno-nravstvennoj-tochki-zrenija-mitropolit-veniamin-811489-2026/",
-      "date": "2026-11-18",
-      "source": "БелТА"
-    },
-    {
-      "title": "В США полиция задержала подростков по сигналу ИИ, который принял пачку чипсов за пистолет",
-      "url": "https://belta.by/world/view/v-ssha-politsija-zaderzhala-podrostkov-po-signalu-ii-kotoryj-prinjal-pachku-chipsov-za-pistolet-811434-2026/",
-      "date": "2026-11-18",
       "source": "БелТА"
     }
   ]
