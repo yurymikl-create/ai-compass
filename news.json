@@ -1,12 +1,28 @@
 {
-  "last_updated": "2026-11-28 23:41",
+  "last_updated": "2026-11-29 15:34",
   "news": [
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 884,
+      "date": "2026-11-29",
+      "score": 220,
+      "category": "model"
+    },
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "score": 59,
+      "category": "model"
+    },
+    {
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "score": 49,
       "category": "model"
     },
     {
@@ -14,15 +30,15 @@
       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 557,
+      "score": 947,
       "category": "model"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 247,
+      "score": 972,
       "category": "model"
     },
     {
@@ -30,7 +46,15 @@
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 91,
+      "score": 135,
+      "category": "model"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "date": "2026-11-28",
+      "score": 314,
       "category": "model"
     },
     {
@@ -53,15 +77,7 @@
       "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 593,
-      "category": "model"
-    },
-    {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 657,
+      "score": 617,
       "category": "model"
     },
     {
@@ -69,7 +85,7 @@
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 783,
+      "score": 808,
       "category": "model"
     },
     {
@@ -77,23 +93,7 @@
       "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 210,
-      "category": "model"
-    },
-    {
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 729,
-      "category": "model"
-    },
-    {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 86,
+      "score": 213,
       "category": "model"
     }
   ],
