@@ -409,6 +409,17 @@ async function prepChecks() {
     var mdm = window.buildPrepMd(resm);
     ok(g, 'mask option strips sensitive values', mdm.indexOf('ivan@example.by') === -1, 'no email left in output');
     document.getElementById('prep-mask').checked = false;
+
+    // zip flattening
+    var zbytes = window.buildDocxBytes('Архивный текст из zip с ivan@example.by');
+    window.LOADED_FILES = [new File([zbytes], 'pack.zip', { type: 'application/zip' })];
+    var zres = await window.prepBuild();
+    ok(g, 'zip entries flattened into chunks', !!zres && zres.chunks.some(function (c) { return /pack\.zip\//.test(c.source); }), zres ? zres.chunks.length + ' chunks' : 'null');
+    document.getElementById('prep-mask').checked = true;
+    var zresm = await window.prepBuild();
+    var zmd = window.buildPrepMd(zresm);
+    ok(g, 'zip contents masked when option on', zmd.indexOf('ivan@example.by') === -1, 'no email in zip output');
+    document.getElementById('prep-mask').checked = false;
 }
 
 document.addEventListener('DOMContentLoaded', async function () {

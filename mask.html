@@ -234,7 +234,7 @@
         </div>
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">1. Файлы</span><span class="lang-en">1. Files</span></h2>
-            <p class="hint"><span class="lang-ru" style="display: none;">Берутся уже загруженные файлы (общие для всех вкладок). Поддерживаются текстовые и .docx. Картинки/бинарные/.zip отмечаются в манифесте как пропущенные.</span><span class="lang-en">Uses the already-loaded files (shared across tabs). Text files and .docx are supported. Images/binary/.zip are noted as skipped in the manifest.</span></p>
+            <p class="hint"><span class="lang-ru" style="display: none;">Берутся уже загруженные файлы (общие для всех вкладок). Поддерживаются текстовые, .docx и .zip (из архива берутся текстовые записи). Картинки и прочие бинарные отмечаются в манифесте как пропущенные.</span><span class="lang-en">Uses the already-loaded files (shared across tabs). Text files, .docx and .zip (its text entries) are supported. Images and other binary files are noted as skipped in the manifest.</span></p>
         </div>
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">2. Параметры</span><span class="lang-en">2. Settings</span></h2>
@@ -1294,6 +1294,35 @@ function prepMaskText(text) {
     accepted.forEach(function (m) { var del = (m.reversible === false || m.strategy === 'delete'); out += text.slice(pos, m.start) + (del ? '[REDACTED]' : '[' + m.token + ']'); pos = m.end; });
     return out + text.slice(pos);
 }
+async function readZipTexts(file) {
+    var b = new Uint8Array(await file.arrayBuffer());
+    var eocd = findEOCD(b); if (eocd < 0) return { entries: [], skipped: [] };
+    var count = u16(b, eocd + 10), off = u32(b, eocd + 16);
+    var entries = [], skipped = [], maxRead = 300;
+    var processed = 0;
+    for (var n = 0; n < count; n++) {
+        if (u32(b, off) !== 0x02014b50) break;
+        var method = u16(b, off + 10), csize = u32(b, off + 20), usz = u32(b, off + 24);
+        var nameLen = u16(b, off + 28), extraLen = u16(b, off + 30), commentLen = u16(b, off + 32), localOff = u32(b, off + 42);
+        var name = ''; for (var i = 0; i < nameLen; i++) name += String.fromCharCode(b[off + 46 + i]);
+        var isDir = name && name.charAt(name.length - 1) === '/';
+        if (!isDir && (costIsText(name) || costIsCode(name))) {
+            processed++;
+            if (processed <= maxRead && usz < 2 * 1024 * 1024) {
+                var lnameLen = u16(b, localOff + 26), lextraLen = u16(b, localOff + 28);
+                var dataStart = localOff + 30 + lnameLen + lextraLen;
+                var data = b.slice(dataStart, dataStart + csize);
+                var txt = null;
+                if (method === 0) txt = new TextDecoder().decode(data);
+                else if (method === 8) { try { txt = await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text(); } catch (e) { txt = null; } }
+                if (txt != null && txt.trim()) entries.push({ name: name, text: txt });
+                else skipped.push(name + ': ' + t('не прочитан', 'not read'));
+            } else skipped.push(name + ': ' + t('пропущен (размер/лимит)', 'skipped (size/limit)'));
+        } else if (!isDir) skipped.push(name + ': ' + t('нетекст', 'non-text'));
+        off += 46 + nameLen + extraLen + commentLen;
+    }
+    return { entries: entries, skipped: skipped };
+}
 async function prepBuild() {
     var files = LOADED_FILES || [];
     if (!files.length) return null;
@@ -1303,7 +1332,21 @@ async function prepBuild() {
     var maxTotal = Number(document.getElementById('prep-maxtotal').value) || 0;
     var chunks = [], skipped = [], perFile = [], totalTokens = 0, gid = 1;
     for (var fi = 0; fi < files.length; fi++) {
-        var f = files[fi], lower = (f.name || '').toLowerCase(), txt = null;
+        var f = files[fi], lower = (f.name || '').toLowerCase();
+        if (lower.endsWith('.zip')) {
+            var z = await readZipTexts(f);
+            if (z.skipped.length) z.skipped.forEach(function (s) { skipped.push(f.name + '/' + s); });
+            if (!z.entries.length) { skipped.push(f.name + ': ' + t('нет текстовых записей', 'no text entries')); continue; }
+            for (var zi = 0; zi < z.entries.length; zi++) {
+                var tzi = z.entries[zi].text; if (mask) tzi = prepMaskText(tzi);
+                var src = f.name + '/' + z.entries[zi].name;
+                var pzi = chunkText(tzi, budget, overlap);
+                perFile.push({ name: src, pieces: pzi.length, tokens: costTokensText(tzi, costIsCode(src)) });
+                pzi.forEach(function (p) { var pc = costTokensText(p, false); totalTokens += pc; chunks.push({ id: gid, source: src, tokens: pc, preview: p.replace(/\s+/g, ' ').slice(0, 80), content: p }); gid++; });
+            }
+            continue;
+        }
+        var txt = null;
         if (lower.endsWith('.docx')) { try { txt = await readDocx(f); } catch (e) { txt = null; } }
         else if (costIsText(lower) || costIsCode(lower)) { try { txt = await f.text(); } catch (e) { txt = null; } }
         else { skipped.push(f.name + ': ' + t('не текстовый (пропущен)', 'not text (skipped)')); continue; }
