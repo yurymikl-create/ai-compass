@@ -80,6 +80,11 @@
         <button class="mode-btn" id="tab-cost" onclick="showMode('cost')"><span class="lang-ru" style="display: none;">💸 Оценка стоимости ИИ</span><span class="lang-en">💸 AI cost estimate</span></button>
     </div>
 
+    <div id="loaded-banner" class="banner" style="display:none; background:#eff6ff; border:1px solid #bfdbfe; color:#1e40af;">
+        <span class="lang-ru" style="display: none;">📎 Файл: <b class="loaded-name"></b>. Он общий для всех вкладок — переключайтесь и запускайте (проверить / маскировать / оценить стоимость) без повторной загрузки.</span>
+        <span class="lang-en">📎 File: <b class="loaded-name"></b>. Shared across tabs — switch and run (check / mask / cost) without re-uploading.</span>
+    </div>
+
     <section id="mode-mask">
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">1. Исходный текст</span><span class="lang-en">1. Original text</span></h2>
@@ -315,6 +320,8 @@ var DISABLED = {};
 var IMPORTED = {};
 var MAX_CHIPS = 150;
 var MAX_ROWS = 300;
+var CURRENT_MODE = 'mask';
+var LOADED_FILES = [];
 
 function t(ru, en) { return LANG === 'ru' ? ru : en; }
 
@@ -343,7 +350,13 @@ function showMode(mode) {
     document.getElementById('tab-mask').classList.toggle('active', mode === 'mask');
     document.getElementById('tab-check').classList.toggle('active', mode === 'check');
     document.getElementById('tab-cost').classList.toggle('active', mode === 'cost');
+    CURRENT_MODE = mode;
     if (mode === 'cost') { switchLang(LANG); }
+    if (LOADED_FILES.length) {
+        if (mode === 'cost') costRun();
+        else if (mode === 'check') runCheck();
+        else reindex();
+    }
 }
 
 function esc(s) {
@@ -964,8 +977,8 @@ function bindDrop(taId) {
     ta.addEventListener('drop', function (e) {
         e.preventDefault();
         ta.style.borderColor = '';
-        var file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
-        if (file) loadFile(file, ta);
+        var file = e.dataTransfer && e.dataTransfer.files;
+        if (file && file.length) onFilesPicked(file);
     });
 }
 
@@ -1098,10 +1111,12 @@ function costZip(file) {
 
 var LAST_IN = 0;
 async function costRun() {
-    var files = null;
-    var fi = document.getElementById('cost-files');
-    if (fi && fi.files && fi.files.length) files = fi.files;
-    else { var fo = document.getElementById('cost-folder'); if (fo && fo.files && fo.files.length) files = fo.files; }
+    var files = LOADED_FILES && LOADED_FILES.length ? LOADED_FILES : null;
+    if (!files) {
+        var fi = document.getElementById('cost-files');
+        if (fi && fi.files && fi.files.length) files = fi.files;
+        else { var fo = document.getElementById('cost-folder'); if (fo && fo.files && fo.files.length) files = fo.files; }
+    }
     var selBox = document.getElementById('cost-selected');
     if (!files || !files.length) { if (selBox) selBox.textContent = t('Сначала выберите файл/папку/zip.', 'Pick a file/folder/zip first.'); return; }
     var arr = Array.prototype.slice.call(files);
@@ -1150,14 +1165,48 @@ function renderCostView() {
 function costInit() {
     var sel = document.getElementById('cost-model'); if (!sel) return;
     COST_MODELS.forEach(function (m) { var o = document.createElement('option'); o.value = m.id; o.textContent = m.label; sel.appendChild(o); });
-    var cf = document.getElementById('cost-files'); if (cf) cf.addEventListener('change', costRun);
-    var cfo = document.getElementById('cost-folder'); if (cfo) cfo.addEventListener('change', costRun);
+    var cf = document.getElementById('cost-files'); if (cf) cf.addEventListener('change', function () { onFilesPicked(cf.files); });
+    var cfo = document.getElementById('cost-folder'); if (cfo) cfo.addEventListener('change', function () { onFilesPicked(cfo.files); });
     ['cost-model', 'cost-out', 'cost-rate'].forEach(function (id) { var el = document.getElementById(id); if (el) el.addEventListener('change', function () { if (LAST_IN) renderCostView(); }); });
 }
 
+function loadedText(file) {
+    var lower = (file.name || '').toLowerCase();
+    if (lower.endsWith('.docx')) {
+        try { return readDocx(file); } catch (e) { return null; }
+    }
+    if (lower.endsWith('.zip')) return null;
+    try { return file.text(); } catch (e) { return null; }
+}
+
+async function adoptLoadedFiles(files) {
+    var arr = Array.prototype.slice.call(files || []);
+    LOADED_FILES = arr;
+    var name = arr.length ? (arr.length === 1 ? arr[0].name : arr.length + ' ' + t('файлов', 'files')) : '';
+    var banner = document.getElementById('loaded-banner');
+    if (banner) { var nm = banner.querySelector('.loaded-name'); if (nm) nm.textContent = name; }
+    var primary = arr.filter(function (f) { return !/\.zip$/i.test(f.name); })[0] || arr[0];
+    var txt = primary ? await loadedText(primary) : null;
+    var mi = document.getElementById('mask-input');
+    var ci = document.getElementById('check-input');
+    if (mi) mi.value = txt || '';
+    if (ci) ci.value = txt || '';
+    reindex();
+}
+
+async function onFilesPicked(files) {
+    var arr = Array.prototype.slice.call(files || []);
+    if (!arr.length) return;
+    ['mask-file', 'check-file', 'cost-files', 'cost-folder'].forEach(function (id) { var el = document.getElementById(id); if (el) el.value = ''; });
+    await adoptLoadedFiles(arr);
+    if (CURRENT_MODE === 'cost') costRun();
+    else if (CURRENT_MODE === 'check') runCheck();
+    else reindex();
+}
+
 document.addEventListener('DOMContentLoaded', function () {
-    bindFileInput('check-file', 'check-input');
-    bindFileInput('mask-file', 'mask-input');
+    var mf = document.getElementById('mask-file'); if (mf) mf.addEventListener('change', function () { onFilesPicked(mf.files); });
+    var cf0 = document.getElementById('check-file'); if (cf0) cf0.addEventListener('change', function () { onFilesPicked(cf0.files); });
     bindDrop('check-input');
     bindDrop('mask-input');
     var kf = document.getElementById('key-file');

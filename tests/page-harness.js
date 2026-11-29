@@ -363,6 +363,17 @@
     document.getElementById('cost-out').value = '1000';
     window.renderCostView();
     ok(g, 'cost shows dollar amounts', tbl.textContent.indexOf('$') !== -1, 'dollar amounts shown');
+
+    // Общий файл: загрузка один раз доступна во всех вкладках
+    window.LOADED_FILES = [new File(['Shared text ivan@example.by 200 BYN'], 's.txt', { type: 'text/plain' })];
+    await window.adoptLoadedFiles(window.LOADED_FILES);
+    ok(g, 'shared file fills mask and check panels',
+      document.getElementById('mask-input').value.indexOf('Shared text') !== -1 &&
+      document.getElementById('check-input').value.indexOf('Shared text') !== -1, 'mask+check filled');
+    var bn = document.querySelector('#loaded-banner .loaded-name');
+    ok(g, 'shared file shown in the banner', !!bn && bn.textContent === 's.txt', bn ? bn.textContent : 'none');
+    window.runCheck();
+    ok(g, 'shared file drives the check report', /🔴|🟠/.test(document.getElementById('check-report').textContent), 'check ran from shared file');
 }
 
 document.addEventListener('DOMContentLoaded', async function () {
