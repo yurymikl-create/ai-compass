@@ -77,6 +77,7 @@
     <div class="modes">
         <button class="mode-btn active" id="tab-mask" onclick="showMode('mask')"><span class="lang-ru" style="display: none;">🎭 Маскировать</span><span class="lang-en">🎭 Mask</span></button>
         <button class="mode-btn" id="tab-check" onclick="showMode('check')"><span class="lang-ru" style="display: none;">🔍 Проверить документ</span><span class="lang-en">🔍 Check a document</span></button>
+        <button class="mode-btn" id="tab-cost" onclick="showMode('cost')"><span class="lang-ru" style="display: none;">💸 Оценка стоимости ИИ</span><span class="lang-en">💸 AI cost estimate</span></button>
     </div>
 
     <section id="mode-mask">
@@ -110,7 +111,7 @@
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">3. Найдено</span><span class="lang-en">3. Found</span></h2>
             <div class="found" id="found-list"><span class="hint">…</span></div>
-            <p class="hint"><span class="lang-ru" style="display: none;">Кликните по метке, чтобы исключить или вернуть её.</span><span class="lang-en">Click a token to exclude or restore it.</span></p>
+            <p class="hint"><span class="lang-ru" style="display: none;">Кликните по метке, чтобы исключить или вернуть её. 🔒 — обратимо (вернётся при демаскировании), 🚫 — необратимо (удаляется, не хранится в ключе).</span><span class="lang-en">Click a token to exclude or restore it. 🔒 — reversible (restored on unmask), 🚫 — irreversible (removed, never stored in the key).</span></p>
         </div>
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">4. Маскированный текст (для ИИ)</span><span class="lang-en">4. Masked text (for the AI)</span></h2>
@@ -119,6 +120,10 @@
                 <button class="act" onclick="copyText('mask-output', 'copy-msg1')"><span class="lang-ru" style="display: none;">Скопировать</span><span class="lang-en">Copy</span></button>
                 <button class="ghost" onclick="downloadResult('mask-output','txt','masked')">💾 .txt</button>
                 <button class="ghost" onclick="downloadResult('mask-output','docx','masked')">💾 .docx</button>
+                <select id="redact-style" onchange="setRedact(this.value)" title="strategy for irreversible (reversible=нет) entities">
+                    <option value="redact"><span class="lang-ru" style="display: none;">🚫 Необратимые: ████</span><span class="lang-en">🚫 Irreversible: redact</span></option>
+                    <option value="delete"><span class="lang-ru" style="display: none;">🚫 Необратимые: удалить</span><span class="lang-en">🚫 Irreversible: delete</span></option>
+                </select>
                 <button class="ghost" onclick="putIntoUnmask()"><span class="lang-ru" style="display: none;">➡️ В поле «Ответ ИИ»</span><span class="lang-en">➡️ Into "AI reply"</span></button>
                 <span class="hint" id="copy-msg1"></span>
             </div>
@@ -178,18 +183,58 @@
             <div id="check-report"><p class="hint">…</p></div>
         </div>
     </section>
+    <section id="mode-cost" class="hidden">
+        <div class="banner" style="background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;">
+            <span class="lang-ru" style="display: none;">Это <strong>не плата</strong> за наш инструмент, тестирование или маскирование. Вкладка бесплатная и работает локально в вашем браузере: она лишь примерно прикидывает, сколько стоил бы разбор (индексация/загрузка) ваших файлов в выбранной ИИ-модели по тарифу за токены. Ничего никуда не отправляется.</span>
+            <span class="lang-en">This is <strong>not a fee</strong> for our tool, for testing or for masking. It is free and runs locally in your browser: it only roughly estimates what processing (indexing/uploading) your files in a chosen AI model would cost under per-token pricing. Nothing is sent anywhere.</span>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">1. Файлы / папка / zip</span><span class="lang-en">1. Files / folder / zip</span></h2>
+            <div class="row">
+                <input type="file" id="cost-files" multiple>
+                <input type="file" id="cost-folder" multiple webkitdirectory>
+                <button class="act" onclick="costRun()"><span class="lang-ru" style="display: none;">Оценить</span><span class="lang-en">Estimate</span></button>
+                <span class="hint" id="cost-selected"></span>
+            </div>
+            <p class="hint"><span class="lang-ru" style="display: none;">Выберите один или несколько файлов, или целую папку. Поддерживаются текстовые файлы, .docx (считывается текст) и .zip (оценивается по содержимому архива). Всё обрабатывается локально в браузере.</span><span class="lang-en">Pick one or several files, or a whole folder. Text files, .docx (its text is read) and .zip (estimated from the archive) are supported. Everything is processed locally in your browser.</span></p>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">2. Модель и допущения</span><span class="lang-en">2. Model and assumptions</span></h2>
+            <div class="row">
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Модель</span><span class="lang-en">Model</span>
+                    <select id="cost-model">
+                        <option value="all"><span class="lang-ru" style="display:none;">Все модели реестра</span><span class="lang-en">All registry models</span></option>
+                    </select>
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Токенов ответа (выход)</span><span class="lang-en">Output tokens</span>
+                    <input type="number" id="cost-out" value="0" min="0" step="1000" style="width:110px">
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">USD→BYN курс (опц.)</span><span class="lang-en">USD→BYN rate (opt.)</span>
+                    <input type="number" id="cost-rate" value="0" min="0" step="0.01" style="width:90px">
+                </label>
+            </div>
+            <p class="hint" id="cost-assumptions"><span class="lang-ru" style="display: none;">Оценка токенов приблизительна (≈ символ/4). Цены — API-тариф OpenRouter за 1M токенов (USD), не стоимость подписки и не оплата нашего сайта.</span><span class="lang-en">Token estimate is rough (≈ chars/4). Prices are per-1M-token OpenRouter API rates (USD), not subscription costs and not a site charge.</span></p>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">3. Оценка</span><span class="lang-en">3. Estimate</span></h2>
+            <div id="cost-summary"><p class="hint">…</p></div>
+            <div id="cost-table"></div>
+        </div>
+    </section>
     <details>
         <summary><span class="lang-ru" style="display: none;">Как это работает</span><span class="lang-en">How it works</span></summary>
         <ol class="lang-ru" style="display: none;">
             <li>Вы вставляете текст в поле «Исходный текст». Он остаётся в вашем браузере.</li>
-            <li>Сайт находит чувствительные данные (e-mail, телефоны, карты, IBAN, паспорта, суммы, ключи) и заменяет их метками: <code>[EMAIL_1]</code>, <code>[PHONE_1]</code>, <code>[AMOUNT_1]</code>.</li>
+            <li>Сайт находит чувствительные данные (e-mail, телефоны, ФИО, карты, IBAN, паспорта, суммы, ключи, адреса, УНП, номера договоров и др.) и заменяет их метками: <code>[EMAIL_1]</code>, <code>[PHONE_1]</code>, <code>[AMOUNT_1]</code>.</li>
+            <li>Критичные и «специальные» данные (карты, гео, диагнозы и т.п.) восстанавливать нельзя — они удаляются и не попадают в ключ.</li>
             <li>Вы копируете <strong>маскированный текст</strong> и вставляете его в любой ИИ-чат. ИИ видит только метки.</li>
             <li>Ответ ИИ вы вставляете в поле «Ответ ИИ» — сайт возвращает метки обратно в исходные значения.</li>
             <li>Копируете готовый ответ.</li>
         </ol>
         <ol class="lang-en">
             <li>Paste your text into "Original text". It stays in your browser.</li>
-            <li>The page finds sensitive data (emails, phones, cards, IBANs, passports, amounts, keys) and replaces it with tokens: <code>[EMAIL_1]</code>, <code>[PHONE_1]</code>, <code>[AMOUNT_1]</code>.</li>
+            <li>The page finds sensitive data (emails, phones, names, cards, IBANs, passports, amounts, keys, addresses, UNP, contract numbers etc.) and replaces it with tokens: <code>[EMAIL_1]</code>, <code>[PHONE_1]</code>, <code>[AMOUNT_1]</code>.</li>
+            <li>Critical and "special" data (cards, geo, diagnoses etc.) cannot be restored — it is removed and never goes into the key.</li>
             <li>Copy the <strong>masked text</strong> into any AI chat. The AI sees only tokens.</li>
             <li>Paste the AI reply into "AI reply" — the page swaps tokens back to the real values.</li>
             <li>Copy the result.</li>
@@ -294,8 +339,11 @@ function switchLang(lang) {
 function showMode(mode) {
     document.getElementById('mode-mask').classList.toggle('hidden', mode !== 'mask');
     document.getElementById('mode-check').classList.toggle('hidden', mode !== 'check');
+    document.getElementById('mode-cost').classList.toggle('hidden', mode !== 'cost');
     document.getElementById('tab-mask').classList.toggle('active', mode === 'mask');
     document.getElementById('tab-check').classList.toggle('active', mode === 'check');
+    document.getElementById('tab-cost').classList.toggle('active', mode === 'cost');
+    if (mode === 'cost') { switchLang(LANG); }
 }
 
 function esc(s) {
@@ -317,6 +365,25 @@ function luhn(num) {
     return sum % 10 === 0;
 }
 
+var CATEGORY_LBL = { id: 'Идентификация', contact: 'Контакты', digital: 'Цифровые', bio: 'Биометрия', org: 'Организации', fin: 'Финансы', hr: 'Кадры', special: 'Специальные', other: 'Прочее' };
+var RISK_W = { critical: 3, high: 2, medium: 1, low: 1 };
+var CONTEXT_WINDOW = 42;
+// Нормализация ФИО к основе, чтобы «Иванова» и «Иванову» давали один токен.
+function normalizePerson(v) {
+    return String(v).replace(/[а-яё]+(ович|евич)$/i, '').replace(/[а-яё]+(овна|евна|ична)$/i, '').trim();
+}
+function validIBAN(s) {
+    var t = String(s).replace(/\s/g, '').toUpperCase();
+    if (t.length < 15 || t.length > 34) return false;
+    var r = t.slice(4) + t.slice(0, 4), num = '';
+    for (var i = 0; i < r.length; i++) {
+        var c = r.charCodeAt(i);
+        num += (c >= 65 && c <= 90) ? (c - 55) : r[i];
+    }
+    var rem = 0;
+    for (var j = 0; j < num.length; j++) rem = (rem * 10 + Number(num[j])) % 97;
+    return rem === 1;
+}
 var DETECTORS = [
     { id: 'email', label: 'EMAIL', re: /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g },
     { id: 'url', label: 'URL', re: /https?:\/\/[^\s<>"')\]]+/g },
@@ -331,10 +398,52 @@ var DETECTORS = [
     { id: 'amount', label: 'AMOUNT', re: /(?:\d{1,3}(?:[ \u00A0]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)\s?(?:BYN|USD|EUR|RUB|GBP|руб\.?|₽|\$|€|£)/gi }
 ];
 
-var PRIORITY = { manual: 100, card: 20, iban: 19, key: 19, crypto: 19, email: 18, url: 17, ip: 16, phone: 15, passport: 14, dob: 13, amount: 12 };
-var HIGH = ['card', 'iban', 'passport', 'key', 'crypto', 'email', 'phone'];
-var MED = ['dob', 'amount'];
+/* Дополнительные сущности каталога РБ (Presidio-подход: кастомные распознаватели). */
+DETECTORS.push(
+    { id: 'person', label: 'PERSON', cat: 'id', risk: 'high', reversible: true, normalize: normalizePerson, re: /(?:[А-ЯЁ][а-яё]+(?:\s+[А-ЯЁ][а-яё]+)?\s+[А-ЯЁ][а-яё]+(?:ович|евич|овна|евна|ична)|[А-ЯЁ][а-яё]+\s+[А-ЯЁ]\.[А-ЯЁ]\.)/g },
+    { id: 'personal_id', label: 'PERSONAL_ID', cat: 'id', risk: 'critical', reversible: true, re: /\b\d{7}[A-Z]\d{3}[A-Z]{2}\d\b/g },
+    { id: 'address', label: 'ADDRESS', cat: 'id', risk: 'high', reversible: true, re: /(?:г\.|ул\.|пр-т|просп\.|д\.|кв\.|корп\.|р-н|обл\.)[^,\n;]{2,80}/gi },
+    { id: 'messenger', label: 'HANDLE', cat: 'contact', risk: 'high', reversible: true, re: /(?:@[A-Za-z0-9_]{4,32}|(?:t\.me|vk\.com|instagram\.com)\/\S+)/g },
+    { id: 'geo', label: 'GEO', cat: 'digital', risk: 'medium', reversible: false, strategy: 'delete', re: /-?\d{1,3}\.\d{3,}\s*,\s*-?\d{1,3}\.\d{3,}/g },
+    { id: 'unp', label: 'UNP', cat: 'org', risk: 'medium', reversible: true, require: ['УНП', 'УНП:'], re: /\b(?:[A-Z]{2}\d{7}|\d{9})\b/g },
+    { id: 'org', label: 'ORG', cat: 'org', risk: 'medium', reversible: true, re: /(?:ООО|ОАО|ЗАО|ИП|УП|ЧУП|ОДО)\s+[«"'']?[А-Яа-яЁёA-Za-z0-9][А-Яа-яЁёA-Za-z0-9\s-]{1,40}[»"'']?/gi },
+    { id: 'vehicle', label: 'VEHICLE', cat: 'other', risk: 'high', reversible: true, re: /(?:\d{4}\s?[A-ZА-ЯЁ]{2}[-\s]?\d|\b[A-HJ-NPR-Z0-9]{17}\b)/gi },
+    { id: 'contract', label: 'CONTRACT', cat: 'other', risk: 'medium', reversible: true, require: ['договор', 'догов', 'счёт', 'счет', 'заказ', 'contract'], re: /(?:№|N[oоО]?\.?)\s?[\w\/.-]+/gi },
+    { id: 'salary', label: 'SALARY', cat: 'hr', risk: 'high', reversible: true, require: ['оклад', 'зарплат', 'премия', 'премиров', 'salary'], re: /\d[\d\s.,]*(?:BYN|руб\.?|USD|EUR|₽|\$|€)\b/gi },
+    { id: 'issuer', label: 'ISSUER', cat: 'id', risk: 'high', reversible: false, strategy: 'delete', re: /(?:выдан|выдано)\s+[^,\n()]*?(?=г\.|ул\.|пр-т|д\.|кв\.|,|\n|$)/gi },
+    { id: 'hr', label: 'HR', cat: 'hr', risk: 'high', reversible: true, re: /(?:должност[а-яё]*|подразделен[а-яё]*|стаж[а-яё]*|аттестаци[а-яё]*|взыскан[а-яё]*|отпуск[а-яё]*)/gi },
+    { id: 'health', label: 'SPECIAL_HEALTH', cat: 'special', risk: 'critical', reversible: false, strategy: 'delete', re: /(?:лист\s+нетрудоспособности|нетрудоспособн[а-яё]*|инвалидн[а-яё]+|диагноз[а-яё]*|беременн[а-яё]*|психиатр[а-яё]*|нарколог[а-яё]*|группа\s+крови)/gi },
+    { id: 'criminal', label: 'SPECIAL_LEGAL', cat: 'special', risk: 'critical', reversible: false, strategy: 'delete', re: /(?:судимост[а-яё]*|привлеч[а-яё]+\s+к\s+ответственности|административн[а-яё]+\s+взыскан[а-яё]*)/gi },
+    { id: 'beliefs', label: 'SPECIAL_BELIEFS', cat: 'special', risk: 'critical', reversible: false, strategy: 'delete', re: /(?:религи[а-яё]*|вероисповед[а-яё]*|политическ[а-яё]*\s+взгляд[а-яё]*|национальност[а-яё]*|член\s+профсоюза|профсоюз[а-яё]*)/gi },
+    { id: 'sexlife', label: 'SPECIAL_SEX', cat: 'special', risk: 'critical', reversible: false, strategy: 'delete', re: /(?:полов[а-яё]*\s+жизн[а-яё]*|сексуальн[а-яё]*\s+ориентаци[а-яё]*|интимн[а-яё]*\s+жизн[а-яё]*)/gi },
+    { id: 'genetic', label: 'SPECIAL_GENETIC', cat: 'special', risk: 'critical', reversible: false, strategy: 'delete', re: /(?:генетическ[а-яё]*\s+дан[а-яё]*|ДНК|биометрическ[а-яё]*\s+дан[а-яё]*)/gi }
+);
+/* Метаданные и правки существующих сущностей. */
+(function patchDetectors() {
+    var byId = {};
+    DETECTORS.forEach(function (d) { byId[d.id] = d; });
+    ['email', 'url', 'crypto', 'ip', 'key', 'passport', 'dob'].forEach(function (id) {
+        var d = byId[id]; if (d) { if (!d.reversible) d.reversible = true; d.require = d.require || null; }
+    });
+    var card = byId['card'];
+    if (card) { card.cat = 'fin'; card.risk = 'critical'; card.reversible = false; card.strategy = 'delete'; }
+    var iban = byId['iban'];
+    if (iban && !iban.check) iban.check = validIBAN;
+    var phone = byId['phone'];
+    if (phone) phone.re = /(?:\+?375|80)[\s(-]*(?:25|29|33|44|17)[\s)-]*\d{3}[\s-]*\d{2}[\s-]*\d{2}/g;
+})();
 
+var PRIORITY = { manual: 100, card: 20, iban: 19, personal_id: 19, key: 19, crypto: 19, email: 18, passport: 18, person: 18, address: 17, url: 17, ip: 16, phone: 15, messenger: 15, dob: 14, unp: 14, org: 13, salary: 13, amount: 12, vehicle: 12, contract: 11, geo: 10, issuer: 10, hr: 9, health: 9, criminal: 9, beliefs: 9, sexlife: 9, genetic: 9 };
+var HIGH = ['card', 'iban', 'passport', 'personal_id', 'key', 'crypto', 'email', 'phone', 'person', 'address', 'messenger', 'salary'];
+var MED = ['dob', 'amount', 'unp', 'org', 'vehicle', 'contract'];
+
+function withinContext(text, d, start, end) {
+    if (!d.require || !d.require.length) return true;
+    var from = Math.max(0, start - CONTEXT_WINDOW);
+    var to = Math.min(text.length, end + CONTEXT_WINDOW);
+    var seg = text.slice(from, to).toLowerCase();
+    return d.require.some(function (w) { return seg.indexOf(String(w).toLowerCase()) !== -1; });
+}
 function collectAuto(text) {
     var out = [];
     DETECTORS.forEach(function (d) {
@@ -344,7 +453,13 @@ function collectAuto(text) {
             var val = m[0];
             if (val.length === 0) { d.re.lastIndex++; continue; }
             if (d.check && !d.check(val)) continue;
-            out.push({ type: d.id, label: d.label, value: val, start: m.index, end: m.index + val.length, manual: false });
+            if (!withinContext(text, d, m.index, m.index + val.length)) continue;
+            out.push({
+                type: d.id, label: d.label, cat: d.cat || 'other', risk: d.risk || 'medium',
+                reversible: d.reversible !== false, strategy: d.strategy,
+                require: d.require || null, normalize: d.normalize || null,
+                value: val, start: m.index, end: m.index + val.length, manual: false
+            });
         }
     });
     return out;
@@ -358,7 +473,7 @@ function collectManual(text) {
         var m;
         while ((m = re.exec(text)) !== null) {
             if (m[0].length === 0) { re.lastIndex++; continue; }
-            out.push({ type: 'manual', label: term.label, value: m[0], start: m.index, end: m.index + m[0].length, manual: true });
+            out.push({ type: 'manual', label: term.label, cat: 'other', risk: 'high', reversible: true, strategy: 'token', value: m[0], start: m.index, end: m.index + m[0].length, manual: true, require: null, normalize: null });
         }
     });
     return out;
@@ -384,19 +499,23 @@ function reindex() {
     accepted.sort(function (a, b) { return a.start - b.start; });
     var counters = {}, seen = {};
     accepted.forEach(function (m) {
-        var k = keyOf(m);
-        if (!seen[k]) { counters[m.label] = (counters[m.label] || 0) + 1; seen[k] = m.label + '_' + counters[m.label]; }
-        m.token = seen[k];
-        m.enabled = !DISABLED[k];
+        var idKey = m.normalize || m.value;
+        if (!seen[idKey]) { counters[m.label] = (counters[m.label] || 0) + 1; seen[idKey] = m.label + '_' + counters[m.label]; }
+        m.token = seen[idKey];
+        m.enabled = !DISABLED[m.token];
     });
     MATCHES = accepted;
     renderAll();
 }
+var REDACT_STYLE = 'redact';
+function setRedact(v) { REDACT_STYLE = v; renderAll(); }
 function buildMasked() {
     var text = document.getElementById('mask-input').value;
     var out = '', pos = 0;
     MATCHES.filter(function (m) { return m.enabled; }).forEach(function (m) {
-        out += text.slice(pos, m.start) + '[' + m.token + ']';
+        var del = (m.reversible === false || m.strategy === 'delete');
+        out += text.slice(pos, m.start);
+        out += del ? (REDACT_STYLE === 'delete' ? '' : '[REDACTED]') : ('[' + m.token + ']');
         pos = m.end;
     });
     return out + text.slice(pos);
@@ -405,7 +524,7 @@ function buildMasked() {
 function currentMapping() {
     var map = {};
     Object.keys(IMPORTED).forEach(function (k) { map[k] = IMPORTED[k]; });
-    MATCHES.filter(function (m) { return m.enabled; }).forEach(function (m) { map[m.token] = m.value; });
+    MATCHES.filter(function (m) { return m.enabled && m.reversible !== false && m.token; }).forEach(function (m) { map[m.token] = m.value; });
     return map;
 }
 
@@ -427,8 +546,11 @@ function renderFound() {
     var shown = keys.slice(0, MAX_CHIPS);
     box.innerHTML = shown.map(function (k) {
         var m = uniq[k];
-        var on = !DISABLED[keyOf(m)];
-        return '<span class="chip' + (on ? ' on' : '') + '" title="' + esc(m.value) + '" onclick="toggleMatch(\'' + esc(k) + '\')">' + (on ? '✓' : '✗') + ' [' + esc(k) + ']</span>';
+        var on = !DISABLED[m.token];
+        var rev = (m.reversible === false) ? '🚫' : '🔒';
+        var cat = CATEGORY_LBL[m.cat] || m.cat || '';
+        var risk = String(m.risk || '').toUpperCase();
+        return '<span class="chip' + (on ? ' on' : '') + '" title="' + esc(m.value) + ' — ' + esc(cat) + ' · risk ' + esc(risk) + '" onclick="toggleMatch(\'' + esc(k) + '\')">' + rev + ' ' + (on ? '✓' : '✗') + ' [' + esc(m.token) + ']</span>';
     }).join('') + (keys.length > shown.length
         ? '<span class="hint">' + esc(t('…и ещё ' + (keys.length - shown.length) + ' (все они замаскированы)', '…and ' + (keys.length - shown.length) + ' more (all of them are masked)')) + '</span>'
         : '');
@@ -541,8 +663,7 @@ function removeTerm(i) {
 function toggleMatch(token) {
     var m = MATCHES.filter(function (x) { return x.token === token; })[0];
     if (!m) return;
-    var k = keyOf(m);
-    if (DISABLED[k]) delete DISABLED[k]; else DISABLED[k] = true;
+    if (DISABLED[token]) delete DISABLED[token]; else DISABLED[token] = true;
     reindex();
 }
 
@@ -738,10 +859,24 @@ function downloadResult(id, ext, name) {
         downloadBlob('ai-compass-' + name + '.txt', new TextEncoder().encode(text), 'text/plain;charset=utf-8');
     }
 }
-async function readDocx(file) {
-    var bytes = new Uint8Array(await file.arrayBuffer());
+async function readDocxBytes(bytes) {
     var xml = await unzipEntry(bytes, 'word/document.xml');
     return xml ? xmlToText(xml) : null;
+}
+async function readDocx(file) {
+    return readDocxBytes(new Uint8Array(await file.arrayBuffer()));
+}
+function docxErrorReason(bytes, err) {
+    if (err && err.name === 'ReferenceError') {
+        return t('Ваш браузер не поддерживает распаковку .docx (нужны DecompressionStream: Chrome 80+, Safari 16.4+, Firefox 113+). Откройте файл и скопируйте текст вручную.',
+            'Your browser cannot decompress .docx (needs DecompressionStream: Chrome 80+, Safari 16.4+, Firefox 113+). Open the file and copy the text manually.');
+    }
+    if (!bytes || !bytes.length || findEOCD(bytes) < 0) {
+        return t('Это не файл Word 2007+ (.docx) — похоже на старый .doc, RTF или другой формат. Откройте файл и скопируйте текст вручную.',
+            'This is not a Word 2007+ (.docx) file — it looks like an old .doc, RTF or another format. Open the file and copy the text manually.');
+    }
+    return t('Не удалось прочитать текст из .docx — возможно, файл защищён паролем или повреждён. Откройте файл и скопируйте текст вручную.',
+        'No readable text in the .docx — it may be password-protected or damaged. Open the file and copy the text manually.');
 }
 var MARKERS = /конфиденциальн|коммерческ\w*\s*тайн|для служебного пользования|ДСП|NDA|confidential|internal use only/gi;
 
@@ -750,22 +885,28 @@ function runCheck() {
     var box = document.getElementById('check-report');
     if (!text.trim()) { box.innerHTML = '<p class="hint">' + esc(t('Вставьте текст или выберите файл.', 'Paste text or choose a file.')) + '</p>'; return; }
     var matches = collectAuto(text);
-    var counts = {};
-    matches.forEach(function (m) { counts[m.type] = (counts[m.type] || 0) + 1; });
+    var counts = {}, cats = {};
+    var score = 0, special = false;
+    matches.forEach(function (m) {
+        counts[m.type] = (counts[m.type] || 0) + 1;
+        cats[m.cat] = (cats[m.cat] || 0) + 1;
+        score += RISK_W[m.risk] || 1;
+        if (m.cat === 'special' || m.cat === 'bio' || m.risk === 'critical') special = true;
+    });
     var markerCount = (text.match(MARKERS) || []).length;
-    var highHits = matches.filter(function (m) { return HIGH.indexOf(m.type) !== -1; }).length;
-    var medHits = matches.filter(function (m) { return MED.indexOf(m.type) !== -1; }).length;
-    var level = highHits > 0 ? 'high' : (medHits > 0 || markerCount > 0) ? 'mid' : 'low';
-    var labels = { email: 'E-mail', url: 'URL', iban: 'IBAN', card: t('Карта', 'Card'), crypto: 'Crypto', ip: 'IP', key: t('Ключ', 'Key'), phone: t('Телефон', 'Phone'), passport: t('Паспорт', 'Passport'), dob: t('Дата рождения', 'Date of birth'), amount: t('Сумма', 'Amount') };
+    var level = special || score >= 4 ? 'high' : (score > 1 || markerCount > 0) ? 'mid' : 'low';
+    var labels = { email: 'E-mail', url: 'URL', iban: 'IBAN', card: t('Карта', 'Card'), crypto: 'Crypto', ip: 'IP', key: t('Ключ', 'Key'), phone: t('Телефон', 'Phone'), passport: t('Паспорт', 'Passport'), dob: t('Дата рождения', 'Date of birth'), amount: t('Сумма', 'Amount'), person: t('ФИО', 'Person'), personal_id: t('Личный номер', 'Personal ID'), address: t('Адрес', 'Address'), messenger: t('Ник/мессенджер', 'Handle'), geo: t('Координаты', 'Geo'), unp: 'УНП/UNP', org: t('Организация', 'Organization'), vehicle: t('Авто (номер/VIN)', 'Vehicle'), contract: t('Договор/номер', 'Contract no.'), salary: t('Зарплата', 'Salary'), issuer: t('Орган выдачи', 'Issuer'), hr: t('Кадровые данные', 'HR data'), health: t('Здоровье', 'Health'), criminal: t('Судимость', 'Criminal'), beliefs: t('Убеждения', 'Beliefs'), sexlife: t('Приватная жизнь', 'Sex life'), genetic: t('Генетика/биометрия', 'Genetic') };
     var verdict = level === 'high' ? t('🔴 Не отправляйте в ИИ без маскировки', '🔴 Do not send to AI without masking')
         : level === 'mid' ? t('🟠 Рискованно — проверьте и замаскируйте', '🟠 Risky — review and mask')
         : t('🟢 Явных персональных данных не найдено', '🟢 No obvious personal data found');
     var rows = Object.keys(counts).map(function (k) { return '<tr><td>' + esc(labels[k] || k) + '</td><td>' + counts[k] + '</td></tr>'; }).join('');
     if (markerCount > 0) rows += '<tr><td>' + esc(t('Маркеры конфиденциальности', 'Confidentiality markers')) + '</td><td>' + markerCount + '</td></tr>';
+    var catRows = Object.keys(cats).map(function (k) { return '<tr><td>' + esc(CATEGORY_LBL[k] || k) + '</td><td>' + cats[k] + '</td></tr>'; }).join('');
     var total = matches.length + markerCount;
     var html = '<div class="verdict v-' + level + '">' + esc(verdict) + '</div>';
-    html += '<p>' + esc(t('Найдено чувствительных элементов: ', 'Sensitive items found: ')) + total + '</p>';
+    html += '<p>' + esc(t('Найдено чувствительных элементов: ', 'Sensitive items found: ')) + total + ' · ' + esc(t('взвешенный риск: ', 'weighted risk: ')) + score + '</p>';
     if (rows) html += '<table><thead><tr><th>' + esc(t('Тип', 'Type')) + '</th><th>' + esc(t('Количество', 'Count')) + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
+    if (catRows) html += '<table><thead><tr><th>' + esc(t('Категория', 'Category')) + '</th><th>' + esc(t('Найдено', 'Found')) + '</th></tr></thead><tbody>' + catRows + '</tbody></table>';
     html += '<p class="hint">' + esc(t('Проверка эвристическая — это подсказка, а не гарантия.', 'The check is a heuristic hint, not a guarantee.')) + '</p>';
     box.innerHTML = html;
 }
@@ -779,10 +920,17 @@ function sendToMask() {
 async function loadFile(file, ta) {
     if (!file || !ta) return;
     if (/\.docx$/i.test(file.name)) {
+        var bytes = null, err = null;
+        try { bytes = new Uint8Array(await file.arrayBuffer()); } catch (e) { err = e; }
         var docText = null;
-        try { docText = await readDocx(file); } catch (e) { docText = null; }
+        if (bytes) { try { docText = await readDocxBytes(bytes); } catch (e) { err = e; } }
         if (docText) { ta.value = docText; return; }
-        alert(t('Не удалось прочитать .docx — откройте файл и скопируйте текст вручную.', 'Could not read the .docx — open the file and copy its text manually.'));
+        alert(docxErrorReason(bytes, err));
+        return;
+    }
+    if (/\.doc$/i.test(file.name)) {
+        alert(t('Старые документы .doc открыть нельзя — это формат старше .docx. Сохраните файл как .docx или скопируйте текст в поле вместо загрузки.',
+            'Old .doc files cannot be opened — that is the pre-.docx format. Save the file as .docx or copy the text into the field instead of uploading.'));
         return;
     }
     if (/\.(pdf|xlsx|pptx)$/i.test(file.name)) {
@@ -882,6 +1030,131 @@ function onKeyFile(ev) {
     reader.readAsText(file);
 }
 
+/* ---------- Оценка стоимости обработки файлов в ИИ (локально, без сети) ---------- */
+/* Блок COST_MODELS между маркерами генерится fetch_specs.py из model-specs.json.
+   Ручные правки внутри блока будут перезаписаны при следующем запуске. */
+/*~COST_MODELS_BEGIN~*/
+var COST_MODELS = [
+  { id: 'chatgpt', label: 'OpenAI: GPT Chat Latest', context: 400000, pi: 5.0, po: 30.0, url: 'https://openrouter.ai/openai/gpt-chat-latest' },
+  { id: 'claude', label: 'Anthropic: Claude Sonnet Latest', context: 1000000, pi: 2.0, po: 10.0, url: 'https://openrouter.ai/~anthropic/claude-sonnet-latest' },
+  { id: 'deepseek', label: 'DeepSeek: DeepSeek V4 Pro 0423', context: 1048576, pi: 0.9, po: 1.5, url: 'https://openrouter.ai/deepseek/deepseek-v4-pro' },
+  { id: 'ernie', label: 'Baidu: ERNIE-5.5-Flash-Preview (free)', context: 1024000, pi: 0.0, po: 0.0, url: 'https://openrouter.ai/baidu/ernie-5.5-flash-preview:free' },
+  { id: 'gemini', label: 'Google: Gemini Pro Latest', context: 1048576, pi: 2.0, po: 10.0, url: 'https://openrouter.ai/~google/gemini-pro-latest' },
+  { id: 'grok', label: 'xAI: Grok Latest', context: 500000, pi: 2.0, po: 6.0, url: 'https://openrouter.ai/~x-ai/grok-latest' },
+  { id: 'hunyuan', label: 'Tencent: Hy4', context: 1048576, pi: 0.417, po: 1.2505, url: 'https://openrouter.ai/tencent/hy4' },
+  { id: 'inkling', label: 'Thinking Machines: Inkling', context: 524288, pi: 1.0, po: 4.05, url: 'https://openrouter.ai/thinkingmachines/inkling' },
+  { id: 'kimi', label: 'MoonshotAI: Kimi K2 0711', context: 131072, pi: 0.57, po: 2.3, url: 'https://openrouter.ai/moonshotai/kimi-k2' },
+  { id: 'llama', label: 'Meta: Llama 4 Maverick', context: 524288, pi: 0.35, po: 1.0, url: 'https://openrouter.ai/meta-llama/llama-4-maverick' },
+  { id: 'meta-ai', label: 'Meta: Llama 4 Maverick', context: 524288, pi: 0.35, po: 1.0, url: 'https://openrouter.ai/meta-llama/llama-4-maverick' },
+  { id: 'mimo', label: 'Xiaomi: MiMo-V2.6-Flash', context: 1048576, pi: 0.14, po: 0.28, url: 'https://openrouter.ai/xiaomi/mimo-v2.6-flash' },
+  { id: 'minimax', label: 'MiniMax: MiniMax M3', context: 1048576, pi: 0.3, po: 1.2, url: 'https://openrouter.ai/minimax/minimax-m3' },
+  { id: 'mistral-vibe', label: 'Mistral: Mistral Large 4', context: 1048576, pi: 0.7, po: 2.1, url: 'https://openrouter.ai/mistralai/mistral-large-4-0' },
+  { id: 'nemotron', label: 'NVIDIA: Nemotron 3 Ultra', context: 262144, pi: 0.5, po: 2.2, url: 'https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b' },
+  { id: 'perplexity', label: 'Perplexity: Sonar Pro', context: 200000, pi: 3.0, po: 15.0, url: 'https://openrouter.ai/perplexity/sonar-pro' },
+  { id: 'qwen', label: 'Qwen: Qwen4 Max', context: 1000000, pi: 1.425, po: 4.275, url: 'https://openrouter.ai/qwen/qwen4-max' },
+  { id: 'reflection-ai', label: 'Reflection: Beam 1.0 501B A23B', context: 1048576, pi: 0.25, po: 1.0, url: 'https://openrouter.ai/reflection/beam-1.0-501b-a23b' },
+  { id: 'stepfun', label: 'StepFun: Step 5 Preview', context: 1000000, pi: 1.0, po: 2.7, url: 'https://openrouter.ai/stepfun/step-5-preview' },
+  { id: 'zhipu-glm', label: 'Z.ai: GLM Latest', context: 1048576, pi: 0.0699, po: 1.4, url: 'https://openrouter.ai/~z-ai/glm-latest' }
+];
+/*~COST_MODELS_END~*/
+
+function costIsText(name) { return /\.(txt|md|csv|json|log|xml|html|htm|rtf|yml|yaml|ini|conf|env)$/i.test(name || ''); }
+function costIsCode(name) { return /\.(py|js|mjs|cjs|ts|tsx|jsx|go|java|c|h|cpp|hpp|sql|sh|bat)$/i.test(name || ''); }
+function costIsImage(name) { return /\.(jpg|jpeg|png|gif|webp|bmp|tif|tiff|heic|pdf)$/i.test(name || ''); }
+function costTokensText(text, code) { return Math.max(1, Math.round((text || '').length / (code ? 3.5 : 4))); }
+
+async function costEstimateFile(file) {
+    var name = file.name || '', lower = name.toLowerCase();
+    if (lower.endsWith('.docx')) {
+        try { var t = await readDocx(file); if (t) return { tokens: costTokensText(t, false), kind: 'text', note: '' }; } catch (e) { /* ignore */ }
+        return { tokens: 0, kind: 'docx', note: t('docx не прочитан', 'docx not read') };
+    }
+    if (lower.endsWith('.zip')) { try { return await costZip(file); } catch (e) { return { tokens: 0, kind: 'zip', note: t('zip не открылся', 'zip did not open') }; } }
+    if (costIsImage(name)) return { tokens: 1000, kind: 'image', note: t('≈1000 токенов на изображение (разрешение неизвестно)', '≈1000 tokens per image (resolution unknown)') };
+    if (costIsText(name)) {
+        var txt = ''; try { txt = await file.text(); } catch (e) { txt = ''; }
+        return { tokens: costTokensText(txt, costIsCode(name)), kind: 'text', note: '' };
+    }
+    return { tokens: 0, kind: 'other', note: t('бинарный/неизвестный', 'binary/unknown') };
+}
+
+function costZip(file) {
+    return file.arrayBuffer().then(function (buf) {
+        var b = new Uint8Array(buf);
+        var eocd = findEOCD(b); if (eocd < 0) return { tokens: 0, kind: 'zip', note: t('не zip', 'not a zip') };
+        var count = u16(b, eocd + 10), off = u32(b, eocd + 16), txtBytes = 0, codeBytes = 0, images = 0;
+        for (var n = 0; n < count; n++) {
+            if (u32(b, off) !== 0x02014b50) break;
+            var usz = u32(b, off + 24), nlen = u16(b, off + 28), xlen = u16(b, off + 30), clen = u16(b, off + 32);
+            var nm = ''; for (var i = 0; i < nlen; i++) nm += String.fromCharCode(b[off + 46 + i]);
+            if (costIsImage(nm)) images++;
+            else if (costIsText(nm)) { if (costIsCode(nm)) codeBytes += usz; else txtBytes += usz; }
+            off += 46 + nlen + xlen + clen;
+        }
+        var tokens = Math.round(txtBytes / 4 + codeBytes / 3.5) + images * 1000;
+        return { tokens: tokens, kind: 'zip', images: images, note: images ? (images + ' img ≈' + (images * 1000) + ' ' + t('тк', 'tk')) : '' };
+    });
+}
+
+var LAST_IN = 0;
+async function costRun() {
+    var files = null;
+    var fi = document.getElementById('cost-files');
+    if (fi && fi.files && fi.files.length) files = fi.files;
+    else { var fo = document.getElementById('cost-folder'); if (fo && fo.files && fo.files.length) files = fo.files; }
+    var selBox = document.getElementById('cost-selected');
+    if (!files || !files.length) { if (selBox) selBox.textContent = t('Сначала выберите файл/папку/zip.', 'Pick a file/folder/zip first.'); return; }
+    var arr = Array.prototype.slice.call(files);
+    var total = 0, images = 0, notes = [];
+    for (var i = 0; i < arr.length; i++) { var r = await costEstimateFile(arr[i]); total += r.tokens; if (r.images) images += r.images; if (r.note) notes.push(arr[i].name + ': ' + r.note); }
+    LAST_IN = total;
+    if (selBox) selBox.textContent = arr.length + ' ' + t('объект(ов)', 'item(s)') + ' · ≈' + total + ' ' + t('токенов', 'tokens');
+    var sum = document.getElementById('cost-summary');
+    if (sum) sum.innerHTML = '<p><strong>' + esc(t('Оценка входных токенов: ', 'Estimated input tokens: ')) + LAST_IN + '</strong></p>'
+        + (images ? '<p class="hint">' + esc(images + ' ' + t('изображений включено ≈' + (images * 1000) + ' токенов (прим.)', 'images included ≈' + (images * 1000) + ' tokens (approx.)')) + '</p>' : '')
+        + (notes.length ? '<p class="hint">' + esc(notes.slice(0, 3).join('; ')) + (notes.length > 3 ? ' …' : '') + '</p>' : '');
+    renderCostView();
+}
+
+function costFmt(usd, rate) {
+    var v = Math.round(usd * 1000000) / 1000000, s = '$' + v;
+    if (rate > 0) s += ' ≈ ' + (Math.round(usd * rate * 100) / 100) + ' BYN';
+    return s;
+}
+
+function renderCostView() {
+    var tb = document.getElementById('cost-table'); if (!tb) return;
+    var out = Number(document.getElementById('cost-out').value) || 0;
+    var rate = Number(document.getElementById('cost-rate').value) || 0;
+    var sel = document.getElementById('cost-model').value;
+    var list = sel === 'all' ? COST_MODELS : COST_MODELS.filter(function (m) { return m.id === sel; });
+    var rows = list.map(function (m) {
+        return { m: m, ci: LAST_IN / 1e6 * m.pi, co: out / 1e6 * m.po, tot: LAST_IN / 1e6 * m.pi + out / 1e6 * m.po, fits: LAST_IN <= m.context };
+    }).sort(function (a, b) { return a.tot - b.tot; });
+    var bestFit = null;
+    rows.forEach(function (r) { if (r.fits && (!bestFit || r.tot < bestFit.tot)) bestFit = r; });
+    var html = '<table><thead><tr><th>' + esc(t('Модель', 'Model')) + '</th><th>' + esc(t('Контекст', 'Context')) + '</th><th>' + esc(t('Вход', 'Input')) + '</th><th>' + esc(t('Выход', 'Output')) + '</th><th>' + esc(t('Итого', 'Total')) + '</th></tr></thead><tbody>';
+    rows.forEach(function (r) {
+        var name = esc(r.m.label); if (bestFit && bestFit.m.id === r.m.id) name += ' ⭐';
+        html += '<tr><td><a href="' + esc(r.m.url) + '" target="_blank" rel="noopener">' + name + ' ↗</a></td>'
+            + '<td>' + (r.fits ? '✓ ' : '✗ ') + r.m.context + '</td>'
+            + '<td>' + costFmt(r.ci, rate) + '</td>'
+            + '<td>' + costFmt(r.co, rate) + '</td>'
+            + '<td><strong>' + costFmt(r.tot, rate) + '</strong></td></tr>';
+    });
+    html += '</tbody></table>';
+    html += '<p class="hint">' + esc(t('⭐ — лучший выбор по контексту и цене. Оценка приблизительная: API-тариф OpenRouter за токены, не стоимость подписки и не оплата нашего сайта.', '⭐ — best fit for context and price. Rough estimate: per-token OpenRouter API pricing, not a subscription cost and not a site charge.')) + '</p>';
+    tb.innerHTML = html;
+}
+
+function costInit() {
+    var sel = document.getElementById('cost-model'); if (!sel) return;
+    COST_MODELS.forEach(function (m) { var o = document.createElement('option'); o.value = m.id; o.textContent = m.label; sel.appendChild(o); });
+    var cf = document.getElementById('cost-files'); if (cf) cf.addEventListener('change', costRun);
+    var cfo = document.getElementById('cost-folder'); if (cfo) cfo.addEventListener('change', costRun);
+    ['cost-model', 'cost-out', 'cost-rate'].forEach(function (id) { var el = document.getElementById(id); if (el) el.addEventListener('change', function () { if (LAST_IN) renderCostView(); }); });
+}
+
 document.addEventListener('DOMContentLoaded', function () {
     bindFileInput('check-file', 'check-input');
     bindFileInput('mask-file', 'mask-input');
@@ -889,9 +1162,12 @@ document.addEventListener('DOMContentLoaded', function () {
     bindDrop('mask-input');
     var kf = document.getElementById('key-file');
     if (kf) kf.addEventListener('change', onKeyFile);
+    costInit();
     switchLang('en');
     showMode('mask');
     renderAll();
+    if (location.hash === '#cost') showMode('cost');
+    else if (location.hash === '#check') showMode('check');
 });
 </script>
 </body>

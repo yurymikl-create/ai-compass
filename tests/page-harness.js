@@ -215,15 +215,15 @@
     window.runMask();
     var out = document.getElementById('mask-output').textContent;
     ok(g, 'e-mail is masked', out.indexOf('[EMAIL_1]') !== -1 && out.indexOf('ivan.petrov@example.by') === -1, out.slice(0, 80));
-    ok(g, 'card number is masked', out.indexOf('[CARD_1]') !== -1 && out.indexOf('4111 1111 1111 1111') === -1, 'card token present');
+    ok(g, 'card is irreversibly redacted', out.indexOf('4111 1111 1111 1111') === -1 && out.indexOf('[REDACTED]') !== -1 && out.indexOf('CARD_') === -1, 'card value removed, no restore token');
     ok(g, 'phone is masked', out.indexOf('[PHONE_1]') !== -1 && out.indexOf('123-45-67') === -1, 'phone token present');
     ok(g, 'amount is masked', out.indexOf('[AMOUNT_1]') !== -1, 'amount token present');
 
-    document.getElementById('unmask-input').value = 'Здравствуйте, [EMAIL_1] и [CARD_1].';
+    document.getElementById('unmask-input').value = 'Здравствуйте, [EMAIL_1] и [PHONE_1].';
     window.runUnmask();
     var back = document.getElementById('unmask-output').textContent;
-    ok(g, 'de-masking restores the original values',
-      back.indexOf('ivan.petrov@example.by') !== -1 && back.indexOf('4111 1111 1111 1111') !== -1, back.slice(0, 80));
+    ok(g, 'de-masking restores reversible values',
+      back.indexOf('ivan.petrov@example.by') !== -1 && back.indexOf('+375 29 123-45-67') !== -1, back.slice(0, 80));
 
     document.getElementById('term-input').value = 'Иван Петров';
     window.addTerm();
@@ -297,6 +297,30 @@
     add(g, 'password-protected key', 'info', 'not exercised here: PBKDF2 (WebCrypto) does not settle under Chrome --virtual-time-budget; verified separately with node:crypto (PBKDF2 100k + AES-GCM roundtrip, wrong password rejected)');
     document.getElementById('key-pass').value = '';
 
+    // ----- Каталог сущностей РБ (masking_entities_BY) -----
+    window.clearAll();
+    var byIn = document.getElementById('mask-input');
+    byIn.value = 'Иванов Иван Иванович, ID 3010585A001PB5, ул. Притыцкого д.10, @ivanov t.me/ivanov, УНП 190123456, ООО «Ромашка», 1234 AB-7, Договор №12/2026, выдан Фрунзенский РУВД г. Минска, диагноз, +375 17 234-56-78';
+    window.runMask();
+    var byOut = document.getElementById('mask-output').textContent;
+    function hasTok(name) { return byOut.indexOf('[' + name + '_') !== -1; }
+    ok(g, 'BY PERSON detected', hasTok('PERSON'), byOut);
+    ok(g, 'BY PERSONAL_ID detected', hasTok('PERSONAL_ID'), byOut);
+    ok(g, 'BY ADDRESS detected', hasTok('ADDRESS'), byOut);
+    ok(g, 'BY HANDLE detected', hasTok('HANDLE'), byOut);
+    ok(g, 'BY UNP detected', hasTok('UNP'), byOut);
+    ok(g, 'BY ORG detected', hasTok('ORG'), byOut);
+    ok(g, 'BY VEHICLE detected', hasTok('VEHICLE'), byOut);
+    ok(g, 'BY CONTRACT detected', hasTok('CONTRACT'), byOut);
+    ok(g, 'BY landline phone detected', hasTok('PHONE'), byOut);
+    ok(g, 'special health data deleted irreversibly', byOut.indexOf('[SPECIAL_HEALTH_') === -1 && byOut.indexOf('[REDACTED]') !== -1, byOut);
+    ok(g, 'irreversible issuer deleted', byOut.indexOf('Фрунзенский') === -1, byOut);
+    window.exportKey();
+    var byKey = document.getElementById('key-box').value;
+    ok(g, 'reversible values stored in the key', byKey.indexOf('PERSON_1') !== -1 && byKey.indexOf('Иванов Иван Иванович') !== -1, byKey.slice(0, 140));
+    ok(g, 'irreversible/special values NOT stored in the key', byKey.indexOf('диагноз') === -1 && byKey.indexOf('Фрунзенский') === -1 && byKey.indexOf('SPECIAL') === -1, byKey.slice(0, 140));
+    window.clearAll();
+
     var csp = document.querySelector('meta[http-equiv="Content-Security-Policy"]');
     ok(g, 'the page forbids every network request (CSP)', !!csp && /connect-src\s+'none'/.test(csp.getAttribute('content') || ''), 'connect-src none');
 
@@ -309,13 +333,46 @@
     ok(g, 'the page declares that it stores nothing', !!document.querySelector('meta[name="ai-compass-storage"][content="none"]'), 'meta present');
   }
 
-  document.addEventListener('DOMContentLoaded', async function () {
+  async function costChecks() {
+    var g = 'cost:' + PAGE;
+    if (!document.getElementById('tab-cost') || !document.getElementById('cost-table')) return;
+    ok(g, 'cost tab added', !!document.getElementById('tab-cost'), 'tab present');
+
+    var f = new File(['Привет, это тест для оценки токенов.'], 't.txt', { type: 'text/plain' });
+    var r = await window.costEstimateFile(f);
+    ok(g, 'text tokens estimated', !!r && r.kind === 'text' && r.tokens > 0, r ? r.tokens : 'null');
+
+    var docxBytes = window.buildDocxBytes('Личный текст ivan@example.by 123');
+    var dr = await window.costEstimateFile(new File([docxBytes], 'd.docx', { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' }));
+    ok(g, 'docx tokens estimated', !!dr && dr.kind === 'text' && dr.tokens > 0, dr ? dr.tokens : 'null');
+
+    var zr = await window.costEstimateFile(new File([docxBytes], 'z.zip', { type: 'application/zip' }));
+    ok(g, 'zip estimated via central directory', !!zr && zr.kind === 'zip' && zr.tokens > 0, zr ? zr.tokens + ' tokens' : 'null');
+
+    window.LAST_IN = 1000;
+    document.getElementById('cost-model').value = 'all';
+    document.getElementById('cost-out').value = '0';
+    window.renderCostView();
+    var tbl = document.getElementById('cost-table');
+    var txt = tbl.textContent;
+    ok(g, 'cost table lists registry models', txt.indexOf('DeepSeek') !== -1 && txt.indexOf('Claude') !== -1, 'models present');
+    ok(g, 'cost rows link to models', tbl.querySelectorAll('a[href^="https://openrouter.ai"]').length > 0, 'links count: ' + tbl.querySelectorAll('a[href^="https://openrouter.ai"]').length);
+    ok(g, 'cheapest context-fit highlighted', txt.indexOf('⭐') !== -1, 'best-fit marker present');
+
+    window.LAST_IN = 50000;
+    document.getElementById('cost-out').value = '1000';
+    window.renderCostView();
+    ok(g, 'cost shows dollar amounts', tbl.textContent.indexOf('$') !== -1, 'dollar amounts shown');
+}
+
+document.addEventListener('DOMContentLoaded', async function () {
     try {
       var internal = basicChecks();
       langChecks();
       await newsChecks();
       await rankingsChecks();
       await maskerChecks();
+      await costChecks();
       await linkChecks(internal);
     } catch (e) {
       add(G, 'harness completed', 'fail', (e && e.message) + ' @ ' + (e && e.stack ? String(e.stack).split('\n')[1] : ''));

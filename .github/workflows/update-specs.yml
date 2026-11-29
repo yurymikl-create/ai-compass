@@ -1,10 +1,12 @@
 name: update model specs
 
 # Refreshes model-specs.json (context length and prices per model) from the
-# OpenRouter models API. The matching itself lives in specs-mapping.json and is
-# hand-curated on purpose: a name-similarity guess would quietly put a wrong
-# context window on the page. A model that disappears from the API is reported
-# as a warning, and the job still commits the rows it could read.
+# OpenRouter models API, and mirrors the prices into the COST_MODELS snapshot
+# used by the cost-estimate tab inside mask.html. The matching itself lives in
+# specs-mapping.json and is hand-curated on purpose: a name-similarity guess
+# would quietly put a wrong context window on the page. A model that disappears
+# from the API is reported as a warning, and the job still commits the rows it
+# could read.
 on:
   schedule:
     - cron: '0 6 * * 1'   # Monday 06:00 UTC, before the weekly ranking refresh
@@ -39,13 +41,13 @@ jobs:
 
       - name: commit if changed
         run: |
-          if [ -z "$(git status --porcelain model-specs.json)" ]; then
-            echo "model-specs.json unchanged"
+          if [ -z "$(git status --porcelain model-specs.json mask.html)" ]; then
+            echo "model-specs.json / mask.html unchanged"
             exit 0
           fi
           git config user.name "specs-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add model-specs.json
-          git commit -m "chore(specs): refresh model-specs.json ($(date -u +%Y-%m-%d))"
+          git add model-specs.json mask.html
+          git commit -m "chore(specs): refresh model-specs.json + COST_MODELS ($(date -u +%Y-%m-%d))"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"

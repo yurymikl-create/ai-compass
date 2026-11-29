@@ -29,6 +29,12 @@ OUT = "model-specs.json"
 UA = "AI-Compass-Bot/1.0"
 NOW = datetime.datetime.now(datetime.timezone.utc)
 
+# The cost-estimate tab in mask.html carries a compact snapshot of the same
+# prices, so a fresh model-specs.json must refresh that inline JavaScript too.
+COST_MARK_BEGIN = "/*~COST_MODELS_BEGIN~*/"
+COST_MARK_END = "/*~COST_MODELS_END~*/"
+COST_MASK = "mask.html"
+
 
 def fetch_models(api, timeout):
     """Return the raw model list from OpenRouter, or raise RuntimeError."""
@@ -69,6 +75,64 @@ def per_mtok(value):
     if number < 0:
         return None
     return round(number * 1_000_000, 4)
+
+
+def _js_quote(value):
+    return value.replace("\\", "\\\\").replace("'", "\\'")
+
+
+def cost_models_js(specs):
+    """Render the COST_MODELS array body from the collected specs.
+
+    Emits one compact line per model, ready to drop between the markers in
+    mask.html. Only rows with a real context window, a URL and both prices are
+    useful for a cost estimate; the rest are skipped.
+    """
+    lines = []
+    for slug in sorted(specs.keys()):
+        spec = specs.get(slug) or {}
+        context = spec.get("context_length")
+        p_in = spec.get("price_prompt_per_mtok")
+        p_out = spec.get("price_completion_per_mtok")
+        url = spec.get("url")
+        if not isinstance(context, int) or context <= 0 or not url:
+            continue
+        if not isinstance(p_in, (int, float)) or not isinstance(p_out, (int, float)):
+            continue
+        label = _js_quote(spec.get("model") or slug)
+        url_js = _js_quote(url)
+        lines.append(
+            "  { id: '%s', label: '%s', context: %d, pi: %r, po: %r, url: '%s' }"
+            % (slug, label, context, p_in, p_out, url_js)
+        )
+    return "[\n" + ",\n".join(lines) + "\n]"
+
+
+def update_mask_cost(mask_path, specs):
+    """Rewrite the COST_MODELS block in mask.html if the snapshot changed."""
+    try:
+        with open(mask_path, encoding="utf-8") as handle:
+            html = handle.read()
+    except OSError:
+        return False
+    begin = html.find(COST_MARK_BEGIN)
+    end = html.find(COST_MARK_END)
+    if begin < 0 or end < 0 or end < begin:
+        return False
+    block = "var COST_MODELS = " + cost_models_js(specs) + ";\n"
+    new = (
+        html[:begin]
+        + COST_MARK_BEGIN
+        + "\n"
+        + block
+        + COST_MARK_END
+        + html[end + len(COST_MARK_END):]
+    )
+    if new == html:
+        return False
+    with open(mask_path, "w", encoding="utf-8") as handle:
+        handle.write(new)
+    return True
 
 
 def build_spec(model, match):
@@ -136,6 +200,7 @@ def main():
     parser.add_argument("--api", default=API, help=f"models endpoint (default {API})")
     parser.add_argument("--mapping", default=MAPPING, help=f"explicit map (default {MAPPING})")
     parser.add_argument("--out", default=OUT, help=f"output file (default {OUT})")
+    parser.add_argument("--mask", default=COST_MASK, help=f"mask.html to refresh its COST_MODELS block (default {COST_MASK})")
     parser.add_argument("--timeout", type=int, default=30, help="per-request timeout in seconds")
     args = parser.parse_args()
 
@@ -180,6 +245,11 @@ def main():
     if not specs:
         print("! no mapped model found in the API response - nothing to write")
         return 1
+
+    # Keep the cost-estimate tab in mask.html in step with the collected prices.
+    mask_changed = update_mask_cost(args.mask, specs)
+    if mask_changed:
+        print(f"  updated COST_MODELS snapshot in {args.mask}")
 
     counts = {
         "total": len(mapping),
