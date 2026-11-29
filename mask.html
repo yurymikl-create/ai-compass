@@ -78,6 +78,7 @@
         <button class="mode-btn active" id="tab-mask" onclick="showMode('mask')"><span class="lang-ru" style="display: none;">🎭 Маскировать</span><span class="lang-en">🎭 Mask</span></button>
         <button class="mode-btn" id="tab-check" onclick="showMode('check')"><span class="lang-ru" style="display: none;">🔍 Проверить документ</span><span class="lang-en">🔍 Check a document</span></button>
         <button class="mode-btn" id="tab-cost" onclick="showMode('cost')"><span class="lang-ru" style="display: none;">💸 Оценка стоимости ИИ</span><span class="lang-en">💸 AI cost estimate</span></button>
+        <button class="mode-btn" id="tab-prep" onclick="showMode('prep')"><span class="lang-ru" style="display: none;">📦 Подготовка данных</span><span class="lang-en">📦 Prepare for AI</span></button>
     </div>
 
     <div id="loaded-banner" class="banner" style="display:none; background:#eff6ff; border:1px solid #bfdbfe; color:#1e40af;">
@@ -226,6 +227,55 @@
             <div id="cost-table"></div>
         </div>
     </section>
+    <section id="mode-prep" class="hidden">
+        <div class="banner" style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;">
+            <span class="lang-ru" style="display: none;">Соберите разноплановые файлы в один Markdown-файл: текст разбивается на куски под контекст выбранной модели (или нужный размер) и «ужимается», а сверху встраивается список кусков с источниками и размерами — чтобы быстро ориентироваться. Всё локально, ничего не отправляется.</span>
+            <span class="lang-en">Combine heterogeneous files into one Markdown file: the text is split into chunks sized for a chosen model's context (or a target size) and trimmed, with a list of chunks (source, tokens, preview) embedded at the top for quick navigation. Everything runs locally — nothing is sent.</span>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">1. Файлы</span><span class="lang-en">1. Files</span></h2>
+            <p class="hint"><span class="lang-ru" style="display: none;">Берутся уже загруженные файлы (общие для всех вкладок). Поддерживаются текстовые и .docx. Картинки/бинарные/.zip отмечаются в манифесте как пропущенные.</span><span class="lang-en">Uses the already-loaded files (shared across tabs). Text files and .docx are supported. Images/binary/.zip are noted as skipped in the manifest.</span></p>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">2. Параметры</span><span class="lang-en">2. Settings</span></h2>
+            <div class="row">
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Бюджет куска</span><span class="lang-en">Chunk budget</span>
+                    <select id="prep-budgetmode">
+                        <option value="model"><span class="lang-ru" style="display:none;">по контексту модели</span><span class="lang-en">per model context</span></option>
+                        <option value="fixed"><span class="lang-ru" style="display:none;">фиксированный</span><span class="lang-en">fixed tokens</span></option>
+                    </select>
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Модель</span><span class="lang-en">Model</span>
+                    <select id="prep-model"></select>
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Кусок, токенов</span><span class="lang-en">Chunk tokens</span>
+                    <input type="number" id="prep-fixed" value="4000" min="100" step="100" style="width:110px">
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Резерв, %</span><span class="lang-en">Reserve %</span>
+                    <input type="number" id="prep-reserve" value="40" min="0" max="90" step="5" style="width:80px">
+                </label>
+            </div>
+            <div class="row">
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Перекрытие, токенов</span><span class="lang-en">Overlap tokens</span>
+                    <input type="number" id="prep-overlap" value="0" min="0" step="50" style="width:100px">
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Макс. суммарно, токенов (0 = без)</span><span class="lang-en">Max total tokens (0 = none)</span>
+                    <input type="number" id="prep-maxtotal" value="0" min="0" step="1000" style="width:120px">
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><input type="checkbox" id="prep-mask" style="width:auto;margin:0;"> <span class="lang-ru" style="display: none;">Замаскировать чувствительные данные перед подготовкой</span><span class="lang-en">Mask sensitive data before preparing</span></label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><input type="checkbox" id="prep-jsonl" style="width:auto;margin:0;"> <span class="lang-ru" style="display: none;">Скачать также .jsonl</span><span class="lang-en">Also download .jsonl</span></label>
+            </div>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">3. Результат</span><span class="lang-en">3. Result</span></h2>
+            <div id="prep-summary"><p class="hint">…</p></div>
+            <div class="out" id="prep-preview" style="min-height:120px;max-height:280px;overflow:auto;"></div>
+            <div class="row">
+                <button class="act" onclick="prepRun(true)"><span class="lang-ru" style="display: none;">Подготовить и скачать .md</span><span class="lang-en">Prepare &amp; download .md</span></button>
+                <span class="hint" id="prep-status"></span>
+            </div>
+        </div>
+    </section>
     <details>
         <summary><span class="lang-ru" style="display: none;">Как это работает</span><span class="lang-en">How it works</span></summary>
         <ol class="lang-ru" style="display: none;">
@@ -347,14 +397,17 @@ function showMode(mode) {
     document.getElementById('mode-mask').classList.toggle('hidden', mode !== 'mask');
     document.getElementById('mode-check').classList.toggle('hidden', mode !== 'check');
     document.getElementById('mode-cost').classList.toggle('hidden', mode !== 'cost');
+    document.getElementById('mode-prep').classList.toggle('hidden', mode !== 'prep');
     document.getElementById('tab-mask').classList.toggle('active', mode === 'mask');
     document.getElementById('tab-check').classList.toggle('active', mode === 'check');
     document.getElementById('tab-cost').classList.toggle('active', mode === 'cost');
+    document.getElementById('tab-prep').classList.toggle('active', mode === 'prep');
     CURRENT_MODE = mode;
     if (mode === 'cost') { switchLang(LANG); }
     if (LOADED_FILES.length) {
         if (mode === 'cost') costRun();
         else if (mode === 'check') runCheck();
+        else if (mode === 'prep') prepRun(false);
         else reindex();
     }
 }
@@ -1204,6 +1257,124 @@ async function onFilesPicked(files) {
     else reindex();
 }
 
+var PREP_RESULT = null;
+function prepBudgetTokens() {
+    var mode = document.getElementById('prep-budgetmode').value;
+    if (mode === 'fixed') { var v = Number(document.getElementById('prep-fixed').value); return v > 0 ? v : 4000; }
+    var sel = document.getElementById('prep-model').value;
+    var m = COST_MODELS.filter(function (x) { return x.id === sel; })[0] || COST_MODELS[0];
+    var reserve = Number(document.getElementById('prep-reserve').value) || 0;
+    var use = 100 - Math.max(0, Math.min(90, reserve));
+    return Math.max(100, Math.floor(m.context * use / 100));
+}
+function chunkText(text, budgetTokens, overlapTokens) {
+    var s = String(text || '');
+    if (!s.length) return [''];
+    var charsPer = Math.max(1, Math.round(budgetTokens * 4));
+    var overlapChars = Math.max(0, Math.round((overlapTokens || 0) * 4));
+    var out = [], start = 0, ln = s.length;
+    while (start < ln) {
+        var next = start + charsPer;
+        if (next < ln) { var nl = s.lastIndexOf('\n', next); if (nl > start + charsPer * 0.5) next = nl + 1; }
+        out.push(s.slice(start, next));
+        if (next >= ln) break;
+        start = Math.max(start + 1, next - overlapChars);
+    }
+    return out;
+}
+function prepMaskText(text) {
+    var cands = collectAuto(text);
+    cands.sort(function (a, b) { var pa = PRIORITY[a.type] || 0, pb = PRIORITY[b.type] || 0; if (pa !== pb) return pb - pa; return (b.end - b.start) - (a.end - a.start); });
+    var covered = new Uint8Array(text.length), accepted = [];
+    cands.forEach(function (c) { var free = true; for (var i = c.start; i < c.end; i++) { if (covered[i]) { free = false; break; } } if (!free) return; for (var j = c.start; j < c.end; j++) covered[j] = 1; accepted.push(c); });
+    accepted.sort(function (a, b) { return a.start - b.start; });
+    var counters = {}, seen = {};
+    accepted.forEach(function (m) { var k = m.normalize || m.value; if (!seen[k]) { counters[m.label] = (counters[m.label] || 0) + 1; seen[k] = m.label + '_' + counters[m.label]; } m.token = seen[k]; });
+    var out = '', pos = 0;
+    accepted.forEach(function (m) { var del = (m.reversible === false || m.strategy === 'delete'); out += text.slice(pos, m.start) + (del ? '[REDACTED]' : '[' + m.token + ']'); pos = m.end; });
+    return out + text.slice(pos);
+}
+async function prepBuild() {
+    var files = LOADED_FILES || [];
+    if (!files.length) return null;
+    var mask = document.getElementById('prep-mask').checked;
+    var budget = prepBudgetTokens();
+    var overlap = Number(document.getElementById('prep-overlap').value) || 0;
+    var maxTotal = Number(document.getElementById('prep-maxtotal').value) || 0;
+    var chunks = [], skipped = [], perFile = [], totalTokens = 0, gid = 1;
+    for (var fi = 0; fi < files.length; fi++) {
+        var f = files[fi], lower = (f.name || '').toLowerCase(), txt = null;
+        if (lower.endsWith('.docx')) { try { txt = await readDocx(f); } catch (e) { txt = null; } }
+        else if (costIsText(lower) || costIsCode(lower)) { try { txt = await f.text(); } catch (e) { txt = null; } }
+        else { skipped.push(f.name + ': ' + t('не текстовый (пропущен)', 'not text (skipped)')); continue; }
+        if (!txt) { skipped.push(f.name + ': ' + t('не удалось прочитать текст', 'could not read text')); continue; }
+        if (mask) txt = prepMaskText(txt);
+        var pieces = chunkText(txt, budget, overlap);
+        perFile.push({ name: f.name, pieces: pieces.length, tokens: costTokensText(txt, costIsCode(lower)) });
+        pieces.forEach(function (p) { var pc = costTokensText(p, false); totalTokens += pc; chunks.push({ id: gid, source: f.name, tokens: pc, preview: p.replace(/\s+/g, ' ').slice(0, 80), content: p }); gid++; });
+    }
+    var truncated = false;
+    if (maxTotal > 0 && totalTokens > maxTotal) {
+        var keep = [], acc = 0;
+        chunks.forEach(function (c) { if (acc + c.tokens <= maxTotal) { keep.push(c); acc += c.tokens; } else truncated = true; });
+        chunks = keep; totalTokens = acc;
+        if (truncated) skipped.push(t('усечено до ' + maxTotal + ' токенов', 'truncated to ' + maxTotal + ' tokens'));
+    }
+    return { chunks: chunks, skipped: skipped, perFile: perFile, totalTokens: totalTokens, budget: budget, truncated: truncated, files: files.length };
+}
+
+function buildPrepMd(res) {
+    var md = '# ' + t('Подготовленные данные для ИИ', 'Prepared data for AI') + '\n\n';
+    md += '## ' + t('Манифест', 'Manifest') + '\n\n';
+    md += '- ' + t('Файлов:', 'Files:') + ' ' + res.files + '\n';
+    md += '- ' + t('Кусков:', 'Chunks:') + ' ' + res.chunks.length + '\n';
+    md += '- ' + t('Суммарно токенов:', 'Total tokens:') + ' ' + res.totalTokens + '\n';
+    md += '- ' + t('Бюджет куска (токенов):', 'Chunk budget (tokens):') + ' ' + res.budget + '\n';
+    md += (res.truncated ? '- ⚠️ ' + t('Усечено до лимита', 'Truncated to the limit') + '\n' : '');
+    md += '\n| # | ' + t('Источник', 'Source') + ' | ' + t('Токены', 'Tokens') + ' | ' + t('Превью', 'Preview') + ' |\n';
+    md += '|---|------|------|------|\n';
+    res.chunks.forEach(function (c) { md += '| ' + c.id + ' | ' + esc(c.source) + ' | ' + c.tokens + ' | ' + esc(c.preview) + ' |\n'; });
+    if (res.skipped.length) {
+        md += '\n### ' + t('Пропущено', 'Skipped') + '\n';
+        res.skipped.forEach(function (s) { md += '- ' + esc(s) + '\n'; });
+    }
+    md += '\n---\n\n';
+    res.chunks.forEach(function (c) { md += '## ' + t('Кусок', 'Chunk') + ' ' + String(c.id).padStart(2, '0') + ' — ' + esc(c.source) + '\n\n' + c.content + '\n\n'; });
+    return md;
+}
+function buildJsonl(res) {
+    return res.chunks.map(function (c) { return JSON.stringify({ id: c.id, source: c.source, tokens: c.tokens, preview: c.preview, content: c.content }); }).join('\n') + '\n';
+}
+async function prepRun(doDownload) {
+    var status = document.getElementById('prep-status');
+    var sum = document.getElementById('prep-summary');
+    var prev = document.getElementById('prep-preview');
+    if (!LOADED_FILES.length) { if (status) status.textContent = t('Сначала загрузите файл(ы).', 'Load file(s) first.'); return; }
+    var res = await prepBuild();
+    if (!res) return;
+    PREP_RESULT = res;
+    var md = buildPrepMd(res);
+    if (sum) sum.innerHTML = '<p><strong>' + t('Подготовлено: ', 'Prepared: ') + '</strong>' + res.chunks.length + ' ' + t('кусков', 'chunks') + ' · ' + res.totalTokens + ' ' + t('токенов', 'tokens') + ' · ' + t('бюджет куска', 'chunk budget') + ' ' + res.budget + '</p>';
+    if (prev) prev.textContent = md.slice(0, 1400) + (md.length > 1400 ? '\n…' : '');
+    if (doDownload) {
+        downloadBlob('ai-compass-prepared.md', new TextEncoder().encode(md), 'text/markdown;charset=utf-8');
+        if (document.getElementById('prep-jsonl').checked) downloadBlob('ai-compass-prepared.jsonl', new TextEncoder().encode(buildJsonl(res)), 'application/x-ndjson');
+        if (status) status.textContent = t('Файл скачан ✓', 'Downloaded ✓');
+    } else if (status) status.textContent = t('Превью готово (скачать — кнопкой)', 'Preview ready (download via button)');
+}
+function prepInit() {
+    var sel = document.getElementById('prep-model'); if (!sel) return;
+    COST_MODELS.forEach(function (m) { var o = document.createElement('option'); o.value = m.id; o.textContent = m.label; sel.appendChild(o); });
+    function syncBudgetMode() {
+        var m = document.getElementById('prep-budgetmode').value;
+        var elModel = document.getElementById('prep-model'); if (elModel) elModel.style.display = m === 'model' ? '' : 'none';
+        var elFix = document.getElementById('prep-fixed'); if (elFix) elFix.style.display = m === 'model' ? 'none' : '';
+    }
+    var bm = document.getElementById('prep-budgetmode'); if (bm) bm.addEventListener('change', function () { syncBudgetMode(); if (LOADED_FILES.length) prepRun(false); });
+    syncBudgetMode();
+    ['prep-model', 'prep-fixed', 'prep-reserve', 'prep-overlap', 'prep-maxtotal', 'prep-mask', 'prep-jsonl'].forEach(function (id) { var el = document.getElementById(id); if (el) el.addEventListener('change', function () { if (LOADED_FILES.length) prepRun(false); }); });
+}
+
 document.addEventListener('DOMContentLoaded', function () {
     var mf = document.getElementById('mask-file'); if (mf) mf.addEventListener('change', function () { onFilesPicked(mf.files); });
     var cf0 = document.getElementById('check-file'); if (cf0) cf0.addEventListener('change', function () { onFilesPicked(cf0.files); });
@@ -1212,11 +1383,13 @@ document.addEventListener('DOMContentLoaded', function () {
     var kf = document.getElementById('key-file');
     if (kf) kf.addEventListener('change', onKeyFile);
     costInit();
+    prepInit();
     switchLang('en');
     showMode('mask');
     renderAll();
     if (location.hash === '#cost') showMode('cost');
     else if (location.hash === '#check') showMode('check');
+    else if (location.hash === '#prep') showMode('prep');
 });
 </script>
 </body>

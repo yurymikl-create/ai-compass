@@ -376,6 +376,41 @@
     ok(g, 'shared file drives the check report', /🔴|🟠/.test(document.getElementById('check-report').textContent), 'check ran from shared file');
 }
 
+async function prepChecks() {
+    var g = 'prep:' + PAGE;
+    if (!document.getElementById('tab-prep') || !document.getElementById('mask-input')) return;
+    ok(g, 'prep tab added', !!document.getElementById('tab-prep'), 'tab present');
+
+    window.LOADED_FILES = [
+        new File(['Первый файл. Иван Петров ivan@example.by.\n'.repeat(3)], 'a.txt', { type: 'text/plain' }),
+        new File(['fake'], 'img.png', { type: 'image/png' })
+    ];
+    document.getElementById('prep-budgetmode').value = 'fixed';
+    document.getElementById('prep-fixed').value = '200';
+    document.getElementById('prep-maxtotal').value = '0';
+    document.getElementById('prep-mask').checked = false;
+
+    var res = await window.prepBuild();
+    ok(g, 'prep builds chunks', !!res && res.chunks.length >= 1, res ? res.chunks.length + ' chunks' : 'null');
+    ok(g, 'prep marks binary as skipped', !!res && res.skipped.some(function (s) { return /png/i.test(s); }), res ? res.skipped.join('; ') : 'none');
+    var budget = window.prepBudgetTokens();
+    ok(g, 'chunk budget respected', !!res && res.chunks.every(function (c) { return c.tokens <= budget * 1.2; }), 'budget=' + budget);
+
+    var md = window.buildPrepMd(res);
+    ok(g, 'markdown has manifest table', md.indexOf('| # |') !== -1, 'manifest table');
+    ok(g, 'markdown has chunk sections', md.indexOf('\n## ') !== -1, 'chunk headings present');
+
+    var jl = window.buildJsonl(res);
+    var firstOkay = false; try { JSON.parse(jl.split('\n')[0]); firstOkay = true; } catch (e) { firstOkay = false; }
+    ok(g, 'jsonl builds valid rows', firstOkay && jl.trim().length > 0, 'first line parses');
+
+    document.getElementById('prep-mask').checked = true;
+    var resm = await window.prepBuild();
+    var mdm = window.buildPrepMd(resm);
+    ok(g, 'mask option strips sensitive values', mdm.indexOf('ivan@example.by') === -1, 'no email left in output');
+    document.getElementById('prep-mask').checked = false;
+}
+
 document.addEventListener('DOMContentLoaded', async function () {
     try {
       var internal = basicChecks();
@@ -384,6 +419,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       await rankingsChecks();
       await maskerChecks();
       await costChecks();
+      await prepChecks();
       await linkChecks(internal);
     } catch (e) {
       add(G, 'harness completed', 'fail', (e && e.message) + ' @ ' + (e && e.stack ? String(e.stack).split('\n')[1] : ''));
