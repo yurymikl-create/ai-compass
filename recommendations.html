@@ -101,14 +101,28 @@
         <p class="sub lang-ru" style="display: none;">Доступ к сервису, защита данных, рабочие правила и ответственность — в одной справке с пошаговыми действиями.</p>
 
         <div class="answer">
-            <p class="lang-en">Before you use AI, check three things: whether the provider allows use from Belarus, whether you have the right to transfer the chosen data, and whether the result can be applied without further review.</p>
-            <p class="lang-ru" style="display: none;">Перед использованием ИИ проверьте три вещи: допускает ли поставщик работу из Беларуси, имеете ли вы право передавать выбранные данные и можно ли применять результат без дополнительной проверки.</p>
+            <p class="lang-en"><strong>Objective of data preparation.</strong> Prior to transfer to an AI system, information shall be brought into a form that prevents any sensitive or confidential data from reaching the model and ensures optimal use of resources. The scope is not limited to personal data: all content not intended for external transmission is subject to removal or de-identification, including commercially confidential information, internal organizational data, and access secrets. The objective is achieved through three measures:</p>
+            <ol style="margin:0.5rem 0 0 1.2rem; padding:0;" class="lang-en">
+                <li><strong>Elimination of sensitive data.</strong> Personal data, confidential commercial information, access secrets, and other content not intended for transfer are removed or replaced with anonymised values before transmission. Where permissible, reversible restoration (de-masking) is retained to preserve data utility.</li>
+                <li><strong>Data minimization.</strong> Only required data is transferred to the AI: extraneous information overloads the context, increases token consumption and, consequently, processing costs.</li>
+                <li><strong>Structured representation.</strong> Data is submitted in the required format, with a table of contents (manifest) and segmented to the model's context limit, preventing content truncation and supporting work with large data sets.</li>
+            </ol>
+            <p class="lang-en" style="margin-top:0.6rem;"><strong>Notes.</strong> Preparation runs locally, in your browser, without sending sensitive data to external servers. De-identification does not waive statutory or contractual obligations: personal data — Law No. 99-Z; commercial information — contract and confidentiality terms; access secrets, if exposed, must be replaced or revoked. Visible substitution does not guarantee anonymity.</p>
+            <p class="lang-ru" style="display: none; margin-top:0.6rem;"><strong>Задача подготовки данных.</strong> Перед передачей в ИИ-систему информация приводится к виду, исключающему попадание в модель любых чувствительных и конфиденциальных сведений и обеспечивающему оптимальный расход ресурсов. Задача не ограничивается персональными данными: устранению подлежат любые сведения, не предназначенные для внешней передачи, — коммерчески конфиденциальная информация, внутренние данные организации, секреты доступа. Задача решается тремя мерами:</p>
+            <ol style="margin:0.5rem 0 0 1.2rem; padding:0; display:none;" class="lang-ru">
+                <li><strong>Устранение чувствительных данных.</strong> Персональные данные, конфиденциальная коммерческая информация, секреты доступа и прочие сведения, не предназначенные для передачи, удаляются либо заменяются обезличенными значениями до передачи. Где допустимо, сохраняется возможность обратного восстановления значений (демаскирование).</li>
+                <li><strong>Минимизация объёма.</strong> В ИИ передаются только необходимые данные: избыточная информация перегружает контекст, увеличивает расход токенов и, соответственно, стоимость обработки.</li>
+                <li><strong>Структурированное представление.</strong> Данные предоставляются в требуемом формате с оглавлением (манифестом) и нарезкой по лимиту контекста модели, что исключает обрезание содержимого и позволяет работать с большими массивами информации.</li>
+            </ol>
+            <p class="lang-ru" style="display: none;"><strong>Примечания.</strong> Подготовка выполняется локально, в вашем браузере, без передачи чувствительных данных на внешние серверы. Обезличивание не снимает правовых и договорных обязательств: персональные данные — Закон № 99-З; коммерческая информация — условия договоров и режим конфиденциальности; секреты доступа при раскрытии подлежат замене или отзыву. Видимая замена значений не гарантирует анонимность.</p>
         </div>
 
         <div class="actions">
             <a class="btn" href="#checks"><span class="lang-en">Three checks</span><span class="lang-ru" style="display: none;">Три проверки</span></a>
             <a class="btn ghost" href="#data"><span class="lang-en">What can be shared</span><span class="lang-ru" style="display: none;">Что можно передавать</span></a>
             <a class="btn ghost" href="mask.html"><span class="lang-en">Prepare your data for AI</span><span class="lang-ru" style="display: none;">Сначала подготовить данные к ИИ</span></a>
+            <a class="btn ghost" href="mask.html#cost"><span class="lang-en">💸 Estimate cost</span><span class="lang-ru" style="display: none;">💸 Оценить стоимость</span></a>
+            <a class="btn ghost" href="mask.html#prep"><span class="lang-en">📦 Assemble a file</span><span class="lang-ru" style="display: none;">📦 Собрать в файл</span></a>
         </div>
 
         <p class="note lang-en">Reference information, not an individual legal opinion. Service terms and legislation can change.</p>
@@ -143,8 +157,8 @@
                 </div>
                 <div class="card">
                     <h3><span class="lang-en">Result</span><span class="lang-ru" style="display: none;">Результат</span></h3>
-                    <p class="lang-en">Who will check facts, calculations, legal conclusions and the consequences of using the answer? For important decisions, name a responsible person in advance.</p>
-                    <p class="lang-ru" style="display: none;">Кто проверит факты, расчёты, правовые выводы и последствия применения ответа? Для важных решений заранее назначьте ответственного человека.</p>
+                    <p class="lang-en">Verify facts and calculations against a primary source. A confident tone is not proof.</p>
+                    <p class="lang-ru" style="display: none;">Сверяйте факты и расчёты с первоисточником. Уверенный тон не является доказательством.</p>
                 </div>
             </div>
             <div class="callout">
@@ -199,8 +213,8 @@
                 <p class="lang-ru" style="display: none;">Закон № 99-З «О защите персональных данных» распространяется на любую обработку, включая загрузку в ИИ. Неважно, используете вы внешний чат или локальную модель — правовое основание должно быть в любом случае.</p>
             </div>
             <div class="callout">
-                <p class="lang-en">Replacing a name with "Employee 1" does not guarantee anonymisation. A person can sometimes be identified by position, amount, date or other details. Our own masker hides identifiers before you send anything: <a href="mask.html">open the masker</a>. It works in your browser and does not send the text anywhere.</p>
-                <p class="lang-ru" style="display: none;">Замена ФИО на «Сотрудник 1» не гарантирует обезличивания. Человека иногда можно определить по должности, сумме, дате или другим признакам. Наш маскировщик скрывает идентификаторы до отправки: <a href="mask.html">открыть маскировщик</a>. Он работает в браузере и никуда не отправляет текст.</p>
+                <p class="lang-en">Replacing a name with "Employee 1" does not guarantee anonymisation. A person can sometimes be identified by position, amount, date or other details. Our local tool removes sensitive and confidential data, estimates processing cost and assembles a file: <a href="mask.html">prepare your data</a>. It works in your browser and never sends the text anywhere.</p>
+                <p class="lang-ru" style="display: none;">Замена ФИО на «Сотрудник 1» не гарантирует обезличивания. Человека иногда можно определить по должности, сумме, дате или другим признакам. Наш локальный инструмент устраняет чувствительные и конфиденциальные данные, оценивает стоимость обработки и собирает файл: <a href="mask.html">подготовить данные</a>. Он работает в браузере и никуда не отправляет текст.</p>
             </div>
         </section>
         <section id="service" aria-labelledby="service-h">
@@ -233,8 +247,8 @@
             <ol class="steps">
                 <li>
                     <strong><span class="lang-en">1. Define the task</span><span class="lang-ru" style="display: none;">1. Определите задачу</span></strong>
-                    <span class="lang-en">Start with learning, editing text or open information. Do not start with a real document.</span>
-                    <span class="lang-ru" style="display: none;">Начните с обучения, редактирования текста или общедоступной информации. Не начинайте с реального документа.</span>
+                    <span class="lang-en">The goal: remove any sensitive and confidential data from what you send, send the minimum, and present the prepared content in the format you need, with a table of contents. Our local tool does this — <a href="mask.html">prepare your data</a>.</span>
+                    <span class="lang-ru" style="display: none;">Задача: устранить чувствительные и конфиденциальные данные из того, что вы отправляете, передавать минимум и подавать подготовленный контент в нужном формате с оглавлением. Наш локальный инструмент делает это сам — <a href="mask.html">подготовить данные</a>.</span>
                 </li>
                 <li>
                     <strong><span class="lang-en">2. Check the service terms</span><span class="lang-ru" style="display: none;">2. Проверьте условия сервиса</span></strong>
@@ -247,9 +261,9 @@
                     <span class="lang-ru" style="display: none;">Используйте таблицу выше. Если категория неясна, считайте данные более строгой категорией.</span>
                 </li>
                 <li>
-                    <strong><span class="lang-en">4. Remove what is not needed</span><span class="lang-ru" style="display: none;">4. Уберите лишнее</span></strong>
-                    <span class="lang-en">Pass the minimum. Where possible, replace real values with a synthetic example, and hide identifiers with our masker: <a href="mask.html">open the masker</a>.</span>
-                    <span class="lang-ru" style="display: none;">Передавайте минимум. Где возможно, замените реальные значения синтетическим примером, а идентификаторы скройте нашим маскировщиком: <a href="mask.html">открыть маскировщик</a>.</span>
+                    <strong><span class="lang-en">4. Prepare the data (our local tool)</span><span class="lang-ru" style="display: none;">4. Подготовьте данные (наш локальный инструмент)</span></strong>
+                    <span class="lang-en">Analyze for sensitive data, mask it, estimate the processing cost, and assemble into a file (Markdown/JSONL) — <a href="mask.html">mask</a> · <a href="mask.html#cost">estimate cost</a> · <a href="mask.html#prep">assemble a file</a>.</span>
+                    <span class="lang-ru" style="display: none;">Проанализируйте на чувствительные данные, замаскируйте, оцените стоимость и соберите в файл (Markdown/JSONL) — <a href="mask.html">маскировать</a> · <a href="mask.html#cost">оценить стоимость</a> · <a href="mask.html#prep">собрать в файл</a>.</span>
                 </li>
                 <li>
                     <strong><span class="lang-en">5. Set up the account</span><span class="lang-ru" style="display: none;">5. Настройте аккаунт</span></strong>
@@ -258,8 +272,8 @@
                 </li>
                 <li>
                     <strong><span class="lang-en">6. Check the result</span><span class="lang-ru" style="display: none;">6. Проверьте результат</span></strong>
-                    <span class="lang-en">For important facts, open the primary source. A confident tone is not proof. Decide in advance who approves the result.</span>
-                    <span class="lang-ru" style="display: none;">Для важных фактов откройте первоисточник. Уверенный тон не является доказательством. Заранее решите, кто утверждает результат.</span>
+                    <span class="lang-en">For important facts, open the primary source. A confident tone is not proof.</span>
+                    <span class="lang-ru" style="display: none;">Для важных фактов откройте первоисточник. Уверенный тон не является доказательством.</span>
                 </li>
             </ol>
             <p class="note lang-en">For a work task, check the employer's rules first and use an approved tool. A personal subscription is not a corporate permission.</p>
