@@ -234,7 +234,7 @@
         </div>
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">1. Файлы</span><span class="lang-en">1. Files</span></h2>
-            <p class="hint"><span class="lang-ru" style="display: none;">Берутся уже загруженные файлы (общие для всех вкладок). Поддерживаются текстовые, .docx и .zip (из архива берутся текстовые записи). Картинки и прочие бинарные отмечаются в манифесте как пропущенные.</span><span class="lang-en">Uses the already-loaded files (shared across tabs). Text files, .docx and .zip (its text entries) are supported. Images and other binary files are noted as skipped in the manifest.</span></p>
+            <p class="hint"><span class="lang-ru" style="display: none;">Берутся уже загруженные файлы (общие для всех вкладок). Поддерживаются текстовые, .docx, текстовые записи .zip и .pdf (текстовый слой). Изображения и сканы не встраиваются, но учитываются в токенах и перечисляются в манифесте.</span><span class="lang-en">Uses the already-loaded files (shared across tabs). Text files, .docx, .zip text entries and .pdf (text layer) are supported. Images and scans are not embedded but are counted in tokens and listed in the manifest.</span></p>
         </div>
         <div class="card">
             <h2><span class="lang-ru" style="display: none;">2. Параметры</span><span class="lang-en">2. Settings</span></h2>
@@ -1314,7 +1314,7 @@ async function readZipTexts(file) {
                 var data = b.slice(dataStart, dataStart + csize);
                 var txt = null;
                 if (method === 0) txt = new TextDecoder().decode(data);
-                else if (method === 8) { try { txt = await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text(); } catch (e) { txt = null; } }
+                else if (method === 8) { var dec2 = await inflateRawDeflate(data); txt = dec2 ? new TextDecoder().decode(dec2) : null; }
                 if (txt != null && txt.trim()) entries.push({ name: name, text: txt });
                 else skipped.push(name + ': ' + t('не прочитан', 'not read'));
             } else skipped.push(name + ': ' + t('пропущен (размер/лимит)', 'skipped (size/limit)'));
@@ -1323,6 +1323,54 @@ async function readZipTexts(file) {
     }
     return { entries: entries, skipped: skipped };
 }
+function inflateTimeout(p) {
+    return Promise.race([p, new Promise(function (res) { setTimeout(function () { res(null); }, 1500); })]);
+}
+function inflateZlib(d) {
+    if (!d || d.length < 2 || d[0] !== 0x78) return Promise.resolve(null);
+    var p = new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer()
+        .then(function (buf) { return new Uint8Array(buf); }).catch(function () { return null; });
+    return inflateTimeout(p);
+}
+function inflateRawDeflate(d) {
+    if (!d || !d.length) return Promise.resolve(null);
+    var p = new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer()
+        .then(function (buf) { return new Uint8Array(buf); }).catch(function () { return null; });
+    return inflateTimeout(p);
+}
+function pdfDecodeStr(s) {
+    return String(s)
+        .replace(/\\([nrtbf()\\])/g, function (_, c) { return c === 'n' ? '\n' : c === 'r' ? '\r' : c === 't' ? '\t' : c; })
+        .replace(/\\\d{1,3}/g, function (o) { return String.fromCharCode(parseInt(o.slice(1), 8)); });
+}
+function pdfTextFromBlock(block) {
+    var parts = [], m;
+    var reLit = /\(((?:\\.|[^\\()])*)\)\s*Tj/g;
+    while ((m = reLit.exec(block)) !== null) parts.push(pdfDecodeStr(m[1]));
+    var reTJ = /\[((?:\\.|[^\]])*)\]\s*TJ/g;
+    while ((m = reTJ.exec(block)) !== null) {
+        var line = '', reEl = /\(((?:\\.|[^\\()])*)\)/g, e;
+        while ((e = reEl.exec(m[1])) !== null) line += pdfDecodeStr(e[1]);
+        if (line) parts.push(line);
+    }
+    return parts.join(' ');
+}
+async function pdfText(file) {
+    var buf = new Uint8Array(await file.arrayBuffer());
+    var s = ''; for (var i = 0; i < buf.length; i++) s += String.fromCharCode(buf[i]);
+    var re = /stream\r?\n/g, segs = [], idx;
+    while ((idx = re.exec(s)) !== null) { var st = re.lastIndex, es = s.indexOf('endstream', st); if (es < 0) break; segs.push(buf.slice(st, es).slice(0, 200000)); }
+    function bytesStr(u) { var o = ''; for (var i = 0; i < u.length; i++) o += String.fromCharCode(u[i]); return o; }
+    var text = [], m;
+    for (var k = 0; k < segs.length; k++) {
+        var dec = await inflateZlib(segs[k]);
+        var content = dec ? bytesStr(dec) : bytesStr(segs[k]);
+        var reB = /BT([\s\S]*?)ET/g;
+        while ((m = reB.exec(content)) !== null) { var p = pdfTextFromBlock(m[1]); if (p) text.push(p); }
+    }
+    var images = (s.match(/\/Image\b/g) || []).length;
+    return { text: text.join('\n'), hasText: /\S/.test(text.join('\n')), images: images };
+}
 async function prepBuild() {
     var files = LOADED_FILES || [];
     if (!files.length) return null;
@@ -1330,7 +1378,7 @@ async function prepBuild() {
     var budget = prepBudgetTokens();
     var overlap = Number(document.getElementById('prep-overlap').value) || 0;
     var maxTotal = Number(document.getElementById('prep-maxtotal').value) || 0;
-    var chunks = [], skipped = [], perFile = [], totalTokens = 0, gid = 1;
+    var chunks = [], skipped = [], perFile = [], assets = [], totalTokens = 0, gid = 1;
     for (var fi = 0; fi < files.length; fi++) {
         var f = files[fi], lower = (f.name || '').toLowerCase();
         if (lower.endsWith('.zip')) {
@@ -1346,6 +1394,22 @@ async function prepBuild() {
             }
             continue;
         }
+        if (lower.endsWith('.pdf')) {
+            var p = await pdfText(f);
+            if (p.hasText) {
+                if (mask) p.text = prepMaskText(p.text);
+                var pp = chunkText(p.text, budget, overlap);
+                perFile.push({ name: f.name, pieces: pp.length, tokens: costTokensText(p.text, false) });
+                pp.forEach(function (x) { var pc = costTokensText(x, false); totalTokens += pc; chunks.push({ id: gid, source: f.name, tokens: pc, preview: x.replace(/\s+/g, ' ').slice(0, 80), content: x }); gid++; });
+            } else {
+                assets.push({ name: f.name, kind: 'pdf-scan', tokens: p.images * 1000, note: t('скан, без текстового слоя (OCR офлайн недоступен)', 'scan, no text layer (OCR offline unavailable)') });
+                totalTokens += p.images * 1000;
+                continue;
+            }
+            if (p.images > 0) { assets.push({ name: f.name, kind: 'image', tokens: p.images * 1000, note: t('изображения в PDF, не встроены (≈1000 тк/шт)', 'PDF images, not embedded (≈1000 tk each)') }); totalTokens += p.images * 1000; }
+            continue;
+        }
+        if (costIsImage(lower)) { totalTokens += 1000; assets.push({ name: f.name, kind: 'image', tokens: 1000, note: t('изображение, не встроено (≈1000 тк)', 'image, not embedded (≈1000 tk)') }); continue; }
         var txt = null;
         if (lower.endsWith('.docx')) { try { txt = await readDocx(f); } catch (e) { txt = null; } }
         else if (costIsText(lower) || costIsCode(lower)) { try { txt = await f.text(); } catch (e) { txt = null; } }
@@ -1363,7 +1427,7 @@ async function prepBuild() {
         chunks = keep; totalTokens = acc;
         if (truncated) skipped.push(t('усечено до ' + maxTotal + ' токенов', 'truncated to ' + maxTotal + ' tokens'));
     }
-    return { chunks: chunks, skipped: skipped, perFile: perFile, totalTokens: totalTokens, budget: budget, truncated: truncated, files: files.length };
+    return { chunks: chunks, skipped: skipped, assets: assets, perFile: perFile, totalTokens: totalTokens, budget: budget, truncated: truncated, files: files.length };
 }
 
 function buildPrepMd(res) {
@@ -1380,6 +1444,11 @@ function buildPrepMd(res) {
     if (res.skipped.length) {
         md += '\n### ' + t('Пропущено', 'Skipped') + '\n';
         res.skipped.forEach(function (s) { md += '- ' + esc(s) + '\n'; });
+    }
+    if (res.assets && res.assets.length) {
+        var aTok = res.assets.reduce(function (s, a) { return s + (a.tokens || 0); }, 0);
+        md += '\n### ' + t('Не-текстовые ресурсы (не встроены, учтены в токенах)', 'Non-text assets (not embedded, counted in tokens)') + ' · ≈' + aTok + ' ' + t('тк', 'tk') + '\n';
+        res.assets.forEach(function (a) { md += '- ' + esc(a.name) + ' — ' + esc(a.note) + '\n'; });
     }
     md += '\n---\n\n';
     res.chunks.forEach(function (c) { md += '## ' + t('Кусок', 'Chunk') + ' ' + String(c.id).padStart(2, '0') + ' — ' + esc(c.source) + '\n\n' + c.content + '\n\n'; });

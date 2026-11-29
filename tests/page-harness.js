@@ -392,7 +392,7 @@ async function prepChecks() {
 
     var res = await window.prepBuild();
     ok(g, 'prep builds chunks', !!res && res.chunks.length >= 1, res ? res.chunks.length + ' chunks' : 'null');
-    ok(g, 'prep marks binary as skipped', !!res && res.skipped.some(function (s) { return /png/i.test(s); }), res ? res.skipped.join('; ') : 'none');
+    ok(g, 'prep counts images as non-text assets', !!res && res.assets.some(function (a) { return /png/i.test(a.name); }) && res.assets.some(function (a) { return (a.tokens || 0) >= 1000; }), res ? res.assets.map(function (a) { return a.name; }).join('; ') : 'no assets');
     var budget = window.prepBudgetTokens();
     ok(g, 'chunk budget respected', !!res && res.chunks.every(function (c) { return c.tokens <= budget * 1.2; }), 'budget=' + budget);
 
@@ -409,6 +409,18 @@ async function prepChecks() {
     var mdm = window.buildPrepMd(resm);
     ok(g, 'mask option strips sensitive values', mdm.indexOf('ivan@example.by') === -1, 'no email left in output');
     document.getElementById('prep-mask').checked = false;
+
+    // PDF: text layer is extracted
+    var pdfBytes = new TextEncoder().encode('%PDF-1.4\n1 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n2 0 obj\n<< /Type /Catalog /Pages 1 0 R >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 1 0 R /MediaBox [0 0 200 200] /Contents 4 0 R >>\nendobj\n4 0 obj\n<< /Length 50 >>\nstream\nBT /F1 12 Tf 72 720 Td (PDF text ivan@example.by here) Tj ET\nendstream\nendobj\ntrailer\n<< /Root 2 0 R >>\n%%EOF\n');
+    window.LOADED_FILES = [new File([pdfBytes], 'doc.pdf', { type: 'application/pdf' })];
+    var pfr = await window.prepBuild();
+    ok(g, 'pdf text layer extracted', !!pfr && pfr.chunks.some(function (c) { return /PDF text/.test(c.content); }), pfr ? pfr.chunks.map(function (c) { return c.tokens; }).join(',') : 'none');
+
+    // PDF: scan (no text layer) is marked as a non-text asset
+    var scanPdf = new TextEncoder().encode('%PDF-1.4\n1 0 obj\n<< /Length 20 >>\nstream\n<binary image payload>\nendstream\nendobj\ntrailer\n%%EOF\n');
+    window.LOADED_FILES = [new File([scanPdf], 'scan.pdf', { type: 'application/pdf' })];
+    var psr = await window.prepBuild();
+    ok(g, 'pdf scan marked as non-text asset', !!psr && psr.assets.some(function (a) { return a.kind === 'pdf-scan'; }), psr ? 'assets=' + psr.assets.length : 'no assets');
 
     // zip flattening
     var zbytes = window.buildDocxBytes('Архивный текст из zip с ivan@example.by');
