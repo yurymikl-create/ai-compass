@@ -75,7 +75,8 @@
     </div>
 
     <div class="modes">
-        <button class="mode-btn active" id="tab-mask" onclick="showMode('mask')"><span class="lang-ru" style="display: none;">🎭 Маскировать</span><span class="lang-en">🎭 Mask</span></button>
+        <button class="mode-btn active" id="tab-quick" onclick="showMode('quick')"><span class="lang-ru" style="display: none;">⚡ Быстрый старт</span><span class="lang-en">⚡ Quick start</span></button>
+        <button class="mode-btn" id="tab-mask" onclick="showMode('mask')"><span class="lang-ru" style="display: none;">🎭 Маскировать</span><span class="lang-en">🎭 Mask</span></button>
         <button class="mode-btn" id="tab-check" onclick="showMode('check')"><span class="lang-ru" style="display: none;">🔍 Проверить документ</span><span class="lang-en">🔍 Check a document</span></button>
         <button class="mode-btn" id="tab-cost" onclick="showMode('cost')"><span class="lang-ru" style="display: none;">💸 Оценка стоимости ИИ</span><span class="lang-en">💸 AI cost estimate</span></button>
         <button class="mode-btn" id="tab-prep" onclick="showMode('prep')"><span class="lang-ru" style="display: none;">📦 Подготовка данных</span><span class="lang-en">📦 Prepare for AI</span></button>
@@ -85,6 +86,40 @@
         <span class="lang-ru" style="display: none;">📎 Файл: <b class="loaded-name"></b>. Он общий для всех вкладок — переключайтесь и запускайте (проверить / маскировать / оценить стоимость) без повторной загрузки.</span>
         <span class="lang-en">📎 File: <b class="loaded-name"></b>. Shared across tabs — switch and run (check / mask / cost) without re-uploading.</span>
     </div>
+
+    <section id="mode-quick" class="hidden">
+        <div class="banner" style="background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;">
+            <span class="lang-ru" style="display: none;">Загрузите файл — мы его проанализируем, замаскируем и подготовим для ИИ в пару кликов. Ничего не отправляется: всё работает локально в браузере.</span>
+            <span class="lang-en">Upload a file — we will analyze it, mask it and prepare it for AI in a couple of clicks. Nothing is sent: everything runs locally in your browser.</span>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">1. Файл</span><span class="lang-en">1. File</span></h2>
+            <div class="row">
+                <input type="file" id="quick-files" multiple>
+            </div>
+            <p class="hint"><span class="lang-ru" style="display: none;">Текстовые, .docx, .zip и .pdf (текстовый слой). Файл становится общим для всех вкладок — детали можно доработать вручную позже.</span><span class="lang-en">Text, .docx, .zip and .pdf (text layer). The file is shared across all tabs — you can fine-tune details manually later.</span></p>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">2. Цель</span><span class="lang-en">2. Target</span></h2>
+            <div class="row">
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><span class="lang-ru" style="display: none;">Модель</span><span class="lang-en">Model</span>
+                    <select id="quick-model"></select>
+                </label>
+                <label style="font-weight:600;display:inline-flex;align-items:center;gap:.35rem;"><input type="checkbox" id="quick-jsonl" style="width:auto;margin:0;"> <span class="lang-ru" style="display: none;">Скачать также .jsonl</span><span class="lang-en">Also download .jsonl</span></label>
+            </div>
+            <p class="hint"><span class="lang-ru" style="display: none;">Размер куска берётся из контекста выбранной модели (резерв 40% под промпт и ответ).</span><span class="lang-en">Chunk size is taken from the chosen model's context (40% reserved for prompt and answer).</span></p>
+        </div>
+        <div class="card">
+            <h2><span class="lang-ru" style="display: none;">3. Результат</span><span class="lang-en">3. Result</span></h2>
+            <div id="quick-report"><p class="hint">…</p></div>
+            <div class="out" id="quick-mask" style="min-height:90px;"></div>
+            <p class="hint" id="quick-maskcount"></p>
+            <div class="row">
+                <button class="act" onclick="quickRun(true)"><span class="lang-ru" style="display: none;">Подготовить и скачать</span><span class="lang-en">Prepare &amp; download</span></button>
+                <span class="hint" id="quick-status"></span>
+            </div>
+        </div>
+    </section>
 
     <section id="mode-mask">
         <div class="card">
@@ -394,10 +429,12 @@ function switchLang(lang) {
 }
 
 function showMode(mode) {
+    document.getElementById('mode-quick').classList.toggle('hidden', mode !== 'quick');
     document.getElementById('mode-mask').classList.toggle('hidden', mode !== 'mask');
     document.getElementById('mode-check').classList.toggle('hidden', mode !== 'check');
     document.getElementById('mode-cost').classList.toggle('hidden', mode !== 'cost');
     document.getElementById('mode-prep').classList.toggle('hidden', mode !== 'prep');
+    document.getElementById('tab-quick').classList.toggle('active', mode === 'quick');
     document.getElementById('tab-mask').classList.toggle('active', mode === 'mask');
     document.getElementById('tab-check').classList.toggle('active', mode === 'check');
     document.getElementById('tab-cost').classList.toggle('active', mode === 'cost');
@@ -405,7 +442,8 @@ function showMode(mode) {
     CURRENT_MODE = mode;
     if (mode === 'cost') { switchLang(LANG); }
     if (LOADED_FILES.length) {
-        if (mode === 'cost') costRun();
+        if (mode === 'quick') quickRun(false);
+        else if (mode === 'cost') costRun();
         else if (mode === 'check') runCheck();
         else if (mode === 'prep') prepRun(false);
         else reindex();
@@ -1487,6 +1525,53 @@ function prepInit() {
     ['prep-model', 'prep-fixed', 'prep-reserve', 'prep-overlap', 'prep-maxtotal', 'prep-mask', 'prep-jsonl'].forEach(function (id) { var el = document.getElementById(id); if (el) el.addEventListener('change', function () { if (LOADED_FILES.length) prepRun(false); }); });
 }
 
+function quickLabels() {
+    return { email: 'E-mail', url: 'URL', iban: 'IBAN', card: t('Карта', 'Card'), crypto: 'Crypto', ip: 'IP', key: t('Ключ', 'Key'), phone: t('Телефон', 'Phone'), passport: t('Паспорт', 'Passport'), dob: t('Дата рождения', 'DOB'), amount: t('Сумма', 'Amount'), person: t('ФИО', 'Person'), personal_id: t('Личный номер', 'Personal ID'), address: t('Адрес', 'Address'), messenger: t('Ник', 'Handle'), geo: t('Координаты', 'Geo'), unp: 'UNP', org: t('Организация', 'Organization'), vehicle: t('Авто', 'Vehicle'), contract: t('Договор', 'Contract'), salary: t('Зарплата', 'Salary'), issuer: t('Орган выдачи', 'Issuer'), hr: t('Кадры', 'HR'), health: t('Здоровье', 'Health'), criminal: t('Судимость', 'Legal'), beliefs: t('Убеждения', 'Beliefs'), sexlife: t('Приватное', 'SEX'), genetic: t('Генетика', 'Genetic') };
+}
+function quickReport(text) {
+    var matches = collectAuto(text), counts = {}, score = 0, special = false;
+    matches.forEach(function (m) { counts[m.type] = (counts[m.type] || 0) + 1; score += RISK_W[m.risk] || 1; if (m.cat === 'special' || m.cat === 'bio' || m.risk === 'critical') special = true; });
+    var markers = (text.match(MARKERS) || []).length;
+    var level = special || score >= 4 ? 'high' : (score > 1 || markers > 0) ? 'mid' : 'low';
+    var verdict = level === 'high' ? t('🔴 Есть чувствительные и конфиденциальные данные', '🔴 Sensitive/confidential data found')
+        : level === 'mid' ? t('🟠 Есть риск — проверить и маскировать', '🟠 Some risk — review and mask')
+        : t('🟢 Явно чувствительного не найдено', '🟢 No obvious sensitive/confidential data');
+    var labels = quickLabels();
+    var rows = Object.keys(counts).map(function (k) { return '<tr><td>' + esc(labels[k] || k) + '</td><td>' + counts[k] + '</td></tr>'; }).join('');
+    var html = '<div class="verdict v-' + level + '">' + esc(verdict) + '</div>';
+    html += '<p>' + esc(t('Найдено: ', 'Found: ')) + score + ' ' + esc(t('чувствительных элементов', 'sensitive items')) + '</p>';
+    if (rows) html += '<table><thead><tr><th>' + esc(t('Тип', 'Type')) + '</th><th>' + esc(t('Кол-во', 'Count')) + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
+    return html;
+}
+async function quickRun(doDownload) {
+    var status = document.getElementById('quick-status');
+    if (!LOADED_FILES.length) { if (status) status.textContent = t('Загрузите файл.', 'Upload a file.'); return; }
+    var txt = document.getElementById('mask-input').value || '';
+    var masked = prepMaskText(txt);
+    var revs = (masked.match(/\[[A-Z_]+_\d+\]/g) || []).length;
+    var reds = (masked.match(/\[REDACTED\]/g) || []).length;
+    var rep = document.getElementById('quick-report');
+    if (rep) rep.innerHTML = quickReport(txt);
+    var mq = document.getElementById('quick-mask');
+    if (mq) mq.textContent = masked.slice(0, 700) + (masked.length > 700 ? '\n…' : '');
+    var mc = document.getElementById('quick-maskcount');
+    if (mc) mc.textContent = t('Обратимых: ', 'Reversible: ') + revs + ' · ' + t('необратимо удалено: ', 'irreversibly removed: ') + reds + ' · ' + t('токенов после маскировки: ', 'tokens after masking: ') + costTokensText(masked, false);
+    var msel = (document.getElementById('quick-model') || {}).value;
+    if (document.getElementById('prep-budgetmode')) document.getElementById('prep-budgetmode').value = 'model';
+    if (msel && document.getElementById('prep-model')) document.getElementById('prep-model').value = msel;
+    if (document.getElementById('prep-mask')) document.getElementById('prep-mask').checked = true;
+    if (document.getElementById('prep-jsonl')) document.getElementById('prep-jsonl').checked = !!(document.getElementById('quick-jsonl') && document.getElementById('quick-jsonl').checked);
+    await prepRun(doDownload);
+    if (status) status.textContent = doDownload ? t('Файл скачан ✓', 'Downloaded ✓') : t('Готово — скачайте кнопкой', 'Ready — download below');
+}
+function quickInit() {
+    var sel = document.getElementById('quick-model'); if (!sel) return;
+    COST_MODELS.forEach(function (m) { var o = document.createElement('option'); o.value = m.id; o.textContent = m.label; sel.appendChild(o); });
+    if (document.getElementById('prep-model') && sel.options.length) document.getElementById('prep-model').value = sel.value;
+    var qf = document.getElementById('quick-files'); if (qf) qf.addEventListener('change', function () { onFilesPicked(qf.files); });
+    if (sel) sel.addEventListener('change', function () { if (LOADED_FILES.length) quickRun(false); });
+}
+
 document.addEventListener('DOMContentLoaded', function () {
     var mf = document.getElementById('mask-file'); if (mf) mf.addEventListener('change', function () { onFilesPicked(mf.files); });
     var cf0 = document.getElementById('check-file'); if (cf0) cf0.addEventListener('change', function () { onFilesPicked(cf0.files); });
@@ -1496,12 +1581,14 @@ document.addEventListener('DOMContentLoaded', function () {
     if (kf) kf.addEventListener('change', onKeyFile);
     costInit();
     prepInit();
+    quickInit();
     switchLang('en');
-    showMode('mask');
+    showMode('quick');
     renderAll();
     if (location.hash === '#cost') showMode('cost');
     else if (location.hash === '#check') showMode('check');
     else if (location.hash === '#prep') showMode('prep');
+    else if (location.hash === '#mask') showMode('mask');
 });
 </script>
 </body>

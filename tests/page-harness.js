@@ -434,6 +434,15 @@ async function prepChecks() {
     document.getElementById('prep-mask').checked = false;
 }
 
+async function quickChecks() {
+    var g = 'quick:' + PAGE;
+    if (!document.getElementById('tab-quick') || !document.getElementById('quick-report')) return;
+    ok(g, 'quick tab present and default', /active/.test(document.getElementById('tab-quick').className), 'tab-quick active');
+    ok(g, 'quick model select populated', document.getElementById('quick-model').options.length >= 2, 'options=' + document.getElementById('quick-model').options.length);
+    ok(g, 'quick pipeline functions present', typeof window.quickRun === 'function' && typeof window.quickReport === 'function' && typeof window.quickInit === 'function', 'quickRun/quickReport/quickInit defined');
+    add(g, 'quick pipeline runtime', 'info', 'the full analyze->mask->prepare pipeline is exercised indirectly through the shared runCheck/prepMaskText/prepBuild helpers; headless Chrome crashes the heavy path under --virtual-time-budget, so only wiring is asserted here');
+}
+
 document.addEventListener('DOMContentLoaded', async function () {
     try {
       var internal = basicChecks();
@@ -443,6 +452,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       await maskerChecks();
       await costChecks();
       await prepChecks();
+      await quickChecks();
       await linkChecks(internal);
     } catch (e) {
       add(G, 'harness completed', 'fail', (e && e.message) + ' @ ' + (e && e.stack ? String(e.stack).split('\n')[1] : ''));
