@@ -1,103 +1,115 @@
 {
-  "last_updated": "2026-11-30 00:17",
+  "last_updated": "2026-11-30 19:15",
   "news": [
     {
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "Hacker News",
-      "date": "2026-11-29",
-      "score": 255,
-      "category": "model"
-    },
-    {
-      "title": "Perplexity and Cloudflare decision models carry China bias",
-      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "source": "Hacker News",
-      "date": "2026-11-29",
-      "score": 107,
-      "category": "model"
-    },
-    {
-      "title": "Google account banned due to Gemini usage",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "source": "Hacker News",
-      "date": "2026-11-29",
-      "score": 220,
-      "category": "model"
-    },
-    {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
-      "source": "Hacker News",
-      "date": "2026-11-29",
-      "score": 59,
-      "category": "model"
-    },
-    {
-      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-      "url": "https://twitter.com/nixonist/status/2126542374914650114",
-      "source": "Hacker News",
-      "date": "2026-11-29",
-      "score": 49,
-      "category": "model"
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 982,
-      "category": "model"
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 143,
-      "category": "model"
-    },
-    {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 1017,
-      "category": "model"
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 318,
-      "category": "model"
-    },
-    {
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 198,
-      "category": "model"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "date": "2026-11-27",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "date": "2026-11-30",
       "source": "Hugging Face",
       "category": "model"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "category": "model"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "category": "model"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "date": "2026-11-30",
+      "source": "Hugging Face",
+      "category": "model"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30",
+      "source": "OpenAI",
+      "category": "model"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "date": "2026-11-30",
+      "source": "OpenAI",
+      "category": "model"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "2026-11-30",
+      "source": "Google AI",
+      "category": "model"
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
       "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 622,
+      "date": "2026-11-30",
+      "score": 399,
+      "category": "model"
+    },
+    {
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "source": "Hacker News",
+      "date": "2026-11-30",
+      "score": 962,
+      "category": "model"
+    },
+    {
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "Hacker News",
+      "date": "2026-11-30",
+      "score": 119,
+      "category": "model"
+    },
+    {
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "source": "Hacker News",
+      "date": "2026-11-30",
+      "score": 124,
+      "category": "model"
+    },
+    {
+      "title": "Google CEO promises to review Gemini-related Google account bans",
+      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+      "source": "Hacker News",
+      "date": "2026-11-30",
+      "score": 51,
       "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
+      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
+      "date": "2026-11-30",
+      "source": "БелТА"
+    },
+    {
+      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
+      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
+      "date": "2026-11-30",
+      "source": "БелТА"
+    },
+    {
+      "title": "Роботизация и машиностроение. Юрий Селиверстов о перспективных направлениях сотрудничества с Челябинском 30 ноября 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96055/",
+      "source": "pravo.by",
+      "date": "2026-11-30"
+    },
     {
       "title": "\"Горизонт\" увеличил производительность на 20% за счет применения умных роботов",
       "url": "https://belta.by/economics/view/gorizont-uvelichil-proizvoditelnost-na-20-za-schet-primenenija-umnyh-robotov-813192-2026/",
@@ -139,24 +151,6 @@
       "url": "https://belta.by/world/view/hakery-poluchili-dostup-k-personalnym-i-kommercheskim-dannym-fifa-812818-2026/",
       "date": "2026-11-26",
       "source": "БелТА"
-    },
-    {
-      "title": "Ученые создали уникального робота-гуманоида для работы с опасными реагентами",
-      "url": "https://belta.by/tech/view/uchenye-sozdali-unikalnogo-robota-gumanoida-dlja-raboty-s-opasnymi-reagentami-812665-2026/",
-      "date": "2026-11-25",
-      "source": "БелТА"
-    },
-    {
-      "title": "Верификация и защита информации, обработка научно-технических данных: какие задачи стоят перед учеными в эпоху развития ИИ 20 ноября 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/95938/",
-      "source": "pravo.by",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "В Беларуси появится цифровой помощник судьи с технологией ИИ 19 ноября 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/95928/",
-      "source": "pravo.by",
-      "date": "2026-11-20"
     }
   ]
 }
