@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-11-29 15:34",
+  "last_updated": "2026-11-30 00:17",
   "news": [
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "score": 255,
+      "category": "model"
+    },
+    {
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "score": 107,
+      "category": "model"
+    },
     {
       "title": "Google account banned due to Gemini usage",
       "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -26,19 +42,11 @@
       "category": "model"
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "score": 947,
-      "category": "model"
-    },
-    {
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 972,
+      "score": 982,
       "category": "model"
     },
     {
@@ -46,7 +54,15 @@
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 135,
+      "score": 143,
+      "category": "model"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "date": "2026-11-28",
+      "score": 1017,
       "category": "model"
     },
     {
@@ -54,7 +70,7 @@
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
       "date": "2026-11-28",
-      "score": 314,
+      "score": 318,
       "category": "model"
     },
     {
@@ -77,27 +93,17 @@
       "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "source": "Hacker News",
       "date": "2026-11-27",
-      "score": 617,
-      "category": "model"
-    },
-    {
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 808,
-      "category": "model"
-    },
-    {
-      "title": "\"What's Claude's fursona?\" and other questions",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "source": "Hacker News",
-      "date": "2026-11-27",
-      "score": 213,
+      "score": 622,
       "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "\"Горизонт\" увеличил производительность на 20% за счет применения умных роботов",
+      "url": "https://belta.by/economics/view/gorizont-uvelichil-proizvoditelnost-na-20-za-schet-primenenija-umnyh-robotov-813192-2026/",
+      "date": "2026-11-29",
+      "source": "БелТА"
+    },
     {
       "title": "Лаборатории ИИ скрывают сенсационные открытия, которые могут вызвать глобальный хаос - СМИ",
       "url": "https://belta.by/world/view/laboratorii-ii-skryvajut-sensatsionnye-otkrytija-kotorye-mogut-vyzvat-globalnyj-haos-smi-813119-2026/",
@@ -151,12 +157,6 @@
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/95928/",
       "source": "pravo.by",
       "date": "2026-11-20"
-    },
-    {
-      "title": "Верификация и защита информации, обработка научно-технических данных: какие задачи стоят перед учеными в эпоху развития ИИ",
-      "url": "https://belta.by/society/view/verifikatsija-i-zaschita-informatsii-obrabotka-nauchno-tehnicheskih-dannyh-kakie-zadachi-stojat-pered-811730-2026/",
-      "date": "2026-11-19",
-      "source": "БелТА"
     }
   ]
 }
