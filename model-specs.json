@@ -1,13 +1,15 @@
 {
-  "generated_at": "2026-11-22T20:08:18Z",
+  "generated_at": "2026-11-30T17:55:15Z",
   "source": "https://openrouter.ai/api/v1/models",
   "counts": {
     "total": 28,
-    "mapped": 20,
-    "missing": 0,
+    "mapped": 19,
+    "missing": 1,
     "unmapped": 8
   },
-  "missing": [],
+  "missing": [
+    "moonshotai/kimi-k2"
+  ],
   "services": {
     "chatgpt": {
       "openrouter": "openai/gpt-chat-latest",
@@ -59,8 +61,8 @@
       "match": "vendor_family",
       "context_length": 1048576,
       "max_completion_tokens": 393216,
-      "price_prompt_per_mtok": 0.9,
-      "price_completion_per_mtok": 1.5,
+      "price_prompt_per_mtok": 0.7691,
+      "price_completion_per_mtok": 1.5851,
       "modality": "text->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
@@ -76,18 +78,6 @@
       "modality": "text+image+video->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/qwen/qwen4-max"
-    },
-    "kimi": {
-      "openrouter": "moonshotai/kimi-k2",
-      "model": "MoonshotAI: Kimi K2 0711",
-      "match": "named",
-      "context_length": 131072,
-      "max_completion_tokens": 98304,
-      "price_prompt_per_mtok": 0.57,
-      "price_completion_per_mtok": 2.3,
-      "modality": "text->text",
-      "knowledge_cutoff": "2024-12-31",
-      "url": "https://openrouter.ai/moonshotai/kimi-k2"
     },
     "minimax": {
       "openrouter": "minimax/minimax-m3",
@@ -106,9 +96,9 @@
       "model": "Z.ai: GLM Latest",
       "match": "vendor_family",
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "price_prompt_per_mtok": 0.0699,
-      "price_completion_per_mtok": 1.4,
+      "max_completion_tokens": 131072,
+      "price_prompt_per_mtok": 0.0698,
+      "price_completion_per_mtok": 1.32,
       "modality": "text->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/~z-ai/glm-latest",
@@ -174,8 +164,8 @@
       "openrouter": "stepfun/step-5-preview",
       "model": "StepFun: Step 5 Preview",
       "match": "named",
-      "context_length": 1000000,
-      "max_completion_tokens": 64000,
+      "context_length": 262144,
+      "max_completion_tokens": 32768,
       "price_prompt_per_mtok": 1.0,
       "price_completion_per_mtok": 2.7,
       "modality": "text+image+video->text",
@@ -223,9 +213,9 @@
       "model": "NVIDIA: Nemotron 3 Ultra",
       "match": "vendor_family",
       "context_length": 262144,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 235929,
       "price_prompt_per_mtok": 0.5,
-      "price_completion_per_mtok": 2.2,
+      "price_completion_per_mtok": 2.15,
       "modality": "text->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b"
@@ -235,8 +225,8 @@
       "model": "Reflection: Beam 1.0 501B A23B",
       "match": "vendor_family",
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "price_prompt_per_mtok": 0.25,
+      "max_completion_tokens": 943718,
+      "price_prompt_per_mtok": 0.3,
       "price_completion_per_mtok": 1.0,
       "modality": "text->text",
       "knowledge_cutoff": "2026-06-30",
@@ -246,7 +236,7 @@
       "openrouter": "thinkingmachines/inkling",
       "model": "Thinking Machines: Inkling",
       "match": "named",
-      "context_length": 524288,
+      "context_length": 1048576,
       "max_completion_tokens": 471859,
       "price_prompt_per_mtok": 1.0,
       "price_completion_per_mtok": 4.05,
