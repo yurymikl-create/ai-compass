@@ -1,9 +1,78 @@
 {
-  "last_updated": "2026-11-30 19:15",
+  "last_updated": "2026-12-02 02:32",
   "news": [
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-01",
+      "source": "Hugging Face",
+      "category": "model"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "date": "2026-12-01",
+      "source": "Hugging Face",
+      "category": "model"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01",
+      "source": "OpenAI",
+      "category": "model"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "score": 1016,
+      "category": "model"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "score": 337,
+      "category": "model"
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "score": 445,
+      "category": "model"
+    },
+    {
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "score": 59,
+      "category": "model"
+    },
+    {
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "score": 534,
+      "category": "platform"
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "score": 217,
+      "category": "model"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "date": "2026-11-30",
       "source": "Hugging Face",
       "category": "model"
@@ -21,77 +90,15 @@
       "date": "2026-11-30",
       "source": "Hugging Face",
       "category": "model"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "date": "2026-11-30",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "date": "2026-11-30",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "date": "2026-11-30",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "date": "2026-11-30",
-      "source": "Google AI",
-      "category": "model"
-    },
-    {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "source": "Hacker News",
-      "date": "2026-11-30",
-      "score": 399,
-      "category": "model"
-    },
-    {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "source": "Hacker News",
-      "date": "2026-11-30",
-      "score": 962,
-      "category": "model"
-    },
-    {
-      "title": "AI is now smarter than me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "source": "Hacker News",
-      "date": "2026-11-30",
-      "score": 119,
-      "category": "model"
-    },
-    {
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "source": "Hacker News",
-      "date": "2026-11-30",
-      "score": 124,
-      "category": "model"
-    },
-    {
-      "title": "Google CEO promises to review Gemini-related Google account bans",
-      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
-      "source": "Hacker News",
-      "date": "2026-11-30",
-      "score": 51,
-      "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства? 1 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96075/",
+      "source": "pravo.by",
+      "date": "2026-12-02"
+    },
     {
       "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
       "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
@@ -145,12 +152,6 @@
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96032/",
       "source": "pravo.by",
       "date": "2026-11-27"
-    },
-    {
-      "title": "Хакеры получили доступ к персональным и коммерческим данным ФИФА",
-      "url": "https://belta.by/world/view/hakery-poluchili-dostup-k-personalnym-i-kommercheskim-dannym-fifa-812818-2026/",
-      "date": "2026-11-26",
-      "source": "БелТА"
     }
   ]
 }
