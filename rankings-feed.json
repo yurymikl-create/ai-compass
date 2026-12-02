@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 19:45",
+  "last_updated": "2026-12-02 03:39",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -44,14 +44,14 @@
       "in_catalog": true
     },
     {
-      "name": "Kimi K3.1 Pro",
-      "author": "moonshotai",
+      "name": "GLM 5.3",
+      "author": "z-ai",
       "source": "OpenRouter",
       "in_catalog": true
     },
     {
-      "name": "GLM 5.3",
-      "author": "z-ai",
+      "name": "Kimi K3.1 Pro",
+      "author": "moonshotai",
       "source": "OpenRouter",
       "in_catalog": true
     },
@@ -68,20 +68,26 @@
       "in_catalog": false
     },
     {
+      "name": "Unlimited-SVG",
+      "author": "baidu",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "Ternary-Bonsai-2.5-27B-GGUF",
       "author": "prism-ml",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Sulphur-3",
-      "author": "SulphurAI",
+      "name": "Ergo",
+      "author": "Amazon-FMR",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Inkling-2-Mini-GGUF",
-      "author": "unsloth",
+      "name": "Sulphur-3",
+      "author": "SulphurAI",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -92,20 +98,26 @@
       "in_catalog": true
     },
     {
-      "name": "LTX-2.5",
-      "author": "Lightricks",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "granite-docling-v2-2b",
+      "author": "ibm-granite",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Inkling-2-Mini-Uncensored-GGUF",
-      "author": "AtomicChat",
+      "name": "Mistral-Multimodal-Embed-1B",
+      "author": "mistralai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Inkling-2-Mini-GGUF",
+      "author": "unsloth",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -116,38 +128,32 @@
       "in_catalog": true
     },
     {
-      "name": "OCRia-nano-1",
-      "author": "llamaindex",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "ERNIE-5.5-Flash-Preview",
-      "author": "baidu",
+      "name": "LTX-2.5",
+      "author": "Lightricks",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "voice-isolator",
-      "author": "inworld",
+      "name": "Inkling-2-Mini-tweet-v5",
+      "author": "poseljacob",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Inkling-2-Mini-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "cellgemma-e4b",
+      "author": "google",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "MAGI-2-preview",
       "author": "sand-ai",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Qwen3.8-27B",
-      "author": "Qwen",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Inkling-2-Mini-abliterated-GGUF",
-      "author": "orcarouter",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -158,8 +164,14 @@
       "in_catalog": false
     },
     {
-      "name": "Inkling-2-Mini-Strata",
-      "author": "strata-engine",
+      "name": "Qwen3.8-27B",
+      "author": "Qwen",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "OCRia-nano-1",
+      "author": "llamaindex",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -170,20 +182,20 @@
       "in_catalog": false
     },
     {
-      "name": "Ling-3.2-air",
-      "author": "inclusionAI",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "sam-3d-body-dinov3",
       "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "DepthPro2",
-      "author": "apple",
+      "name": "Inkling-2-Mini-Strata",
+      "author": "strata-engine",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "voice-isolator",
+      "author": "inworld",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -194,20 +206,8 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen3.8-27B-NariQ-GGUF",
-      "author": "nari-labs",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Raon-1-mini",
-      "author": "KRAFTON",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Xing4.1-Preview-NVFP4",
-      "author": "XingChen-AGI",
+      "name": "Inkling-2-Mini-Ora-GGUF",
+      "author": "oracomputing",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -218,40 +218,34 @@
       "in_catalog": false
     },
     {
+      "name": "Libra-TTS",
+      "author": "Ekam",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Inkling-2-Mini-abliterated-GGUF",
+      "author": "orcarouter",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "DeepSeek-V4.1-Flash-1017",
       "author": "deepseek-ai",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "author": "DavidAU",
+      "name": "DepthPro2",
+      "author": "apple",
       "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
-      "name": "Qwen-Image-2.1-Uncensored-Omni-Quantized",
-      "author": "chatrlabs",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "MAI Code 2",
+      "name": "Amazon Ergo",
       "author": "",
       "source": "Artificial Analysis",
-      "in_catalog": true
-    },
-    {
-      "name": "MAI Code 2.1",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "Step 5",
@@ -312,9 +306,17 @@
       "author": "",
       "source": "Artificial Analysis",
       "in_catalog": true
+    },
+    {
+      "name": "Gemini 4 Neon (Xhigh)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
     }
   ],
-  "auto_added": [],
+  "auto_added": [
+    "Granite (IBM)"
+  ],
   "auto_added_details": [],
   "auto_add_skipped": [
     {
@@ -345,6 +347,13 @@
   ],
   "candidates": [
     {
+      "name": "Amazon Ergo",
+      "author": "",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "rank": null
+    },
+    {
       "name": "Mi:dm K 3.0 Pro",
       "author": "",
       "source": "Artificial Analysis",
@@ -366,6 +375,13 @@
       "rank": null
     },
     {
+      "name": "Ergo",
+      "author": "Amazon-FMR",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "rank": null
+    },
+    {
       "name": "Ming-Image-0.2-Design",
       "author": "inclusionAI",
       "source": "Hugging Face",
@@ -373,10 +389,10 @@
       "rank": null
     },
     {
-      "name": "Raon-1-mini",
-      "author": "KRAFTON",
+      "name": "Libra-TTS",
+      "author": "Ekam",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+      "url": "https://huggingface.co/Ekam/Libra-TTS",
       "rank": null
     }
   ]
