@@ -28,6 +28,8 @@ import re
 import sys
 import urllib.request
 
+from rankings_helpers import catalog_match, rank_note, sync_aux_files, update_card_fields
+
 UA = "AI-Compass-Bot/1.0"
 NOW = datetime.datetime.now(datetime.timezone.utc)
 TODAY = NOW.date().isoformat()
@@ -200,6 +202,7 @@ def fetch_hf_trending(limit=30):
             "downloads": model.get("downloads"),
             "likes": model.get("likes"),
             "tag": model.get("pipeline_tag"),
+            "lastModified": model.get("lastModified"),
         })
     return out
 
@@ -341,13 +344,17 @@ def infer_entry(item):
         "developer_country": country,
         "has_video": has_video,
         "has_audio": has_audio,
+        "updated": item.get("lastModified"),
+        "rank_note_en": rank_note(item)["rank_note_en"],
+        "rank_note_ru": rank_note(item)["rank_note_ru"],
     }
 
 
 # ------------------------------------------------------------- auto-add line
 LINE_KEYS = ["id", "name", "type", "category", "access_level", "access_note_ru", "access_note_en",
              "desc_en", "desc_ru", "vpn", "images",
-             "code", "search", "agents", "servers", "payment", "free", "url", "developer", "developer_country"]
+             "code", "search", "agents", "servers", "payment", "free", "url", "developer", "developer_country",
+             "released", "updated", "rank_note_en", "rank_note_ru"]
 AUTO_MARKER = "            // --- AUTO-ADDED from the rankings feed ---"
 
 
@@ -408,8 +415,15 @@ def main():
                 continue
             kb_names.add(norm(base_name(item["name"])))
             if candidate["name"] not in cat_names and candidate["name"] not in added_names:
-                added.append(candidate)
-                added_names.add(candidate["name"])
+                entry = dict(candidate)
+                entry["id"] = slugify(entry["name"])
+                rn = rank_note(item)
+                entry["rank_note_en"] = rn["rank_note_en"]
+                entry["rank_note_ru"] = rn["rank_note_ru"]
+                if entry["id"] in cat_ids:
+                    continue
+                added.append(entry)
+                added_names.add(entry["name"])
 
     # 2. strong trends with a known vendor country -> auto-add (conservative)
     auto_details, auto_skipped = [], []
@@ -460,14 +474,35 @@ def main():
                 "reason": "multi-source" if multi_source else "ranking-threshold",
             })
 
+    # refresh ranking facts (and vendor dates where the source has them) for
+    # services already in the catalog that show up in the daily rankings
+    if not DRY_RUN:
+        for item in detected:
+            svc_id = catalog_match(item, cat_names, cat_ids)
+            if not svc_id:
+                continue
+            rn = rank_note(item)
+            fields = {}
+            if rn["rank_note_en"] and rn["rank_note_ru"]:
+                fields["rank_note_en"] = rn["rank_note_en"]
+                fields["rank_note_ru"] = rn["rank_note_ru"]
+            if item.get("lastModified"):
+                fields["updated"] = item["lastModified"][:10]
+            if fields:
+                html = update_card_fields(html, svc_id, fields)
+
     if added:
         if DRY_RUN:
             print("  dry run - would add: " + ", ".join(e["name"] for e in added))
         else:
             html = insert_services(html, [service_line(entry, TODAY) for entry in added])
-            with open(CATALOG_FILE, "w", encoding="utf-8") as handle:
-                handle.write(html)
+            sync_aux_files(added)
             print("  auto-added to catalog: " + ", ".join(e["name"] for e in added))
+
+    if not DRY_RUN:
+        with open(CATALOG_FILE, "w", encoding="utf-8") as handle:
+            handle.write(html)
+
 
     # 3. everything trending that is not in the catalog -> review list
     known = set(cat_names) | {e["name"] for e in added}
