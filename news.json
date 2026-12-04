@@ -1,6 +1,52 @@
 {
-  "last_updated": "2026-12-03 07:22",
+  "last_updated": "2026-12-04 09:41",
   "news": [
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "source": "Hugging Face",
+      "category": "model"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 133,
+      "category": "model"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 577,
+      "category": "model"
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 192,
+      "category": "model"
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 165,
+      "category": "model"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "category": "model"
+    },
     {
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -9,85 +55,48 @@
       "category": "model"
     },
     {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "date": "2026-12-02",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03",
       "source": "OpenAI",
       "category": "model"
     },
     {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "date": "2026-12-02",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "2026-12-03",
       "source": "OpenAI",
       "category": "model"
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "date": "2026-12-02",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "date": "2026-12-03",
       "source": "OpenAI",
       "category": "model"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "date": "2026-12-02",
-      "source": "OpenAI",
-      "category": "model"
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "source": "Google AI",
+      "category": "platform"
     },
     {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "date": "2026-12-02",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "date": "2026-12-02",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "2026-12-02",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Hacker News",
-      "date": "2026-12-02",
-      "score": 684,
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "date": "2026-12-03",
+      "source": "Google AI",
       "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "date": "2026-12-04",
+      "source": "БелТА"
+    },
     {
       "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства? 1 декабря 2026",
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96075/",
@@ -141,12 +150,6 @@
       "url": "https://belta.by/economics/view/s-pomoschjju-ii-vydano-8-predosterezhenij-o-narushenijah-konkurentsii-na-obschem-rynke-eaes-812997-2026/",
       "date": "2026-11-27",
       "source": "БелТА"
-    },
-    {
-      "title": "Беларусь и Россия планируют реализовать совместный проект по сертификации в сфере искусственного интеллекта 26 ноября 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96032/",
-      "source": "pravo.by",
-      "date": "2026-11-27"
     }
   ]
 }

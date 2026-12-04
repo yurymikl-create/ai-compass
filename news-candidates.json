@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-03 07:23",
+  "last_updated": "2026-12-04 09:41",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Google",
+      "headline": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "date": "2026-12-03",
+      "reason": "launch wording in a vendor headline"
+    },
     {
       "vendor": "Google",
       "headline": "We're rolling out a new model training control for Search Services History.",
