@@ -144,6 +144,56 @@
       "openrouter": null,
       "match": "none",
       "why": "A multi-model product; no single row describes it."
+    },
+    "raon-mini": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight KRAFTON model from Hugging Face; no stable OpenRouter row to read."
+    },
+    "lingsante": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight inclusionAI model from Hugging Face; no stable OpenRouter row to read."
+    },
+    "olmo": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight family from AI2 on Hugging Face; no stable OpenRouter row to read."
+    },
+    "microsoft-phi": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight model family on Hugging Face; no stable OpenRouter row to read."
+    },
+    "falcon-tii": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight family from TII on Hugging Face; no stable OpenRouter row to read."
+    },
+    "apertus": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight Swiss AI model on Hugging Face; no stable OpenRouter row to read."
+    },
+    "ibm-granite": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight IBM family on Hugging Face; no stable OpenRouter row to read."
+    },
+    "cohere-command": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight Cohere family on Hugging Face; no stable OpenRouter row to read."
+    },
+    "exaone-lg": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight LG AI Research family on Hugging Face; no stable OpenRouter row to read."
+    },
+    "yi-01ai": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Open-weight 01.AI family on Hugging Face; no stable OpenRouter row to read."
     }
   }
 }
