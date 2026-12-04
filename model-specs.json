@@ -2,10 +2,10 @@
   "generated_at": "2026-11-30T17:55:15Z",
   "source": "https://openrouter.ai/api/v1/models",
   "counts": {
-    "total": 38,
+    "total": 39,
     "mapped": 19,
     "missing": 1,
-    "unmapped": 18
+    "unmapped": 19
   },
   "missing": [
     "moonshotai/kimi-k2"

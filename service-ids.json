@@ -102,6 +102,7 @@
     "Granite (IBM)": "ibm-granite",
     "Command (Cohere)": "cohere-command",
     "EXAONE (LG AI Research)": "exaone-lg",
-    "Yi (01.AI)": "yi-01ai"
+    "Yi (01.AI)": "yi-01ai",
+    "MiniCPM (OpenBMB)": "minicpm"
   }
 }

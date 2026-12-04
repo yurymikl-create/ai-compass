@@ -194,6 +194,11 @@
       "openrouter": null,
       "match": "none",
       "why": "Open-weight 01.AI family on Hugging Face; no stable OpenRouter row to read."
+    },
+    "minicpm": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Small on-device OpenBMB family on Hugging Face; no stable OpenRouter row to read."
     }
   }
 }
