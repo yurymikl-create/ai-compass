@@ -92,7 +92,21 @@
         "to": "unverified",
         "reason": "timeout"
       }
+    ],
+    "2026-12-04": [
+      {
+        "name": "Poe",
+        "from": "ok",
+        "to": "unverified",
+        "reason": "http-403"
+      },
+      {
+        "name": "Zhipu AI (GLM)",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      }
     ]
   },
-  "updated_at": "2026-12-03T05:05:22Z"
+  "updated_at": "2026-12-04T05:58:05Z"
 }
