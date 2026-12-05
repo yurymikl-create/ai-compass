@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-05 00:59",
+  "last_updated": "2026-12-05 15:38",
   "news": [
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 736,
+      "category": "model"
+    },
+    {
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 59,
+      "category": "model"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 233,
+      "category": "model"
+    },
     {
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -34,23 +58,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 742,
-      "category": "model"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 287,
-      "category": "model"
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 128,
+      "score": 956,
       "category": "model"
     },
     {
@@ -58,15 +66,23 @@
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 465,
+      "score": 633,
       "category": "model"
     },
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 99,
+      "score": 230,
+      "category": "model"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 387,
       "category": "model"
     },
     {
@@ -74,23 +90,7 @@
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 289,
-      "category": "model"
-    },
-    {
-      "title": "Who is accountable for the acts of AI systems?",
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 42,
-      "category": "model"
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 565,
+      "score": 347,
       "category": "model"
     }
   ],
