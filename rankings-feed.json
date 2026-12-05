@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 01:24",
+  "last_updated": "2026-12-05 15:57",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -116,6 +116,18 @@
       "in_catalog": true
     },
     {
+      "name": "Qwen4-35B-A3B-FP8",
+      "author": "Qwen",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "Inkling-2-Mini-tweet-v5",
       "author": "poseljacob",
       "source": "Hugging Face",
@@ -134,28 +146,10 @@
       "in_catalog": false
     },
     {
-      "name": "LTX-2.5",
-      "author": "Lightricks",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "MiniCPM5-15B-A2.5B",
       "author": "openbmb",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "Qwen4-35B-A3B-FP8",
-      "author": "Qwen",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Mistral-Multimodal-Embed-1B",
-      "author": "mistralai",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B-abliterated-GGUF",
@@ -164,8 +158,8 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
+      "name": "LTX-2.5",
+      "author": "Lightricks",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -176,44 +170,20 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen3.8-27B",
-      "author": "Qwen",
+      "name": "Mistral-Multimodal-Embed-1B",
+      "author": "mistralai",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
+      "name": "flung-8b",
+      "author": "black-forest-labs",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "Lumine2",
       "author": "LumineResearch",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Inkling-2-Mini-GGUF",
-      "author": "unsloth",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Haru-4B",
-      "author": "higurashi-ai",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Sulphur-3",
-      "author": "SulphurAI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "sam-3d-body-dinov3",
-      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -224,20 +194,50 @@
       "in_catalog": true
     },
     {
-      "name": "Ming-Image-0.2-Design",
-      "author": "inclusionAI",
+      "name": "Haru-4B",
+      "author": "higurashi-ai",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Ergo-Uncensored",
-      "author": "OpenUncensored",
+      "name": "Inkling-2-Mini-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "author": "Qwen",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "sam-3d-body-dinov3",
+      "author": "facebook",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-Strata",
+      "author": "strata-engine",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-OBLITERATED",
+      "author": "OBLITERATUS",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "PaddleOCR-VL-1.8",
       "author": "PaddlePaddle",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -318,12 +318,12 @@
   "auto_added_details": [],
   "auto_add_skipped": [
     {
-      "name": "Sulphur-3",
+      "name": "sam-3d-body-dinov3",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "sam-3d-body-dinov3",
+      "name": "Ergo",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     }
@@ -365,17 +365,17 @@
       "rank": null
     },
     {
+      "name": "flung-8b",
+      "author": "black-forest-labs",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "rank": null
+    },
+    {
       "name": "Lumine2",
       "author": "LumineResearch",
       "source": "Hugging Face",
       "url": "https://huggingface.co/LumineResearch/Lumine2",
-      "rank": null
-    },
-    {
-      "name": "Ming-Image-0.2-Design",
-      "author": "inclusionAI",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
       "rank": null
     },
     {
