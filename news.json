@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-04 09:41",
+  "last_updated": "2026-12-05 00:59",
   "news": [
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04",
+      "source": "Hugging Face",
+      "category": "model"
+    },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -9,88 +16,97 @@
       "category": "model"
     },
     {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-04",
+      "source": "OpenAI",
+      "category": "model"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04",
+      "source": "OpenAI",
+      "category": "model"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 742,
+      "category": "model"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 287,
+      "category": "model"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 128,
+      "category": "model"
+    },
+    {
       "title": "Intellectual Debt After Generative AI",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 133,
+      "score": 465,
       "category": "model"
     },
     {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 577,
+      "score": 99,
       "category": "model"
     },
     {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 192,
+      "score": 289,
       "category": "model"
     },
     {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
       "source": "Hacker News",
       "date": "2026-12-04",
-      "score": 165,
+      "score": 42,
       "category": "model"
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "date": "2026-12-03",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "date": "2026-12-03",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "date": "2026-12-03",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "date": "2026-12-03",
-      "source": "Google AI",
-      "category": "platform"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "date": "2026-12-03",
-      "source": "Google AI",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "score": 565,
       "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "date": "2026-12-04",
+      "source": "БелТА"
+    },
     {
       "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
       "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
@@ -137,18 +153,6 @@
       "title": "Промышленная робототехника и поставки оборудования. Губернатор Челябинской области о сотрудничестве с Беларусью",
       "url": "https://belta.by/economics/view/promyshlennaja-robototehnika-i-postavki-oborudovanija-gubernator-cheljabinskoj-oblasti-o-813114-2026/",
       "date": "2026-11-28",
-      "source": "БелТА"
-    },
-    {
-      "title": "Обмен опытом и модернизация промышленности. Селиверстов посетил челябинский Завод роботов и обсудил сотрудничество",
-      "url": "https://belta.by/economics/view/obmen-opytom-i-modernizatsija-promyshlennosti-seliverstov-posetil-cheljabinskij-zavod-robotov-i-813000-2026/",
-      "date": "2026-11-27",
-      "source": "БелТА"
-    },
-    {
-      "title": "С помощью ИИ выдано 8 предостережений о нарушениях конкуренции на общем рынке ЕАЭС",
-      "url": "https://belta.by/economics/view/s-pomoschjju-ii-vydano-8-predosterezhenij-o-narushenijah-konkurentsii-na-obschem-rynke-eaes-812997-2026/",
-      "date": "2026-11-27",
       "source": "БелТА"
     }
   ]
