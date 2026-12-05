@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 09:49",
+  "last_updated": "2026-12-05 01:24",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -44,14 +44,14 @@
       "in_catalog": true
     },
     {
-      "name": "Gemini 4 Neon",
-      "author": "google",
+      "name": "Kimi K3.1 Pro",
+      "author": "moonshotai",
       "source": "OpenRouter",
       "in_catalog": true
     },
     {
-      "name": "Kimi K3.1 Pro",
-      "author": "moonshotai",
+      "name": "Gemini 4 Neon",
+      "author": "google",
       "source": "OpenRouter",
       "in_catalog": true
     },
@@ -80,16 +80,16 @@
       "in_catalog": true
     },
     {
-      "name": "Inkling-2-Mini",
-      "author": "thinkingmachines",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "Inkling-2-Mini",
+      "author": "thinkingmachines",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "Ternary-Bonsai-2.5-27B-GGUF",
@@ -100,12 +100,6 @@
     {
       "name": "Kandinsky-ImageSR-2.0",
       "author": "kandinskylab",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "LTX-2.5",
-      "author": "Lightricks",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -122,10 +116,40 @@
       "in_catalog": true
     },
     {
-      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "Inkling-2-Mini-tweet-v5",
+      "author": "poseljacob",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "medgemma-2-26B-A4B-it",
+      "author": "google",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Looped-Qwen3.8-Flash-Next",
+      "author": "alesha-pro",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "LTX-2.5",
+      "author": "Lightricks",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "MiniCPM5-15B-A2.5B",
+      "author": "openbmb",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-FP8",
+      "author": "Qwen",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Mistral-Multimodal-Embed-1B",
@@ -134,22 +158,22 @@
       "in_catalog": true
     },
     {
-      "name": "Inkling-2-Mini-GGUF",
-      "author": "unsloth",
+      "name": "Qwen4-35B-A3B-abliterated-GGUF",
+      "author": "orcarouter",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
-      "name": "Inkling-2-Mini-tweet-v5",
-      "author": "poseljacob",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
-      "name": "Sulphur-3",
-      "author": "SulphurAI",
+      "name": "medgemma-2-E4B-it",
+      "author": "google",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Qwen3.8-27B",
@@ -164,14 +188,26 @@
       "in_catalog": false
     },
     {
-      "name": "Ming-Image-0.2-Design",
-      "author": "inclusionAI",
+      "name": "Inkling-2-Mini-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Looped-Qwen3.8-Flash-Next",
-      "author": "alesha-pro",
+      "name": "Haru-4B",
+      "author": "higurashi-ai",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Sulphur-3",
+      "author": "SulphurAI",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -182,63 +218,33 @@
       "in_catalog": false
     },
     {
-      "name": "Nemotron-Labs-Image-30B-A3B",
-      "author": "nvidia",
+      "name": "Qwen4-35B-A3B-Uncensored",
+      "author": "OpenUncensored",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-FP8",
-      "author": "Qwen",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Looped-Qwen3.8-27B",
-      "author": "sliderforthewin",
+      "name": "Ming-Image-0.2-Design",
+      "author": "inclusionAI",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "medgemma-2-26B-A4B-it",
-      "author": "google",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "MiniCPM5-15B-A2.5B",
-      "author": "openbmb",
+      "name": "Ergo-Uncensored",
+      "author": "OpenUncensored",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "caveling-2-mini",
-      "author": "caveman-so",
+      "name": "PaddleOCR-VL-1.8",
+      "author": "PaddlePaddle",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "MAGI-2-preview",
-      "author": "sand-ai",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "H3-Style-Transfer-LoRA",
-      "author": "Ashmotv",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Inkling-2-Mini-pi-adapted",
-      "author": "harness-hub",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "speaker-diarization-community-1",
-      "author": "pyannote",
-      "source": "Hugging Face",
+      "name": "MiniMax-M4",
+      "author": "",
+      "source": "Artificial Analysis",
       "in_catalog": false
     },
     {
@@ -305,25 +311,12 @@
       "name": "LingSante-3.1-flash",
       "author": "",
       "source": "Artificial Analysis",
-      "in_catalog": false
-    },
-    {
-      "name": "Inkling 2 Mini",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": false
+      "in_catalog": true
     }
   ],
-  "auto_added": [
-    "MiniCPM (OpenBMB)"
-  ],
+  "auto_added": [],
   "auto_added_details": [],
   "auto_add_skipped": [
-    {
-      "name": "speaker-diarization-community-1",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
     {
       "name": "Sulphur-3",
       "source": "Hugging Face",
@@ -336,6 +329,13 @@
     }
   ],
   "candidates": [
+    {
+      "name": "MiniMax-M4",
+      "author": "",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "rank": null
+    },
     {
       "name": "Tencent Hy4 Flash",
       "author": "",
@@ -352,13 +352,6 @@
     },
     {
       "name": "Mi:dm K 3.0 Pro",
-      "author": "",
-      "source": "Artificial Analysis",
-      "url": "https://artificialanalysis.ai/",
-      "rank": null
-    },
-    {
-      "name": "Quasar 1.2 358B",
       "author": "",
       "source": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/",
@@ -386,10 +379,10 @@
       "rank": null
     },
     {
-      "name": "caveling-2-mini",
-      "author": "caveman-so",
+      "name": "PaddleOCR-VL-1.8",
+      "author": "PaddlePaddle",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
       "rank": null
     }
   ]
