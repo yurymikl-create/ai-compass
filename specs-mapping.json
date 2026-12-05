@@ -2,7 +2,7 @@
   "version": 1,
   "source": "https://openrouter.ai/api/v1/models",
   "curated_by": "hand",
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-12-05",
   "note": "Explicit service id -> OpenRouter model id map. fetch_specs.py never guesses: a service without an entry here gets no specs block. match values: 'named' = the catalog card or the OpenRouter description names this exact model; 'vendor_family' = the row is the vendor's flagship family for that product, the product's own served model is not published; 'none' = no defensible mapping, no specs shown.",
   "services": {
     "chatgpt": {
@@ -31,9 +31,9 @@
       "why": "OpenRouter calls Qwen4 Max 'the flagship model in Alibaba's Qwen4 series'."
     },
     "kimi": {
-      "openrouter": "moonshotai/kimi-k2",
-      "match": "named",
-      "why": "The card names Kimi-K2. Note the discrepancy: this row lists 131k context while the card claims a 1M window, so the block shows 131k and the claim stays visible in the text."
+      "openrouter": "~moonshotai/kimi-latest",
+      "match": "vendor_family",
+      "why": "The card describes the Kimi assistant generically and claims a 1M context window. OpenRouter's 'Kimi Latest' alias always redirects to the latest Kimi family model and currently resolves to Kimi K3, whose 1M context matches the card's claim (the old K2 row, 131k, was retired from the API)."
     },
     "minimax": {
       "openrouter": "minimax/minimax-m3",
@@ -91,9 +91,9 @@
       "why": "The card names the family as 'Hunyuan (Hy4)'; OpenRouter lists this id as 'Tencent: Hy4'."
     },
     "stepfun": {
-      "openrouter": "stepfun/step-5-preview",
+      "openrouter": "stepfun/step-5",
       "match": "named",
-      "why": "The card names Step 5; OpenRouter lists this id as StepFun's flagship for agentic work."
+      "why": "The card names Step 5; OpenRouter retired the preview row and now lists the stable stepfun/step-5 release."
     },
     "mimo": {
       "openrouter": "xiaomi/mimo-v2.6-flash",

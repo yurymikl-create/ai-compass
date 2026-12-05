@@ -1141,12 +1141,13 @@ function onKeyFile(ev) {
 var COST_MODELS = [
   { id: 'chatgpt', label: 'OpenAI: GPT Chat Latest', context: 400000, pi: 5.0, po: 30.0, url: 'https://openrouter.ai/openai/gpt-chat-latest' },
   { id: 'claude', label: 'Anthropic: Claude Sonnet Latest', context: 1000000, pi: 2.0, po: 10.0, url: 'https://openrouter.ai/~anthropic/claude-sonnet-latest' },
-  { id: 'deepseek', label: 'DeepSeek: DeepSeek V4 Pro 0423', context: 1048576, pi: 0.7691, po: 1.5851, url: 'https://openrouter.ai/deepseek/deepseek-v4-pro' },
+  { id: 'deepseek', label: 'DeepSeek: DeepSeek V4 Pro 0423', context: 1048576, pi: 0.89, po: 1.585, url: 'https://openrouter.ai/deepseek/deepseek-v4-pro' },
   { id: 'ernie', label: 'Baidu: ERNIE-5.5-Flash-Preview (free)', context: 1024000, pi: 0.0, po: 0.0, url: 'https://openrouter.ai/baidu/ernie-5.5-flash-preview:free' },
-  { id: 'gemini', label: 'Google: Gemini Pro Latest', context: 1048576, pi: 2.0, po: 10.0, url: 'https://openrouter.ai/~google/gemini-pro-latest' },
+  { id: 'gemini', label: 'Google: Gemini Pro Latest', context: 1048576, pi: 4.0, po: 20.0, url: 'https://openrouter.ai/~google/gemini-pro-latest' },
   { id: 'grok', label: 'xAI: Grok Latest', context: 500000, pi: 2.0, po: 6.0, url: 'https://openrouter.ai/~x-ai/grok-latest' },
-  { id: 'hunyuan', label: 'Tencent: Hy4', context: 1048576, pi: 0.417, po: 1.2505, url: 'https://openrouter.ai/tencent/hy4' },
+  { id: 'hunyuan', label: 'Tencent: Hy4', context: 1048576, pi: 0.834, po: 2.501, url: 'https://openrouter.ai/tencent/hy4' },
   { id: 'inkling', label: 'Thinking Machines: Inkling', context: 1048576, pi: 1.0, po: 4.05, url: 'https://openrouter.ai/thinkingmachines/inkling' },
+  { id: 'kimi', label: 'MoonshotAI: Kimi Latest', context: 1048576, pi: 0.1453, po: 12.2894, url: 'https://openrouter.ai/~moonshotai/kimi-latest' },
   { id: 'llama', label: 'Meta: Llama 4 Maverick', context: 524288, pi: 0.35, po: 1.0, url: 'https://openrouter.ai/meta-llama/llama-4-maverick' },
   { id: 'meta-ai', label: 'Meta: Llama 4 Maverick', context: 524288, pi: 0.35, po: 1.0, url: 'https://openrouter.ai/meta-llama/llama-4-maverick' },
   { id: 'mimo', label: 'Xiaomi: MiMo-V2.6-Flash', context: 1048576, pi: 0.14, po: 0.28, url: 'https://openrouter.ai/xiaomi/mimo-v2.6-flash' },
@@ -1156,8 +1157,8 @@ var COST_MODELS = [
   { id: 'perplexity', label: 'Perplexity: Sonar Pro', context: 200000, pi: 3.0, po: 15.0, url: 'https://openrouter.ai/perplexity/sonar-pro' },
   { id: 'qwen', label: 'Qwen: Qwen4 Max', context: 1000000, pi: 1.425, po: 4.275, url: 'https://openrouter.ai/qwen/qwen4-max' },
   { id: 'reflection-ai', label: 'Reflection: Beam 1.0 501B A23B', context: 1048576, pi: 0.3, po: 1.0, url: 'https://openrouter.ai/reflection/beam-1.0-501b-a23b' },
-  { id: 'stepfun', label: 'StepFun: Step 5 Preview', context: 262144, pi: 1.0, po: 2.7, url: 'https://openrouter.ai/stepfun/step-5-preview' },
-  { id: 'zhipu-glm', label: 'Z.ai: GLM Latest', context: 1048576, pi: 0.0698, po: 1.32, url: 'https://openrouter.ai/~z-ai/glm-latest' }
+  { id: 'stepfun', label: 'StepFun: Step 5', context: 1048576, pi: 1.0, po: 2.7, url: 'https://openrouter.ai/stepfun/step-5' },
+  { id: 'zhipu-glm', label: 'Z.ai: GLM Latest', context: 1048576, pi: 1.2, po: 4.0, url: 'https://openrouter.ai/~z-ai/glm-latest' }
 ];
 /*~COST_MODELS_END~*/
 
