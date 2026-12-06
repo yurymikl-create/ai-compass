@@ -1,12 +1,91 @@
 {
-  "last_updated": "2026-12-05 15:38",
+  "last_updated": "2026-12-06 00:06",
   "news": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05",
+      "source": "OpenAI",
+      "category": "model"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 828,
+      "category": "model"
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 125,
+      "category": "model"
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 224,
+      "category": "model"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 102,
+      "category": "model"
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 82,
+      "category": "model"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 109,
+      "category": "model"
+    },
     {
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
       "date": "2026-12-05",
-      "score": 736,
+      "score": 794,
+      "category": "model"
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 77,
+      "category": "model"
+    },
+    {
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 55,
+      "category": "model"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 252,
       "category": "model"
     },
     {
@@ -16,82 +95,6 @@
       "date": "2026-12-05",
       "score": 59,
       "category": "model"
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 233,
-      "category": "model"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "date": "2026-12-04",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "date": "2026-12-04",
-      "source": "Hugging Face",
-      "category": "model"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "2026-12-04",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "2026-12-04",
-      "source": "OpenAI",
-      "category": "model"
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 956,
-      "category": "model"
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 633,
-      "category": "model"
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 230,
-      "category": "model"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 387,
-      "category": "model"
-    },
-    {
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 347,
-      "category": "model"
     }
   ],
   "regulation": [
@@ -99,7 +102,7 @@
       "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
       "source": "pravo.by",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
       "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
