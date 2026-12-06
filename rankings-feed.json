@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 15:57",
+  "last_updated": "2026-12-06 00:36",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -74,14 +74,14 @@
       "in_catalog": false
     },
     {
-      "name": "Unlimited-SVG",
-      "author": "baidu",
+      "name": "Qwen4-35B-A3B-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-GGUF",
-      "author": "unsloth",
+      "name": "Unlimited-SVG",
+      "author": "baidu",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -98,26 +98,20 @@
       "in_catalog": true
     },
     {
-      "name": "Kandinsky-ImageSR-2.0",
-      "author": "kandinskylab",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "granite-docling-v2-2b",
       "author": "ibm-granite",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "cellgemma-e4b",
-      "author": "google",
+      "name": "Kandinsky-ImageSR-2.0",
+      "author": "kandinskylab",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-FP8",
-      "author": "Qwen",
+      "name": "cellgemma-e4b",
+      "author": "google",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -128,22 +122,10 @@
       "in_catalog": true
     },
     {
-      "name": "Inkling-2-Mini-tweet-v5",
-      "author": "poseljacob",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "medgemma-2-26B-A4B-it",
       "author": "google",
       "source": "Hugging Face",
       "in_catalog": true
-    },
-    {
-      "name": "Looped-Qwen3.8-Flash-Next",
-      "author": "alesha-pro",
-      "source": "Hugging Face",
-      "in_catalog": false
     },
     {
       "name": "MiniCPM5-15B-A2.5B",
@@ -164,14 +146,14 @@
       "in_catalog": true
     },
     {
-      "name": "medgemma-2-E4B-it",
-      "author": "google",
+      "name": "Qwen4-35B-A3B-FP8",
+      "author": "Qwen",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Mistral-Multimodal-Embed-1B",
-      "author": "mistralai",
+      "name": "medgemma-2-E4B-it",
+      "author": "google",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -182,16 +164,52 @@
       "in_catalog": false
     },
     {
-      "name": "Lumine2",
-      "author": "LumineResearch",
+      "name": "Mistral-Multimodal-Embed-1B",
+      "author": "mistralai",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B-Uncensored",
       "author": "OpenUncensored",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "Inkling-2-Mini-tweet-v5",
+      "author": "poseljacob",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-Strata",
+      "author": "strata-engine",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Lumine2",
+      "author": "LumineResearch",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Looped-Qwen4-35B-A3B",
+      "author": "sliderforthewin",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "author": "Qwen",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Looped-Qwen3.8-Flash-Next",
+      "author": "alesha-pro",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "Haru-4B",
@@ -206,28 +224,10 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen3.8-27B",
-      "author": "Qwen",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "sam-3d-body-dinov3",
       "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "Qwen4-35B-A3B-Strata",
-      "author": "strata-engine",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4-35B-A3B-OBLITERATED",
-      "author": "OBLITERATUS",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "PaddleOCR-VL-1.8",
@@ -236,8 +236,8 @@
       "in_catalog": false
     },
     {
-      "name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "Ergo-Uncensored",
+      "author": "OpenUncensored",
       "source": "Hugging Face",
       "in_catalog": false
     },
