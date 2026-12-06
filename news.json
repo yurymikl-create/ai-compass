@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-06 00:06",
+  "last_updated": "2026-12-06 15:40",
   "news": [
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 178,
+      "category": "model"
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 146,
+      "category": "model"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 97,
+      "category": "model"
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 111,
+      "category": "model"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -13,7 +45,47 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "date": "2026-12-05",
-      "score": 828,
+      "score": 1185,
+      "category": "model"
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 274,
+      "category": "model"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 147,
+      "category": "model"
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 103,
+      "category": "model"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 132,
+      "category": "model"
+    },
+    {
+      "title": "All-Attention Transformer",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 47,
       "category": "model"
     },
     {
@@ -23,81 +95,15 @@
       "date": "2026-12-05",
       "score": 125,
       "category": "model"
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 224,
-      "category": "model"
-    },
-    {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 102,
-      "category": "model"
-    },
-    {
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 82,
-      "category": "model"
-    },
-    {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 109,
-      "category": "model"
-    },
-    {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 794,
-      "category": "model"
-    },
-    {
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 77,
-      "category": "model"
-    },
-    {
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 55,
-      "category": "model"
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 252,
-      "category": "model"
-    },
-    {
-      "title": "Claude refuses to share information on Dario Amodei's wife",
-      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 59,
-      "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
+      "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
+      "date": "2026-12-06",
+      "source": "БелТА"
+    },
     {
       "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
@@ -149,12 +155,6 @@
     {
       "title": "Лаборатории ИИ скрывают сенсационные открытия, которые могут вызвать глобальный хаос - СМИ",
       "url": "https://belta.by/world/view/laboratorii-ii-skryvajut-sensatsionnye-otkrytija-kotorye-mogut-vyzvat-globalnyj-haos-smi-813119-2026/",
-      "date": "2026-11-28",
-      "source": "БелТА"
-    },
-    {
-      "title": "Промышленная робототехника и поставки оборудования. Губернатор Челябинской области о сотрудничестве с Беларусью",
-      "url": "https://belta.by/economics/view/promyshlennaja-robototehnika-i-postavki-oborudovanija-gubernator-cheljabinskoj-oblasti-o-813114-2026/",
       "date": "2026-11-28",
       "source": "БелТА"
     }
