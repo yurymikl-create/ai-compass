@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 15:58",
+  "last_updated": "2026-12-07 00:41",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -98,25 +98,7 @@
       "in_catalog": true
     },
     {
-      "name": "granite-docling-v2-2b",
-      "author": "ibm-granite",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "cellgemma-e4b",
-      "author": "google",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Ternary-Bonsai-2.5-27B-GGUF",
-      "author": "prism-ml",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "medgemma-2-26B-A4B-it",
       "author": "google",
       "source": "Hugging Face",
       "in_catalog": true
@@ -124,6 +106,18 @@
     {
       "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-FP8",
+      "author": "Qwen",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Ternary-Bonsai-2.5-27B-GGUF",
+      "author": "prism-ml",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -140,22 +134,16 @@
       "in_catalog": true
     },
     {
-      "name": "Looped-Qwen4-35B-A3B",
-      "author": "sliderforthewin",
+      "name": "granite-docling-v2-2b",
+      "author": "ibm-granite",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Kandinsky-ImageSR-2.0",
-      "author": "kandinskylab",
+      "name": "Looped-Qwen4-35B-A3B",
+      "author": "sliderforthewin",
       "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "LTX-2.5",
-      "author": "Lightricks",
-      "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "medgemma-2-E4B-it",
@@ -164,16 +152,22 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-FP8",
-      "author": "Qwen",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "flung-8b",
       "author": "black-forest-labs",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "LTX-2.5",
+      "author": "Lightricks",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Kandinsky-ImageSR-2.0",
+      "author": "kandinskylab",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B-Uncensored",
@@ -194,16 +188,34 @@
       "in_catalog": true
     },
     {
+      "name": "Lumine2",
+      "author": "LumineResearch",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "Inkling-2-Mini-tweet-v5",
       "author": "poseljacob",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Lumine2",
-      "author": "LumineResearch",
+      "name": "medgemma-2-26B-A4B-it",
+      "author": "google",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-OBLITERATED",
+      "author": "OBLITERATUS",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "author": "SC117",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Looped-Qwen3.8-Flash-Next",
@@ -220,18 +232,6 @@
     {
       "name": "PaddleOCR-VL-1.8",
       "author": "PaddlePaddle",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "author": "SC117",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "sam-3d-body-dinov3",
-      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -317,11 +317,6 @@
   "auto_added": [],
   "auto_added_details": [],
   "auto_add_skipped": [
-    {
-      "name": "sam-3d-body-dinov3",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
     {
       "name": "Ergo",
       "source": "Hugging Face",
