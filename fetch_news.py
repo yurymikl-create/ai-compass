@@ -53,12 +53,18 @@ def is_regulation(title):
 
 
 # ----------------------------------------------------------------- sources
-# every post on these feeds is AI by definition -> no keyword filter needed
+# Vendor blogs post about AI by definition -> no keyword filter needed.
+# News wires (TechCrunch, The Verge) tag broadly, so their headlines are
+# filtered with AI_RE to keep non-AI stories (mergers, legal noise) out.
 GLOBAL_FEEDS = [
-    ("https://huggingface.co/blog/feed.xml", "Hugging Face"),
-    ("https://openai.com/news/rss.xml", "OpenAI"),
-    ("https://blog.google/technology/ai/rss/", "Google AI"),
-    ("https://deepmind.google/blog/rss.xml", "Google DeepMind"),
+    ("https://huggingface.co/blog/feed.xml", "Hugging Face", None),
+    ("https://openai.com/news/rss.xml", "OpenAI", None),
+    ("https://blog.google/technology/ai/rss/", "Google AI", None),
+    ("https://deepmind.google/blog/rss.xml", "Google DeepMind", None),
+    ("https://blogs.nvidia.com/feed/", "NVIDIA", None),
+    ("https://techcrunch.com/category/artificial-intelligence/feed/", "TechCrunch AI", "ai"),
+    ("https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "The Verge", "ai"),
+    ("https://bair.berkeley.edu/blog/feed.xml", "BAIR", None),
 ]
 # Belarus legal / AI news (mixed feed -> filtered by keywords)
 BELARUS_FEEDS = [
@@ -66,13 +72,26 @@ BELARUS_FEEDS = [
 ]
 PRAVO_URL = "https://pravo.by/novosti/"
 
-MAX_GLOBAL = 12
+# The user wants more global AI news, so the cap grew from 12 to 40, and per-source
+# caps keep one busy wire from drowning out the vendor blogs.
+MAX_GLOBAL = 40
+MAX_PER_SOURCE = 10
 MAX_REGULATION = 10
 MAX_AGE_DAYS = 30
 
 # model / tool / platform classification (word-boundary aware)
 PLATFORM_RE = re.compile(r"(?<![a-z])(?:platform|api|studio|cloud|aggregator|marketplace|subscription)(?![a-z])")
 TOOL_RE = re.compile(r"(?<![a-z])(?:editor|plugin|extension|copilot|cursor|ide|tool|desktop|app)(?![a-z])")
+
+# "sensation" wording: product launches, breakthroughs and milestone claims.
+# Only headlines that actually read like news get the hot flag - a generic
+# "we improved our SDK" post does not.
+HOT_RE = re.compile(
+    r"(?i)\b(releas|launch|introduc|announc|unveil|now available|public beta|breakthrough|"
+    r"milestone|state-of-the-art|sota|frontier|surpass|record|добил|представ|запуст|"
+    r"анонс|сенсац)\b"
+)
+HOT_MIN_SCORE = 300
 
 
 # ----------------------------------------------------------------- helpers
@@ -160,6 +179,14 @@ def classify(title):
     return "model"
 
 
+def is_hot(title, score=None):
+    """A story is a 'sensation' when its headline reads like a launch/breakthrough
+    OR it attracted a crowd on Hacker News (score >= HOT_MIN_SCORE)."""
+    if HOT_RE.search(title or ""):
+        return True
+    return isinstance(score, (int, float)) and score >= HOT_MIN_SCORE
+
+
 def fetch_hackernews(limit=12):
     items = []
     try:
@@ -177,13 +204,15 @@ def fetch_hackernews(limit=12):
         if not AI_RE.search(item["title"].lower()) or item.get("score", 0) < MIN_SCORE:
             continue
         day = datetime.datetime.fromtimestamp(item.get("time", 0), datetime.timezone.utc).date()
+        score = item.get("score", 0)
         items.append({
             "title": _clean(item["title"]),
             "url": item.get("url") or f"https://news.ycombinator.com/item?id={story_id}",
             "source": "Hacker News",
             "date": (day if day <= TODAY else TODAY).isoformat(),
-            "score": item.get("score", 0),
+            "score": score,
             "category": classify(item["title"]),
+            "hot": is_hot(item["title"], score),
         })
         if len(items) >= limit:
             break
@@ -231,18 +260,27 @@ def _fresh_enough(item):
 
 
 def merge(previous, fresh, cap):
-    """New items first, then history; dedupe by URL and drop stale/incomplete rows."""
+    """New items first, then history; dedupe by URL, drop stale/incomplete rows,
+    and cap per source so no single busy wire drowns out the vendor blogs."""
     seen = set()
     merged = []
+    per_source = {}
     for item in list(fresh) + list(previous):
         url = item.get("url")
         if not url or url in seen or not _fresh_enough(item):
             continue
         if not all(item.get(key) for key in ("title", "url", "source", "date")):
             continue
+        source = item.get("source", "?")
+        if per_source.get(source, 0) >= MAX_PER_SOURCE:
+            continue
+        item.setdefault("hot", bool(is_hot(item["title"], item.get("score"))))
         seen.add(url)
+        per_source[source] = per_source.get(source, 0) + 1
         merged.append(item)
-    merged.sort(key=lambda row: row.get("date", ""), reverse=True)
+    # Newest date first; a hot story outranks a quiet one posted the same day.
+    merged.sort(key=lambda row: (row.get("date", ""), 1 if row.get("hot") else 0))
+    merged.reverse()
     return merged[:cap]
 
 
@@ -251,8 +289,12 @@ def main():
 
     print("Global AI news:")
     global_news = []
-    for url, source in GLOBAL_FEEDS:
-        got = fetch_feed(url, source)
+    for url, source, mode in GLOBAL_FEEDS:
+        if mode == "ai":
+            keep = lambda t: bool(AI_RE.search((t or "").lower()))  # wire feeds: drop non-AI stories
+        else:
+            keep = None  # vendor blogs are AI by definition
+        got = fetch_feed(url, source, keep=keep, limit=MAX_PER_SOURCE)
         print(f"  {source}: {len(got)}")
         global_news.extend(got)
     hn = fetch_hackernews()
@@ -260,6 +302,11 @@ def main():
     global_news.extend(hn)
     for item in global_news:
         item.setdefault("category", classify(item["title"]))
+        # RSS feeds carry no score; hot there comes from launch/breakthrough wording.
+        item.setdefault("hot", is_hot(item["title"], item.get("score")))
+    # Fresh launches first: the user wants novelties and sensations up top.
+    # Primary key is the date (newest first); within a day hot rows come first.
+    global_news.sort(key=lambda row: (row.get("date", ""), 1 if row.get("hot") else 0))
 
     print("Belarus AI / regulation news:")
     regulation = []

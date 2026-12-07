@@ -36,7 +36,13 @@
         
         .badge { display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
         .badge-new { background: #dcfce7; color: #166534; }
+        .badge-hot { background: #fee2e2; color: #991b1b; }
         .badge-law { background: #ede9fe; color: #5b21b6; }
+        .badge-cat { background: #eff6ff; color: #1e40af; opacity: 0.9; }
+        .badge-cat-tool { background: #fff7ed; color: #9a3412; }
+        .badge-cat-platform { background: #f5f3ff; color: #5b21b6; }
+
+        .news-count { font-size: 0.8rem; color: #9ca3af; margin: 0 0 0.5rem; }
         
         .back-link { display: inline-block; margin-bottom: 2rem; color: #2563eb; text-decoration: none; font-weight: 600; }
         .back-link:hover { text-decoration: underline; }
@@ -79,6 +85,7 @@
         <div class="news-section models">
             <h2 class="lang-en">🚀 Global AI News (Auto-updated)</h2>
             <h2 class="lang-ru" style="display: none;">🚀 Мировые новости ИИ (Автообновление)</h2>
+            <p id="auto-news-count" class="news-count"></p>
             <div id="auto-news-container">
                 <p style="color:#6b7280;">Loading news...</p>
             </div>
@@ -131,15 +138,33 @@
 
 <script>
         // --- ЗАГРУЗКА НОВОСТЕЙ ИЗ JSON ---
-        // Один список рендерится в переданный контейнер: элементы идут в том же
-        // порядке, что и в news.json, поэтому счётчик .news-item совпадает с массивом.
-        function renderNewsList(container, items, emptyMessage) {
+        // Свежие (<=3 дней) помечаются NEW, сенсации (hot) — огоньком, и у каждой
+        // записи видна её роль: model / tool / platform. Порядок берётся из
+        // news.json (там уже новинки и сенсации сверху).
+        const NEWS_NEW_DAYS = 3;
+
+        function categoryLabel(cat) {
+            if (cat === 'tool') return 'tool';
+            if (cat === 'platform') return 'platform';
+            return 'model';
+        }
+
+        function renderNewsList(container, items, emptyMessage, showCount) {
             if (!container) return;
             if (!items || items.length === 0) {
                 container.innerHTML = '<p style="color:#6b7280;">' + emptyMessage + '</p>';
                 return;
             }
-            container.innerHTML = items.map(item => `
+            const now = Date.now();
+            container.innerHTML = items.map(item => {
+                const day = new Date(item.date + 'T00:00:00Z').getTime();
+                const fresh = !isNaN(day) && (now - day) / 86400000 <= NEWS_NEW_DAYS;
+                const badges = [];
+                if (item.hot) badges.push('<span class="badge badge-hot">🔥 Hot</span>');
+                else if (fresh) badges.push('<span class="badge badge-new">🆕 New</span>');
+                const cat = categoryLabel(item.category);
+                badges.push('<span class="badge badge-cat badge-cat-' + cat + '">' + cat + '</span>');
+                return `
                 <div class="news-item">
                     <div class="news-content">
                         <h3 class="news-title">
@@ -150,9 +175,17 @@
                             <span style="color: #6b7280; font-weight: 500;">${item.date}</span>${item.score ? ' · ' + item.score + ' pts' : ''}
                         </div>
                     </div>
-                    <span class="badge badge-new">NEW</span>
+                    ${badges.join('')}
                 </div>
-            `).join('');
+            `;
+            }).join('');
+
+            // Один списочный счётчик под заголовком блока: только для главной
+            // ленты (regulation рендерится той же функцией, но без showCount).
+            if (showCount) {
+                const note = document.getElementById('auto-news-count');
+                if (note) note.textContent = items.length + (items.length === 1 ? ' story' : ' stories');
+            }
         }
 
         async function loadNews() {
@@ -172,7 +205,7 @@
                 }
                 
                 // Глобальные новости: модели, инструменты, платформы
-                renderNewsList(container, data.news, 'No news available.');
+                renderNewsList(container, data.news, 'No news available.', true);
                 // Новости по ИИ и регулированию в Беларуси
                 renderNewsList(regulationContainer, data.regulation, 'No regulation news available.');
             } catch (e) {

@@ -199,8 +199,15 @@ function newsDataTests() {
   catch (e) { ok(g, 'news.json parses', false, e.message); return; }
   ok(g, 'news.json parses', true, (data.news || []).length + ' items');
   ok(g, 'last_updated present', !!data.last_updated, data.last_updated);
-  const bad = (data.news || []).filter((n) => !n.title || !n.url || !n.source || !n.date);
+  const list = data.news || [];
+  const bad = list.filter((n) => !n.title || !n.url || !n.source || !n.date);
   ok(g, 'every item complete', bad.length === 0, bad.length + ' incomplete items');
+  // the "hot" flag is a boolean when present; the pipeline marks the stories the
+  // user wants up top (launch wording or a big Hacker News crowd)
+  const badHot = list.filter((n) => n.hot !== undefined && typeof n.hot !== 'boolean');
+  ok(g, 'hot flag is boolean when set', badHot.length === 0, badHot.map((n) => n.title).slice(0, 3).join(', ') || 'ok');
+  const hotCount = list.filter((n) => n.hot === true).length;
+  info(g, 'hot stories', hotCount + ' of ' + list.length + ' marked as sensations');
   const placeholders = (data.news || []).filter((n) => /example\.com|placeholder|localhost/i.test(n.url)).map((n) => n.url);
   ok(g, 'no placeholder urls in feed', placeholders.length === 0, placeholders.join(', ') || 'feed content looks real');
   const future = (data.news || []).filter((n) => new Date(n.date) > new Date());

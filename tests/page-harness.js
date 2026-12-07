@@ -192,8 +192,16 @@
       if (!a || a.getAttribute('href') !== src.url) mism.push('item ' + idx + ' href ' + (a ? a.getAttribute('href') : 'none') + ' != ' + src.url);
       if (a && a.textContent.trim() !== src.title) mism.push('item ' + idx + ' title mismatch');
       if (el.textContent.indexOf(src.date) === -1) mism.push('item ' + idx + ' date ' + src.date + ' not shown');
+      var fire = el.querySelector('.badge-hot');
+      if (src.hot === true && !fire) mism.push('item ' + idx + ' is hot but has no 🔥 badge');
+      if (!fire && !el.querySelector('.badge-cat')) mism.push('item ' + idx + ' has no category badge');
     });
     ok(g, 'each item shows correct title/link/date', mism.length === 0, mism.slice(0, 3).join('; ') || items.length + ' items ok');
+    var hotShown = container.querySelectorAll('.badge-hot').length;
+    var hotJson = data.news.filter(function (n) { return n.hot === true; }).length;
+    ok(g, 'every hot story gets a 🔥 badge', hotShown === hotJson, hotShown + ' shown vs ' + hotJson + ' in json');
+    var countNote = document.getElementById('auto-news-count');
+    ok(g, 'story counter shown', !!countNote && /\d+/.test(countNote.textContent), countNote ? countNote.textContent : 'no counter');
 
     var dateEl = document.getElementById('last-updated-date');
     ok(g, 'last_updated date displayed', dateEl && dateEl.textContent.trim() === data.last_updated, dateEl ? dateEl.textContent.trim() + ' vs json ' + data.last_updated : 'element missing');
