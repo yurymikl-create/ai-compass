@@ -1,20 +1,44 @@
 {
-  "last_updated": "2026-12-06 15:40",
+  "last_updated": "2026-12-07 00:14",
   "news": [
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 737,
+      "category": "model"
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 647,
+      "category": "model"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "date": "2026-12-06",
+      "score": 60,
+      "category": "model"
+    },
     {
       "title": "Local models are good enough now",
       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
       "source": "Hacker News",
       "date": "2026-12-06",
-      "score": 178,
+      "score": 495,
       "category": "model"
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "Hacker News",
       "date": "2026-12-06",
-      "score": 146,
+      "score": 60,
       "category": "model"
     },
     {
@@ -22,7 +46,7 @@
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
       "date": "2026-12-06",
-      "score": 97,
+      "score": 109,
       "category": "model"
     },
     {
@@ -45,7 +69,15 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "date": "2026-12-05",
-      "score": 1185,
+      "score": 1217,
+      "category": "model"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "score": 152,
       "category": "model"
     },
     {
@@ -57,58 +89,26 @@
       "category": "model"
     },
     {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 147,
-      "category": "model"
-    },
-    {
       "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
       "url": "https://kidger.site/thoughts/just-know-stuff/",
       "source": "Hacker News",
       "date": "2026-12-05",
       "score": 103,
       "category": "model"
-    },
-    {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 132,
-      "category": "model"
-    },
-    {
-      "title": "All-Attention Transformer",
-      "url": "https://arxiv.org/abs/1907.01470",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 47,
-      "category": "model"
-    },
-    {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 125,
-      "category": "model"
     }
   ],
   "regulation": [
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07"
+    },
     {
       "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
       "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
       "date": "2026-12-06",
       "source": "БелТА"
-    },
-    {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-06"
     },
     {
       "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
