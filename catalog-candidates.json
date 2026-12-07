@@ -1,5 +1,9 @@
 {
   "_comment": "Curated knowledge base for the auto-add pipeline (fetch_rankings.py). When one of these aliases shows up in the public rankings and the service is not in index.html yet, the script appends it to the catalog with added_at, so the UI badges it as new. Keep the descriptions bilingual and honest: no invented scores.",
+  "planned_for_next": [
+    "Particle (Particle-1)",
+    "InternLM (Shanghai AI Lab)"
+  ],
   "candidates": [
     {
       "name": "Thinking Machines (Inkling)",

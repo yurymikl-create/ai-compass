@@ -184,6 +184,13 @@
             color: #137333;
         }
 
+        /* "next update" badge: the explicitly planned additions stand out from the
+           rest of the backlog in the "Planned to add" column. */
+        .trend-badge--next {
+            background: #fef7e0;
+            color: #b06000;
+        }
+
         .trend-link {
             font-size: 0.8rem;
             color: #1a73e8;
@@ -773,6 +780,8 @@
             <div class="trend-col">
                 <h3 class="lang-en">📋 Planned to add</h3>
                 <h3 class="lang-ru" style="display: none;">📋 Планирую перенести</h3>
+                <p class="lang-en" style="color:#5f6368; font-size:0.8rem; margin:0 0 0.25rem;">🔜 = next update, the rest is the backlog.</p>
+                <p class="lang-ru" style="color:#5f6368; font-size:0.8rem; margin:0 0 0.25rem; display: none;">🔜 = в ближайший апдейт, остальное — бэклог.</p>
                 <div id="trend-planned" class="trend-list"></div>
             </div>
         </div>
@@ -1437,6 +1446,10 @@
         // the curated knowledge base, minus rows already in the catalog).
         let TREND_DATA = null;
         let TREND_KB = [];
+        // Names explicitly marked as "to be added in the next update" (the
+        // planned_for_next array in catalog-candidates.json). They are shown first
+        // in the "Planned to add" column with a badge.
+        let TREND_PLANNED = [];
 
         // Recently-added rows carry a "new" badge on the cards; the same date window
         // keeps the "Moved into the catalog" column focused on recent activity.
@@ -1449,14 +1462,6 @@
         function trendDetailLink(id, lang) {
             if (!hasDetails(id)) return '';
             return `<a class="trend-link" href="service.html?id=${encodeURIComponent(id)}">${lang === 'en' ? 'details' : 'подробнее'} →</a>`;
-        }
-
-        // One row inside a column: name + source/vendor meta + optional link.
-        function trendRow(name, meta, href) {
-            const link = href
-                ? `<a href="${escAttr(href)}" target="_blank" rel="noopener">${escAttr(name)}</a>`
-                : escAttr(name);
-            return `<div class="trend-item">${link}<span class="trend-meta">${escAttr(meta)}</span></div>`;
         }
 
         function renderTrendPipeline() {
@@ -1504,24 +1509,33 @@
                     : `<div class="trend-item">${ru ? 'За последние 30 дней переносов не было' : 'Nothing moved in the last 30 days'}</div>`;
             }
 
-            // 3. Planned to add: feed candidates + curated knowledge base, minus
-            // rows that are already in the catalog (or already listed).
+            // 3. Planned to add: rows explicitly marked in planned_for_next come
+            // first with a "next update" badge; everything else is a backlog.
             const plannedBox = document.getElementById('trend-planned');
             if (plannedBox) {
                 const seen = new Set();
-                const rows = [];
+                const backlog = [];
                 (TREND_DATA && TREND_DATA.candidates || []).forEach(c => {
                     if (seen.has(c.name) || trendInCatalog(c.name)) return;
                     seen.add(c.name);
-                    rows.push({ name: c.name, meta: (c.source || '') + (c.author ? ' · ' + c.author : ''), url: c.url });
+                    backlog.push({ name: c.name, meta: (c.source || '') + (c.author ? ' · ' + c.author : ''), url: c.url, planned: TREND_PLANNED.includes(c.name) });
                 });
                 TREND_KB.forEach(c => {
                     if (seen.has(c.name) || trendInCatalog(c.name)) return;
                     seen.add(c.name);
-                    rows.push({ name: c.name, meta: (c.developer || ''), url: c.url });
+                    backlog.push({ name: c.name, meta: (c.developer || ''), url: c.url, planned: TREND_PLANNED.includes(c.name) });
                 });
-                plannedBox.innerHTML = rows.slice(0, 12).map(r =>
-                    trendRow(r.name, r.meta, r.url, lang)).join('') ||
+                const ordered = backlog.slice()
+                    .sort((a, b) => (b.planned ? 1 : 0) - (a.planned ? 1 : 0))
+                    .slice(0, 12);
+                plannedBox.innerHTML = ordered.map(r => {
+                    const badge = r.planned
+                        ? `<span class="trend-badge trend-badge--next">${ru ? '🔜 ближайший апдейт' : '🔜 next update'}</span>`
+                        : '';
+                    return `<div class="trend-item">${
+                        r.url ? `<a href="${escAttr(r.url)}" target="_blank" rel="noopener">${escAttr(r.name)}</a>` : escAttr(r.name)
+                    }${badge}<span class="trend-meta">${escAttr(r.meta)}</span></div>`;
+                }).join('') ||
                     `<div class="trend-item">${ru ? 'Планов пока нет' : 'Nothing planned yet'}</div>`;
             }
 
@@ -1549,9 +1563,11 @@
                 if (response.ok) {
                     const kb = await response.json();
                     TREND_KB = Array.isArray(kb && kb.candidates) ? kb.candidates : [];
+                    TREND_PLANNED = Array.isArray(kb && kb.planned_for_next) ? kb.planned_for_next : [];
                 }
             } catch (e) {
                 TREND_KB = []; // the knowledge base is optional too
+                TREND_PLANNED = [];
             }
             renderTrendPipeline();
         }

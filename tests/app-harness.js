@@ -630,11 +630,12 @@
       section ? 'present' : 'missing');
     if (!section || !nowBox || !addedBox || !plannedBox) return;
 
-    var savedData = null, savedKb = null;
-    try { savedData = eval('TREND_DATA'); savedKb = eval('TREND_KB'); } catch (e) { /* first run */ }
+    var savedData = null, savedKb = null, savedPlanned = null;
+    try { savedData = eval('TREND_DATA'); savedKb = eval('TREND_KB'); savedPlanned = eval('TREND_PLANNED'); } catch (e) { /* first run */ }
     try {
       eval('TREND_DATA = { top: [{ name: "Trend Model X", author: "vendor", source: "OpenRouter", in_catalog: false }, { name: "Catalog Member", author: "vendor3", source: "OpenRouter", in_catalog: true }], candidates: [{ name: "Candidate Y", author: "vendor2", source: "Hugging Face", url: "https://example.com" }] }');
-      eval('TREND_KB = [{ name: "Curated Z", developer: "Vendor Z", url: "https://example.org" }]');
+      eval('TREND_KB = [{ name: "Curated Z", developer: "Vendor Z", url: "https://example.org" }, { name: "Particle (Particle-1)", developer: "Particle", url: "https://particle.ai" }]');
+      eval('TREND_PLANNED = ["Particle (Particle-1)"]');
       // inject a fresh service with added_at so the "moved" column has a row
       var realServices = eval('services');
       var existing = realServices.filter(function (s) { return s.added_at; })[0];
@@ -642,7 +643,7 @@
       renderTrendPipeline();
     } catch (e) {
       add(g, 'trend pipeline rendered with injected data', 'fail', e.message);
-      eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb');
+      eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb'); eval('TREND_PLANNED = savedPlanned');
       return;
     }
 
@@ -652,6 +653,7 @@
     ok(g, 'the moved column lists an added_at day', /\d{4}-\d{2}-\d{2}/.test(movedText), movedText.slice(0, 90));
     ok(g, 'the planned column names a feed candidate', plannedBox.textContent.indexOf('Candidate Y') !== -1, plannedBox.textContent.slice(0, 90));
     ok(g, 'the planned column includes curated candidates', plannedBox.textContent.indexOf('Curated Z') !== -1, plannedBox.textContent.slice(0, 120));
+    ok(g, 'a planned_for_next row carries the next-update badge', /next update/.test(plannedBox.innerHTML) && plannedBox.textContent.indexOf('Particle (Particle-1)') !== -1, plannedBox.innerHTML.slice(0, 200));
     ok(g, 'the panel is visible once it has data', section.style.display !== 'none', 'display=' + section.style.display);
 
     // Bilingual re-render: applyLanguage() rebuilds the panel in the active language.
@@ -661,18 +663,19 @@
         'RU header shown, EN header hidden');
       ok(g, 'RU switch keeps the columns populated', nowBox.textContent.indexOf('Trend Model X') !== -1 && plannedBox.textContent.indexOf('Candidate Y') !== -1,
         'columns still render in RU');
+      ok(g, 'RU switch localises the next-update badge', /ближайший апдейт/.test(plannedBox.innerHTML), plannedBox.innerHTML.slice(0, 200));
       applyLanguage('en');
     } catch (e) { add(g, 'RU/EN panel switch', 'fail', e.message); }
 
     // Without the feed the "in trend" and "planned" columns go empty, but the
     // "moved" column keeps its content: it is built from the catalog's own
     // added_at history, so the panel stays visible instead of vanishing.
-    try { eval('TREND_DATA = null'); eval('TREND_KB = []'); renderTrendPipeline(); } catch (e) { /* ignore */ }
+    try { eval('TREND_DATA = null'); eval('TREND_KB = []'); eval('TREND_PLANNED = []'); renderTrendPipeline(); } catch (e) { /* ignore */ }
     ok(g, 'empty feed empties the in-trend column', nowBox.querySelectorAll('.trend-item').length === 0, nowBox.innerHTML.slice(0, 80) || 'empty');
     ok(g, 'empty feed keeps the moved column', /\d{4}-\d{2}-\d{2}/.test(addedBox.textContent), addedBox.textContent.slice(0, 90));
     ok(g, 'the panel stays visible from catalog history alone', section.style.display !== 'none', 'display=' + section.style.display);
 
-    try { eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb'); renderTrendPipeline(); } catch (e) { /* restore */ }
+    try { eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb'); eval('TREND_PLANNED = savedPlanned'); renderTrendPipeline(); } catch (e) { /* restore */ }
   }
 
   function emit() {

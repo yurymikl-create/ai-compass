@@ -268,6 +268,13 @@ function rankingsFeedTests() {
     catch (e) { ok(g, 'catalog-candidates.json parses', false, e.message); }
     const list = (kb && kb.candidates) || [];
     ok(g, 'candidates knowledge base is populated', list.length > 0, list.length + ' candidates');
+    // planned_for_next names the rows the owner wants in the next update; each
+    // must exist in the knowledge base so the UI can resolve it to a real entry.
+    const planned = Array.isArray(kb && kb.planned_for_next) ? kb.planned_for_next : [];
+    const names = list.map((c) => c.name);
+    const unknownPlanned = planned.filter((n) => names.indexOf(n) === -1);
+    ok(g, 'planned_for_next names a knowledge base candidate', unknownPlanned.length === 0,
+      unknownPlanned.join(', ') || `${planned.length} planned row(s)`);
     const problems = [];
     list.forEach((c) => {
       ['name', 'type', 'category', 'access_level', 'desc_en', 'desc_ru', 'url', 'developer', 'developer_country']
