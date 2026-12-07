@@ -535,6 +535,27 @@ def main():
             "rank": item.get("rank"),
         })
 
+    # A per-day history so the UI can show what was trending each day. Append-only:
+    # the current snapshot is added under TODAY and older days are trimmed to the
+    # last HISTORY_DAYS entries, so the feed never rewrites a past day in place.
+    HISTORY_DAYS = 30
+    try:
+        with open(FEED_FILE, encoding="utf-8") as handle:
+            prev_feed = json.load(handle)
+        prev_history = prev_feed.get("history", [])
+    except (OSError, ValueError):
+        prev_history = []
+    prev_history = [entry for entry in prev_history
+                    if entry.get("date") and entry["date"] != TODAY]
+    prev_history = prev_history[-(HISTORY_DAYS - 1):]
+    prev_history.append({
+        "date": TODAY,
+        "top": [{"name": i["name"], "author": i.get("author", ""), "source": i["source"],
+                 "in_catalog": in_catalog(i, cat_names, cat_devs)} for i in detected],
+        "auto_added": [e["name"] for e in added],
+        "candidates": review,
+    })
+
     feed = {
         "last_updated": NOW.strftime("%Y-%m-%d %H:%M"),
         "top": [{"name": i["name"], "author": i.get("author", ""), "source": i["source"],
@@ -545,6 +566,8 @@ def main():
         # strong trends we refused to add and why (the review list for a human)
         "auto_add_skipped": auto_skipped[:10],
         "candidates": review,
+        # what was trending and what got added, per day (for the bottom panel)
+        "history": prev_history,
     }
     if DRY_RUN:
         print("  dry run - rankings-feed.json not written")

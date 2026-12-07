@@ -24,7 +24,18 @@
   }
 
   function cards() { return Array.prototype.slice.call(document.querySelectorAll('#cards-container .card')); }
-  function cardName(c) { var h = c.querySelector('h3'); return h ? h.textContent.trim() : ''; }
+  // The h3 wraps a decorative <span> star (tier-1 quality marker), so textContent
+  // would return "ChatGPT\n⭐". Strip it: the card name is the text before the span.
+  function cardName(c) {
+    var h = c.querySelector('h3');
+    if (!h) return '';
+    var name = h.childNodes.length
+      ? Array.prototype.map.call(h.childNodes, function (n) {
+          return n.nodeType === 3 ? n.textContent : '';
+        }).join('')
+      : h.textContent;
+    return name.replace(/\s+/g, ' ').trim();
+  }
   function cardDesc(c) { var p = c.querySelector('p'); return p ? p.textContent.trim() : ''; }
   function names() { return cards().map(cardName); }
   function expectedOrder(list, key) {
@@ -607,6 +618,63 @@
     window.RADAR_DATA = saved;
   }
 
+  // The trend pipeline block reads two optional data sets. Here the data is
+  // injected directly so the three columns are exercised without waiting for fetch.
+  function trendPipelineTests() {
+    var g = 'index:trend-pipeline';
+    var section = document.getElementById('trend-pipeline-section');
+    var nowBox = document.getElementById('trend-now');
+    var addedBox = document.getElementById('trend-added');
+    var plannedBox = document.getElementById('trend-planned');
+    ok(g, 'the trend pipeline block exists', !!section && !!nowBox && !!addedBox && !!plannedBox,
+      section ? 'present' : 'missing');
+    if (!section || !nowBox || !addedBox || !plannedBox) return;
+
+    var savedData = null, savedKb = null;
+    try { savedData = eval('TREND_DATA'); savedKb = eval('TREND_KB'); } catch (e) { /* first run */ }
+    try {
+      eval('TREND_DATA = { top: [{ name: "Trend Model X", author: "vendor", source: "OpenRouter", in_catalog: false }, { name: "Catalog Member", author: "vendor3", source: "OpenRouter", in_catalog: true }], candidates: [{ name: "Candidate Y", author: "vendor2", source: "Hugging Face", url: "https://example.com" }] }');
+      eval('TREND_KB = [{ name: "Curated Z", developer: "Vendor Z", url: "https://example.org" }]');
+      // inject a fresh service with added_at so the "moved" column has a row
+      var realServices = eval('services');
+      var existing = realServices.filter(function (s) { return s.added_at; })[0];
+      if (!existing) { add(g, 'catalog has an added_at service to badge', 'fail', 'no service with added_at in data'); }
+      renderTrendPipeline();
+    } catch (e) {
+      add(g, 'trend pipeline rendered with injected data', 'fail', e.message);
+      eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb');
+      return;
+    }
+
+    ok(g, 'the in-trend column names a trending item', nowBox.textContent.indexOf('Trend Model X') !== -1, nowBox.textContent.slice(0, 90));
+    ok(g, 'the in-trend column marks a catalog member', nowBox.innerHTML.indexOf('in catalog') !== -1, 'badge text present');
+    var movedText = addedBox.textContent;
+    ok(g, 'the moved column lists an added_at day', /\d{4}-\d{2}-\d{2}/.test(movedText), movedText.slice(0, 90));
+    ok(g, 'the planned column names a feed candidate', plannedBox.textContent.indexOf('Candidate Y') !== -1, plannedBox.textContent.slice(0, 90));
+    ok(g, 'the planned column includes curated candidates', plannedBox.textContent.indexOf('Curated Z') !== -1, plannedBox.textContent.slice(0, 120));
+    ok(g, 'the panel is visible once it has data', section.style.display !== 'none', 'display=' + section.style.display);
+
+    // Bilingual re-render: applyLanguage() rebuilds the panel in the active language.
+    try {
+      applyLanguage('ru');
+      ok(g, 'RU switch translates the panel headers', document.querySelector('#trend-pipeline-section h3.lang-ru').style.display !== 'none',
+        'RU header shown, EN header hidden');
+      ok(g, 'RU switch keeps the columns populated', nowBox.textContent.indexOf('Trend Model X') !== -1 && plannedBox.textContent.indexOf('Candidate Y') !== -1,
+        'columns still render in RU');
+      applyLanguage('en');
+    } catch (e) { add(g, 'RU/EN panel switch', 'fail', e.message); }
+
+    // Without the feed the "in trend" and "planned" columns go empty, but the
+    // "moved" column keeps its content: it is built from the catalog's own
+    // added_at history, so the panel stays visible instead of vanishing.
+    try { eval('TREND_DATA = null'); eval('TREND_KB = []'); renderTrendPipeline(); } catch (e) { /* ignore */ }
+    ok(g, 'empty feed empties the in-trend column', nowBox.querySelectorAll('.trend-item').length === 0, nowBox.innerHTML.slice(0, 80) || 'empty');
+    ok(g, 'empty feed keeps the moved column', /\d{4}-\d{2}-\d{2}/.test(addedBox.textContent), addedBox.textContent.slice(0, 90));
+    ok(g, 'the panel stays visible from catalog history alone', section.style.display !== 'none', 'display=' + section.style.display);
+
+    try { eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb'); renderTrendPipeline(); } catch (e) { /* restore */ }
+  }
+
   function emit() {
     var errs = window.__errs || [];
     ok('index:runtime', 'no uncaught JS errors', errs.length === 0, errs.slice(0, 4).join(' | '));
@@ -621,7 +689,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     try {
-      if (dataTests()) { defaultLangTests(); renderTests(); sortTests(); searchTests(); tabTests(); categoryTests(); lifecycleTests(); radarTests(); langTests(); uiTests(); }
+      if (dataTests()) { defaultLangTests(); renderTests(); sortTests(); searchTests(); tabTests(); categoryTests(); lifecycleTests(); radarTests(); trendPipelineTests(); langTests(); uiTests(); }
     } catch (e) {
       add('index:runtime', 'harness completed', 'fail', (e && e.message) + ' @ ' + (e && e.stack ? String(e.stack).split('\n')[1] : ''));
     }

@@ -295,6 +295,20 @@ function rankingsFeedTests() {
     badCand.slice(0, 3).map((c) => c.name).join(', ') || (feed.candidates || []).length + ' candidates ok');
   const dupes = (feed.candidates || []).map((c) => c.name).filter((n, i, a) => a.indexOf(n) !== i);
   ok(g, 'candidates are unique', dupes.length === 0, dupes.join(', ') || 'ok');
+
+  // Per-day history: the bottom panel groups "moved into the catalog" by day, so
+  // the feed must keep a trimmed, append-only history of daily snapshots.
+  const history = feed.history || [];
+  ok(g, 'feed keeps a per-day history', Array.isArray(history) && history.length > 0, history.length + ' day(s)');
+  const badDates = history.filter((h) => !/^\d{4}-\d{2}-\d{2}$/.test(String(h.date || '')));
+  ok(g, 'history dates are ISO', badDates.length === 0, badDates.map((h) => h.date).slice(0, 3).join(', ') || history.map((h) => h.date).join(', '));
+  const today = new Date().toISOString().slice(0, 10);
+  const future = history.filter((h) => h.date > today);
+  ok(g, 'history has no future dates', future.length === 0, future.map((h) => h.date).join(', ') || 'none');
+  ok(g, 'history is trimmed to 30 days', history.length <= 30, history.length + ' day(s)');
+  const noTop = history.filter((h) => !Array.isArray(h.top) || h.top.length === 0);
+  ok(g, 'every history day lists its trending items', noTop.length === 0,
+    noTop.map((h) => h.date).join(', ') || history.length + ' days with top rows');
   const age = (Date.now() - new Date(String(feed.last_updated).replace(' ', 'T')).getTime()) / 86400000;
   warn(g, 'rankings feed refreshed within 14 days', age < 14, `last_updated is ${age.toFixed(1)} days old`);
 }
@@ -522,6 +536,10 @@ function buildFixture(dir) {
   // must be served so the block is rendered from real data
   if (existsSync(path.join(ROOT, 'status-history.json'))) cpSync(path.join(ROOT, 'status-history.json'), path.join(dir, 'status-history.json'));
   if (existsSync(path.join(ROOT, 'geo-checks.json'))) cpSync(path.join(ROOT, 'geo-checks.json'), path.join(dir, 'geo-checks.json'));
+  // the trend pipeline reads the rankings feed and the curated candidates, so the
+  // bottom panel is exercised against the same data the site ships
+  if (existsSync(path.join(ROOT, 'rankings-feed.json'))) cpSync(path.join(ROOT, 'rankings-feed.json'), path.join(dir, 'rankings-feed.json'));
+  if (existsSync(path.join(ROOT, 'catalog-candidates.json'))) cpSync(path.join(ROOT, 'catalog-candidates.json'), path.join(dir, 'catalog-candidates.json'));
   // detail cards: service.html reads this file, so the fixture must serve it
   if (existsSync(path.join(ROOT, 'service-details.json'))) cpSync(path.join(ROOT, 'service-details.json'), path.join(dir, 'service-details.json'));
   // the catalog reads the ids-only index, so the fixture must serve it too

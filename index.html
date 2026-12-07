@@ -148,6 +148,55 @@
         .trend-item a:hover { text-decoration: underline; }
         .trend-meta { color: #5f6368; font-size: 0.8rem; margin-left: 0.4rem; }
 
+        /* From-trend-to-catalog panel: three columns next to each other on wide
+           screens, stacked on a phone (same behaviour as .cards-container). */
+        .trend-panel {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 0.75rem;
+        }
+
+        .trend-col h3 {
+            margin: 0 0 0.25rem;
+            font-size: 1rem;
+            color: var(--primary);
+        }
+
+        .trend-date {
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #202124;
+            margin-top: 0.75rem;
+            padding-bottom: 0.15rem;
+            border-bottom: 1px solid #e8eaed;
+        }
+
+        .trend-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 1px 6px;
+            border-radius: 4px;
+            margin-left: 0.35rem;
+            vertical-align: middle;
+            background: #e6f4ea;
+            color: #137333;
+        }
+
+        .trend-link {
+            font-size: 0.8rem;
+            color: #1a73e8;
+            text-decoration: none;
+            margin-left: 0.4rem;
+            white-space: nowrap;
+        }
+        .trend-link:hover { text-decoration: underline; }
+
+        @media (max-width: 768px) {
+            .trend-panel { grid-template-columns: 1fr; }
+        }
+
         .card-link {
             display: flex;
             align-items: center;
@@ -705,12 +754,28 @@
         <!-- Cards will be inserted here by JavaScript -->
     </div>
 
-    <div class="info-section" id="trending-section" style="display: none;">
-        <h2 class="lang-en">🆕 Trending now (not in the catalog yet)</h2>
-        <h2 class="lang-ru" style="display: none;">🆕 В тренде (пока нет в каталоге)</h2>
-        <p class="lang-en" style="color:#5f6368; font-size:0.9rem">Auto-detected from OpenRouter, Hugging Face and Artificial Analysis. Links are verified; add them to the catalog when you are ready.</p>
-        <p class="lang-ru" style="color:#5f6368; font-size:0.9rem; display: none;">Автоматически найдено по OpenRouter, Hugging Face и Artificial Analysis. Ссылки проверены; добавьте в каталог, когда будете готовы.</p>
-        <div id="trending-container" class="trend-list"></div>
+    <div class="info-section" id="trend-pipeline-section" style="display: none;">
+        <h2 class="lang-en">📈 From trend to catalog</h2>
+        <h2 class="lang-ru" style="display: none;">📈 Из тренда — в каталог</h2>
+        <p class="lang-en" style="color:#5f6368; font-size:0.9rem">Auto-detected from OpenRouter, Hugging Face and Artificial Analysis. Everything here comes from the data files; nothing is guessed.</p>
+        <p class="lang-ru" style="color:#5f6368; font-size:0.9rem; display: none;">Автоматически найдено по OpenRouter, Hugging Face и Artificial Analysis. Всё берётся из файлов данных, ничего не додумано.</p>
+        <div class="trend-panel">
+            <div class="trend-col">
+                <h3 class="lang-en">🔥 In trend now</h3>
+                <h3 class="lang-ru" style="display: none;">🔥 В тренде сейчас</h3>
+                <div id="trend-now" class="trend-list"></div>
+            </div>
+            <div class="trend-col">
+                <h3 class="lang-en">✅ Moved into the catalog</h3>
+                <h3 class="lang-ru" style="display: none;">✅ Перенесено в каталог</h3>
+                <div id="trend-added" class="trend-list"></div>
+            </div>
+            <div class="trend-col">
+                <h3 class="lang-en">📋 Planned to add</h3>
+                <h3 class="lang-ru" style="display: none;">📋 Планирую перенести</h3>
+                <div id="trend-planned" class="trend-list"></div>
+            </div>
+        </div>
     </div>
 
     <div class="info-section" id="radar-section" style="display: none;">
@@ -1366,26 +1431,129 @@
             container.appendChild(grid);
         }
 
-        // Trending block: candidates auto-detected by fetch_rankings.py (rankings-feed.json)
-        async function loadTrending() {
-            const section = document.getElementById('trending-section');
-            const container = document.getElementById('trending-container');
-            if (!section || !container) return;
+        // --- From trend to catalog: what is trending now (rankings-feed.json top),
+        // what has been moved into the catalog from the trend (services with
+        // added_at, grouped by day), and what is planned next (feed candidates +
+        // the curated knowledge base, minus rows already in the catalog).
+        let TREND_DATA = null;
+        let TREND_KB = [];
+
+        // Recently-added rows carry a "new" badge on the cards; the same date window
+        // keeps the "Moved into the catalog" column focused on recent activity.
+        const TREND_ADDED_WINDOW_DAYS = 30;
+
+        function trendInCatalog(name) {
+            return services.some(s => s.name === name);
+        }
+
+        function trendDetailLink(id, lang) {
+            if (!hasDetails(id)) return '';
+            return `<a class="trend-link" href="service.html?id=${encodeURIComponent(id)}">${lang === 'en' ? 'details' : 'подробнее'} →</a>`;
+        }
+
+        // One row inside a column: name + source/vendor meta + optional link.
+        function trendRow(name, meta, href) {
+            const link = href
+                ? `<a href="${escAttr(href)}" target="_blank" rel="noopener">${escAttr(name)}</a>`
+                : escAttr(name);
+            return `<div class="trend-item">${link}<span class="trend-meta">${escAttr(meta)}</span></div>`;
+        }
+
+        function renderTrendPipeline() {
+            const section = document.getElementById('trend-pipeline-section');
+            if (!section) return;
+            const lang = currentLang() === 'ru' ? 'ru' : 'en';
+            const ru = lang === 'ru';
+
+            // 1. In trend now: the latest snapshot from the feed.
+            const nowBox = document.getElementById('trend-now');
+            const top = (TREND_DATA && TREND_DATA.top || []).slice(0, 12);
+            if (nowBox) {
+                nowBox.innerHTML = top.map(item => {
+                    const meta = item.source + (item.author ? ' · ' + item.author : '');
+                    const badge = item.in_catalog
+                        ? `<span class="trend-badge">${ru ? 'в каталоге' : 'in catalog'}</span>`
+                        : '';
+                    const link = item.url || '';
+                    return `<div class="trend-item">${
+                        link ? `<a href="${escAttr(link)}" target="_blank" rel="noopener">${escAttr(item.name)}</a>` : escAttr(item.name)
+                    }${badge}<span class="trend-meta">${escAttr(meta)}</span></div>`;
+                }).join('');
+            }
+
+            // 2. Moved into the catalog: services carrying added_at, grouped by day.
+            const addedBox = document.getElementById('trend-added');
+            if (addedBox) {
+                const cutoff = Date.now() - TREND_ADDED_WINDOW_DAYS * 86400000;
+                const byDay = {};
+                services.forEach(s => {
+                    if (!s.added_at) return;
+                    const t = new Date(s.added_at + 'T00:00:00Z').getTime();
+                    if (isNaN(t) || t < cutoff) return;
+                    (byDay[s.added_at] = byDay[s.added_at] || []).push(s);
+                });
+                const days = Object.keys(byDay).sort((a, b) => b.localeCompare(a));
+                addedBox.innerHTML = days.length
+                    ? days.map(day => {
+                        const rows = byDay[day].map(s => {
+                            const rankMark = (s.rank_note_en || s.rank_note_ru) ? ' 📊' : '';
+                            return `<div class="trend-item">${escAttr(s.name)}${rankMark}${trendDetailLink(s.id, lang)}</div>`;
+                        }).join('');
+                        return `<div class="trend-date">${escAttr(day)}</div>${rows}`;
+                    }).join('')
+                    : `<div class="trend-item">${ru ? 'За последние 30 дней переносов не было' : 'Nothing moved in the last 30 days'}</div>`;
+            }
+
+            // 3. Planned to add: feed candidates + curated knowledge base, minus
+            // rows that are already in the catalog (or already listed).
+            const plannedBox = document.getElementById('trend-planned');
+            if (plannedBox) {
+                const seen = new Set();
+                const rows = [];
+                (TREND_DATA && TREND_DATA.candidates || []).forEach(c => {
+                    if (seen.has(c.name) || trendInCatalog(c.name)) return;
+                    seen.add(c.name);
+                    rows.push({ name: c.name, meta: (c.source || '') + (c.author ? ' · ' + c.author : ''), url: c.url });
+                });
+                TREND_KB.forEach(c => {
+                    if (seen.has(c.name) || trendInCatalog(c.name)) return;
+                    seen.add(c.name);
+                    rows.push({ name: c.name, meta: (c.developer || ''), url: c.url });
+                });
+                plannedBox.innerHTML = rows.slice(0, 12).map(r =>
+                    trendRow(r.name, r.meta, r.url, lang)).join('') ||
+                    `<div class="trend-item">${ru ? 'Планов пока нет' : 'Nothing planned yet'}</div>`;
+            }
+
+            // Show the panel only when at least one column has real content; the
+            // radar block uses the same rule (empty data hides the whole section).
+            // Placeholder rows ("nothing planned yet") do not count as content.
+            const hasAny = (top.length > 0)
+                || (addedBox && addedBox.querySelector('.trend-date'))
+                || (plannedBox && plannedBox.querySelector('a'));
+            section.style.display = hasAny ? '' : 'none';
+        }
+
+        async function loadTrendPipeline() {
+            const section = document.getElementById('trend-pipeline-section');
+            if (!section) return;
             try {
                 const response = await fetch('rankings-feed.json');
                 if (!response.ok) throw new Error('no feed');
-                const data = await response.json();
-                const items = (data.candidates || []).slice(0, 12);
-                if (items.length === 0) return;
-                container.innerHTML = items.map(item => `
-                    <div class="trend-item">
-                        <a href="${item.url}" target="_blank">${item.name}</a>
-                        <span class="trend-meta">${item.source}${item.author ? ' · ' + item.author : ''}</span>
-                    </div>`).join('');
-                section.style.display = '';
+                TREND_DATA = await response.json();
             } catch (e) {
-                // the feed is optional: keep the block hidden when it is absent
+                TREND_DATA = null; // the feed is optional: keep the block hidden
             }
+            try {
+                const response = await fetch('catalog-candidates.json');
+                if (response.ok) {
+                    const kb = await response.json();
+                    TREND_KB = Array.isArray(kb && kb.candidates) ? kb.candidates : [];
+                }
+            } catch (e) {
+                TREND_KB = []; // the knowledge base is optional too
+            }
+            renderTrendPipeline();
         }
 
         // --- AI Radar: what changed (status-history.json) and what Belarus sees (geo-checks.json)
@@ -1525,6 +1693,8 @@
             updateDynamicTranslations(lang);
             // the radar block is rebuilt in the active language once its data is loaded
             renderRadar();
+            // the trend pipeline block is rebuilt in the active language too
+            renderTrendPipeline();
         }
 
         function savedLanguage() {
@@ -1608,7 +1778,7 @@
             initEventListeners();
             renderChips();
             renderCards();
-            loadTrending();
+            loadTrendPipeline();
             loadStatus();
             loadDetails();
             loadRadar();
