@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-07 00:14",
+  "last_updated": "2026-12-07 19:34",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Cohere",
+      "headline": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-07",
+      "reason": "launch wording in a vendor headline"
+    },
     {
       "vendor": "Google",
       "headline": "The latest AI news we announced in November 2026",
