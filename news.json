@@ -1,12 +1,195 @@
 {
-  "last_updated": "2026-12-07 19:34",
+  "last_updated": "2026-12-08 18:28",
   "news": [
     {
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "score": 101,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "score": 161,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "score": 142,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "score": 49,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "score": 120,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "category": "platform",
+      "hot": false
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "date": "2026-12-08",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "date": "2026-12-08",
+      "source": "NVIDIA",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "date": "2026-12-08",
+      "source": "Google AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-08",
+      "source": "Google AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08",
+      "source": "Hugging Face",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
       "date": "2026-12-07",
-      "score": 68,
+      "score": 470,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "Hacker News",
+      "date": "2026-12-07",
+      "score": 257,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "source": "Hacker News",
+      "date": "2026-12-07",
+      "score": 51,
       "category": "model",
       "hot": false
     },
@@ -19,18 +202,58 @@
       "hot": false
     },
     {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "date": "2026-12-07",
       "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
     {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "date": "2026-12-07",
       "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "date": "2026-12-07",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "date": "2026-12-07",
+      "source": "NVIDIA",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "date": "2026-12-07",
+      "source": "NVIDIA",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "date": "2026-12-07",
+      "source": "Google AI",
       "category": "model",
       "hot": false
     },
@@ -43,56 +266,20 @@
       "hot": false
     },
     {
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "source": "Hacker News",
-      "date": "2026-12-06",
-      "score": 616,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "source": "Hacker News",
-      "date": "2026-12-06",
-      "score": 557,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "Hacker News",
-      "date": "2026-12-06",
-      "score": 462,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "date": "2026-12-06",
-      "score": 1069,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
       "date": "2026-12-06",
-      "score": 964,
+      "score": 977,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
       "source": "Hacker News",
       "date": "2026-12-06",
-      "score": 115,
+      "score": 150,
       "category": "model",
       "hot": false
     },
@@ -113,39 +300,6 @@
       "hot": false
     },
     {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "date": "2026-12-06",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "date": "2026-12-06",
-      "source": "TechCrunch AI",
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "date": "2026-12-05",
-      "score": 1243,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "date": "2026-12-05",
-      "source": "BAIR",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "date": "2026-12-05",
@@ -154,26 +308,10 @@
       "hot": false
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "date": "2026-12-05",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "date": "2026-12-05",
-      "source": "TechCrunch AI",
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "date": "2026-12-05",
-      "source": "TechCrunch AI",
+      "source": "BAIR",
       "category": "model",
       "hot": false
     },
@@ -186,165 +324,27 @@
       "hot": false
     },
     {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 729,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "score": 259,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "BAIR at NeurIPS 2026",
-      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-      "date": "2026-12-04",
-      "source": "BAIR",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "date": "2026-12-04",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
       "date": "2026-12-04",
       "source": "The Verge",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "date": "2026-12-04",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "date": "2026-12-04",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "2026-12-04",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "2026-12-04",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "2026-12-04",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "date": "2026-12-04",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "date": "2026-12-04",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-      "date": "2026-12-03",
-      "source": "BAIR",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "date": "2026-12-03",
-      "source": "NVIDIA",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "date": "2026-12-03",
-      "source": "NVIDIA",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "date": "2026-12-03",
-      "source": "NVIDIA",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "date": "2026-12-03",
-      "source": "NVIDIA",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
-    {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
-      "hot": false
-    },
     {
       "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
       "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
       "date": "2026-12-07",
       "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07",
       "hot": false
     },
     {
@@ -355,15 +355,15 @@
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
@@ -376,10 +376,10 @@
       "hot": false
     },
     {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
-      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
+      "title": "Роботизация и машиностроение. Юрий Селиверстов о перспективных направлениях сотрудничества с Челябинском 30 ноября 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96055/",
+      "source": "pravo.by",
       "date": "2026-11-30",
-      "source": "БелТА",
       "hot": false
     },
     {
@@ -390,10 +390,10 @@
       "hot": false
     },
     {
-      "title": "Роботизация и машиностроение. Юрий Селиверстов о перспективных направлениях сотрудничества с Челябинском 30 ноября 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96055/",
-      "source": "pravo.by",
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
+      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
       "date": "2026-11-30",
+      "source": "БелТА",
       "hot": false
     },
     {
