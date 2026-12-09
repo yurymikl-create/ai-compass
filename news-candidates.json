@@ -1,7 +1,39 @@
 {
-  "last_updated": "2026-12-08 18:28",
+  "last_updated": "2026-12-09 21:00",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Google",
+      "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-09",
+      "reason": "launch wording in a vendor headline"
+    },
+    {
+      "vendor": "Google",
+      "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-09",
+      "reason": "launch wording in a vendor headline"
+    },
+    {
+      "vendor": "OpenAI",
+      "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-12-09",
+      "reason": "launch wording in a vendor headline"
+    },
+    {
+      "vendor": "Google",
+      "headline": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge",
+      "date": "2026-12-08",
+      "reason": "launch wording in a vendor headline"
+    },
     {
       "vendor": "Canva",
       "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
