@@ -122,7 +122,15 @@
         "to": "unverified",
         "reason": "timeout"
       }
+    ],
+    "2026-12-10": [
+      {
+        "name": "Zhipu AI (GLM)",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      }
     ]
   },
-  "updated_at": "2026-12-09T19:00:54Z"
+  "updated_at": "2026-12-10T20:54:29Z"
 }
