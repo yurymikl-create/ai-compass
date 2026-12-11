@@ -1,12 +1,156 @@
 {
-  "last_updated": "2026-12-10 22:46",
+  "last_updated": "2026-12-11 23:32",
   "news": [
     {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 836,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 927,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 193,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 119,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 283,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 79,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 122,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "score": 161,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "date": "2026-12-11",
+      "source": "TechCrunch AI",
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "date": "2026-12-11",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11",
+      "source": "Hugging Face",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11",
+      "source": "Hugging Face",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "Hacker News",
       "date": "2026-12-10",
-      "score": 341,
+      "score": 453,
       "category": "model",
       "hot": true
     },
@@ -19,70 +163,16 @@
       "hot": true
     },
     {
-      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "source": "Hacker News",
-      "date": "2026-12-10",
-      "score": 157,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "source": "Hacker News",
-      "date": "2026-12-10",
-      "score": 187,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "source": "Hacker News",
-      "date": "2026-12-10",
-      "score": 75,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "source": "Hacker News",
-      "date": "2026-12-10",
-      "score": 128,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "source": "Hacker News",
-      "date": "2026-12-10",
-      "score": 43,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "source": "Hacker News",
-      "date": "2026-12-10",
-      "score": 92,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
       "date": "2026-12-10",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
       "date": "2026-12-10",
       "source": "The Verge",
       "category": "model",
@@ -169,6 +259,22 @@
       "hot": false
     },
     {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-10",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "date": "2026-12-10",
@@ -223,119 +329,13 @@
       "source": "OpenAI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "date": "2026-12-10",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "source": "Hacker News",
-      "date": "2026-12-09",
-      "score": 447,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "source": "Hacker News",
-      "date": "2026-12-09",
-      "score": 595,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "date": "2026-12-09",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "date": "2026-12-09",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "date": "2026-12-09",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "date": "2026-12-09",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
-      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
-      "date": "2026-12-07",
+      "title": "НАБУ сообщило о масштабной утечке персональных данных сотрудников и их родственников",
+      "url": "https://belta.by/world/view/nabu-soobschilo-o-masshtabnoj-utechke-personalnyh-dannyh-sotrudnikov-i-ih-rodstvennikov-815198-2026/",
+      "date": "2026-12-11",
       "source": "БелТА",
       "hot": false
     },
@@ -347,6 +347,13 @@
       "hot": false
     },
     {
+      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
+      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
+      "date": "2026-12-07",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
       "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
       "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
       "date": "2026-12-06",
@@ -354,15 +361,15 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
@@ -375,10 +382,10 @@
       "hot": false
     },
     {
-      "title": "Роботизация и машиностроение. Юрий Селиверстов о перспективных направлениях сотрудничества с Челябинском 30 ноября 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96055/",
-      "source": "pravo.by",
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
+      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
       "date": "2026-11-30",
+      "source": "БелТА",
       "hot": false
     },
     {
@@ -389,17 +396,10 @@
       "hot": false
     },
     {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
-      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
+      "title": "Роботизация и машиностроение. Юрий Селиверстов о перспективных направлениях сотрудничества с Челябинском 30 ноября 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96055/",
+      "source": "pravo.by",
       "date": "2026-11-30",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "\"Горизонт\" увеличил производительность на 20% за счет применения умных роботов",
-      "url": "https://belta.by/economics/view/gorizont-uvelichil-proizvoditelnost-na-20-za-schet-primenenija-umnyh-robotov-813192-2026/",
-      "date": "2026-11-29",
-      "source": "БелТА",
       "hot": false
     }
   ]
