@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-11 23:32",
+  "last_updated": "2026-12-12 22:12",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Anthropic",
+      "headline": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "source": "Hacker News",
+      "date": "2026-12-11",
+      "reason": "launch wording in a vendor headline"
+    },
     {
       "vendor": "Google",
       "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
