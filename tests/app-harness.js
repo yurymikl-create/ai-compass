@@ -631,11 +631,17 @@
     if (!section || !nowBox || !addedBox || !plannedBox) return;
 
     var savedData = null, savedKb = null, savedPlanned = null;
-    try { savedData = eval('TREND_DATA'); savedKb = eval('TREND_KB'); savedPlanned = eval('TREND_PLANNED'); } catch (e) { /* first run */ }
+    var savedToken = null;
+    try {
+      savedData = eval('TREND_DATA'); savedKb = eval('TREND_KB'); savedPlanned = eval('TREND_PLANNED');
+      savedToken = localStorage.getItem('ai_compass_admin_token') || '';
+    } catch (e) { /* first run */ }
     try {
       eval('TREND_DATA = { top: [{ name: "Trend Model X", author: "vendor", source: "OpenRouter", in_catalog: false }, { name: "Catalog Member", author: "vendor3", source: "OpenRouter", in_catalog: true }], candidates: [{ name: "Candidate Y", author: "vendor2", source: "Hugging Face", url: "https://example.com" }] }');
       eval('TREND_KB = [{ name: "Curated Z", developer: "Vendor Z", url: "https://example.org" }, { name: "Particle (Particle-1)", developer: "Particle", url: "https://particle.ai" }]');
       eval('TREND_PLANNED = ["Particle (Particle-1)"]');
+      // Logged-out visitors see the lists but never the admin "add" buttons.
+      try { localStorage.removeItem('ai_compass_admin_token'); } catch (e) { /* private mode */ }
       // inject a fresh service with added_at so the "moved" column has a row
       var realServices = eval('services');
       var existing = realServices.filter(function (s) { return s.added_at; })[0];
@@ -647,6 +653,10 @@
       return;
     }
 
+    ok(g, 'the trend panel renders three collapsible lists', section.querySelectorAll('details.trend-panel').length === 3,
+      section.querySelectorAll('details.trend-panel').length + ' <details> dropdown(s)');
+    ok(g, 'the add-to-catalog button is hidden for visitors', nowBox.querySelectorAll('.trend-add-btn').length === 0 && plannedBox.querySelectorAll('.trend-add-btn').length === 0,
+      'no admin buttons without a token');
     ok(g, 'the in-trend column names a trending item', nowBox.textContent.indexOf('Trend Model X') !== -1, nowBox.textContent.slice(0, 90));
     ok(g, 'the in-trend column marks a catalog member', nowBox.innerHTML.indexOf('in catalog') !== -1, 'badge text present');
     var movedText = addedBox.textContent;
@@ -656,10 +666,26 @@
     ok(g, 'a planned_for_next row carries the next-update badge', /next update/.test(plannedBox.innerHTML) && plannedBox.textContent.indexOf('Particle (Particle-1)') !== -1, plannedBox.innerHTML.slice(0, 200));
     ok(g, 'the panel is visible once it has data', section.style.display !== 'none', 'display=' + section.style.display);
 
+    // Admin with a token: the buttons appear and each carries a JSON payload.
+    try {
+      localStorage.setItem('ai_compass_admin_token', 'github_pat_test_token');
+      renderTrendPipeline();
+      var addBtns = nowBox.querySelectorAll('.trend-add-btn');
+      ok(g, 'an admin with a token sees add buttons', addBtns.length >= 1, addBtns.length + ' button(s) in the in-trend list');
+      var first = addBtns[0];
+      var payload = first && first.dataset.add ? JSON.parse(first.dataset.add) : null;
+      ok(g, 'the button payload names the service', !!payload && payload.name === 'Trend Model X', payload ? payload.name : 'no payload');
+      localStorage.removeItem('ai_compass_admin_token');
+      renderTrendPipeline();
+    } catch (e) {
+      add(g, 'admin add-button injection', 'fail', e.message);
+      try { localStorage.removeItem('ai_compass_admin_token'); } catch (e2) { /* ignore */ }
+    }
+
     // Bilingual re-render: applyLanguage() rebuilds the panel in the active language.
     try {
       applyLanguage('ru');
-      ok(g, 'RU switch translates the panel headers', document.querySelector('#trend-pipeline-section h3.lang-ru').style.display !== 'none',
+      ok(g, 'RU switch translates the panel headers', document.querySelector('#trend-pipeline-section .trend-col .lang-ru').style.display !== 'none',
         'RU header shown, EN header hidden');
       ok(g, 'RU switch keeps the columns populated', nowBox.textContent.indexOf('Trend Model X') !== -1 && plannedBox.textContent.indexOf('Candidate Y') !== -1,
         'columns still render in RU');
@@ -675,7 +701,11 @@
     ok(g, 'empty feed keeps the moved column', /\d{4}-\d{2}-\d{2}/.test(addedBox.textContent), addedBox.textContent.slice(0, 90));
     ok(g, 'the panel stays visible from catalog history alone', section.style.display !== 'none', 'display=' + section.style.display);
 
-    try { eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb'); eval('TREND_PLANNED = savedPlanned'); renderTrendPipeline(); } catch (e) { /* restore */ }
+    try {
+      eval('TREND_DATA = savedData'); eval('TREND_KB = savedKb'); eval('TREND_PLANNED = savedPlanned');
+      if (savedToken) localStorage.setItem('ai_compass_admin_token', savedToken);
+      renderTrendPipeline();
+    } catch (e) { /* restore */ }
   }
 
   function emit() {

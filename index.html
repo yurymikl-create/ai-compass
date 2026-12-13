@@ -148,19 +148,45 @@
         .trend-item a:hover { text-decoration: underline; }
         .trend-meta { color: #5f6368; font-size: 0.8rem; margin-left: 0.4rem; }
 
-        /* From-trend-to-catalog panel: three columns next to each other on wide
-           screens, stacked on a phone (same behaviour as .cards-container). */
+        /* From-trend-to-catalog panel: three collapsible lists (accordion).
+           Each <details> is one dropdown; the summary acts as its header. */
         .trend-panel {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-            margin-top: 0.75rem;
+            border: 1px solid #e8eaed;
+            border-radius: 8px;
+            margin-top: 0.6rem;
+            padding: 0 0.4rem;
+            background: #fff;
         }
 
-        .trend-col h3 {
-            margin: 0 0 0.25rem;
+        .trend-panel[open] {
+            padding-bottom: 0.4rem;
+        }
+
+        .trend-col {
+            list-style: none;
+            cursor: pointer;
+            user-select: none;
+            padding: 0.65rem 0.5rem;
+            margin: 0;
             font-size: 1rem;
+            font-weight: 600;
             color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .trend-col::-webkit-details-marker { display: none; }
+
+        .trend-col::before {
+            content: '▸';
+            display: inline-block;
+            transition: transform 0.15s ease;
+            font-size: 0.85rem;
+        }
+
+        .trend-panel[open] > .trend-col::before {
+            transform: rotate(90deg);
         }
 
         .trend-date {
@@ -200,8 +226,89 @@
         }
         .trend-link:hover { text-decoration: underline; }
 
+        /* Admin only: "add to catalog" button, hidden from regular visitors. */
+        .trend-add-btn {
+            display: inline-block;
+            border: 1px solid #1a73e8;
+            background: #fff;
+            color: #1a73e8;
+            font-size: 0.72rem;
+            font-weight: 600;
+            line-height: 1;
+            padding: 2px 7px;
+            margin-left: 0.4rem;
+            border-radius: 6px;
+            cursor: pointer;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+        .trend-add-btn:hover { background: #e8f0fe; }
+        .trend-add-btn:disabled { opacity: 0.55; cursor: default; }
+        .trend-add-msg {
+            color: #137333;
+            font-size: 0.75rem;
+            margin-left: 0.4rem;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+        .trend-add-err {
+            color: #c5221f;
+            font-size: 0.75rem;
+            margin-left: 0.4rem;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+
+        /* Admin panel (token setup) sits under the section intro, above the lists. */
+        .trend-admin-box {
+            margin: 0.5rem 0 0.75rem;
+            padding: 0.6rem 0.75rem;
+            border: 1px solid #e8eaed;
+            border-radius: 8px;
+            background: #fafbfc;
+            font-size: 0.85rem;
+        }
+        .trend-admin-box input[type="password"] {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            padding: 0.35rem 0.5rem;
+            border: 1px solid #dadce0;
+            border-radius: 6px;
+            width: min(320px, 100%);
+            margin-left: 0.3rem;
+        }
+        .trend-admin-save {
+            border: 1px solid #1a73e8;
+            background: #1a73e8;
+            color: #fff;
+            border-radius: 6px;
+            padding: 0.35rem 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-left: 0.4rem;
+        }
+        .trend-admin-save:hover { background: #1765cc; }
+        .trend-admin-link {
+            border: none;
+            background: none;
+            color: #1a73e8;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 0;
+            margin-left: 0.75rem;
+            vertical-align: baseline;
+        }
+        .trend-admin-hint {
+            color: #5f6368;
+            font-size: 0.78rem;
+            margin: 0.5rem 0 0;
+        }
+
         @media (max-width: 768px) {
-            .trend-panel { grid-template-columns: 1fr; }
+            .trend-panel { max-width: 100%; }
+            .trend-admin-box input[type="password"] { margin-left: 0; margin-top: 0.25rem; }
         }
 
         .card-link {
@@ -766,25 +873,42 @@
         <h2 class="lang-ru" style="display: none;">📈 Из тренда — в каталог</h2>
         <p class="lang-en" style="color:#5f6368; font-size:0.9rem">Auto-detected from OpenRouter, Hugging Face and Artificial Analysis. Everything here comes from the data files; nothing is guessed.</p>
         <p class="lang-ru" style="color:#5f6368; font-size:0.9rem; display: none;">Автоматически найдено по OpenRouter, Hugging Face и Artificial Analysis. Всё берётся из файлов данных, ничего не додумано.</p>
-        <div class="trend-panel">
-            <div class="trend-col">
-                <h3 class="lang-en">🔥 In trend now</h3>
-                <h3 class="lang-ru" style="display: none;">🔥 В тренде сейчас</h3>
-                <div id="trend-now" class="trend-list"></div>
-            </div>
-            <div class="trend-col">
-                <h3 class="lang-en">✅ Moved into the catalog</h3>
-                <h3 class="lang-ru" style="display: none;">✅ Перенесено в каталог</h3>
-                <div id="trend-added" class="trend-list"></div>
-            </div>
-            <div class="trend-col">
-                <h3 class="lang-en">📋 Planned to add</h3>
-                <h3 class="lang-ru" style="display: none;">📋 Планирую перенести</h3>
-                <p class="lang-en" style="color:#5f6368; font-size:0.8rem; margin:0 0 0.25rem;">🔜 = next update, the rest is the backlog.</p>
-                <p class="lang-ru" style="color:#5f6368; font-size:0.8rem; margin:0 0 0.25rem; display: none;">🔜 = в ближайший апдейт, остальное — бэклог.</p>
-                <div id="trend-planned" class="trend-list"></div>
-            </div>
+
+        <div class="trend-admin-box" id="trend-admin-box" style="display: none;">
+            <label class="lang-en">Admin token (GitHub PAT, contents:write):</label>
+            <label class="lang-ru" style="display: none;">Админ-токен (GitHub PAT, contents:write):</label>
+            <input type="password" id="trend-admin-token" autocomplete="off" spellcheck="false">
+            <button type="button" class="trend-admin-save" id="trend-admin-save">
+                <span class="lang-en">Save</span><span class="lang-ru" style="display: none;">Сохранить</span>
+            </button>
+            <button type="button" class="trend-admin-link" id="trend-admin-clear">
+                <span class="lang-en">Clear</span><span class="lang-ru" style="display: none;">Очистить</span>
+            </button>
+            <button type="button" class="trend-admin-link" id="trend-admin-toggle">
+                <span class="lang-en">Hide</span><span class="lang-ru" style="display: none;">Скрыть</span>
+            </button>
+            <p class="trend-admin-hint lang-en">The token is stored only in your browser (localStorage) and writes to a review queue (pending-additions.json); a GitHub Action applies it to the catalog. Never use it on a shared device.</p>
+            <p class="trend-admin-hint lang-ru" style="display: none;">Токен хранится только в вашем браузере (localStorage) и пишет в очередь заявок (pending-additions.json); GitHub Action применяет его к каталогу. Не используйте на общем устройстве.</p>
         </div>
+        <button type="button" class="trend-admin-link" id="trend-admin-link"
+                style="margin-left:0; margin-top:0.25rem; display:inline-block;">
+            <span class="lang-en">🛠 Admin</span><span class="lang-ru" style="display: none;">🛠 Админ</span>
+        </button>
+
+        <details class="trend-panel" open>
+            <summary class="trend-col"><span class="lang-en">🔥 In trend now</span><span class="lang-ru" style="display: none;">🔥 В тренде сейчас</span></summary>
+            <div id="trend-now" class="trend-list"></div>
+        </details>
+        <details class="trend-panel" open>
+            <summary class="trend-col"><span class="lang-en">✅ Added by date (moved to catalog)</span><span class="lang-ru" style="display: none;">✅ Добавлено по датам (перенесено в каталог)</span></summary>
+            <div id="trend-added" class="trend-list"></div>
+        </details>
+        <details class="trend-panel" open>
+            <summary class="trend-col"><span class="lang-en">📋 Planned to add</span><span class="lang-ru" style="display: none;">📋 Планирую добавить</span></summary>
+            <p class="lang-en" style="color:#5f6368; font-size:0.8rem; margin:0 0 0.25rem;">🔜 = next update, the rest is the backlog.</p>
+            <p class="lang-ru" style="color:#5f6368; font-size:0.8rem; margin:0 0 0.25rem; display: none;">🔜 = в ближайший апдейт, остальное — бэклог.</p>
+            <div id="trend-planned" class="trend-list"></div>
+        </details>
     </div>
 
     <div class="info-section" id="radar-section" style="display: none;">
@@ -1455,6 +1579,45 @@
         // keeps the "Moved into the catalog" column focused on recent activity.
         const TREND_ADDED_WINDOW_DAYS = 30;
 
+        // --- Admin: "add to catalog" button ------------------------------------
+        // The catalog stays curated, so the button does NOT edit index.html. It
+        // appends a review request to pending-additions.json (via the GitHub
+        // contents API, with a fine-grained token stored only in this browser),
+        // and the apply-pending GitHub Action turns it into a full catalog card.
+        const ADMIN_TOKEN_KEY = 'ai_compass_admin_token';
+
+        function adminRepoOwner() {
+            const host = location.hostname || '';
+            const m = host.match(/^([^.]+)\.github\.io$/);
+            const path = (location.pathname || '/').split('/').filter(Boolean)[0];
+            if (m && path) return m[1] + '/' + path;
+            return 'yurymikl-create/ai-compass';
+        }
+
+        function adminToken() {
+            try { return localStorage.getItem(ADMIN_TOKEN_KEY) || ''; } catch (e) { return ''; }
+        }
+
+        function adminConfigured() {
+            return !!adminToken();
+        }
+
+        // Data stays in JSON; the only escaping needed is to keep the payload
+        // safe inside the button's data-add attribute.
+        function trendPayloadJson(payload) {
+            return escAttr(JSON.stringify(payload));
+        }
+
+        function trendAddButton(payload, label) {
+            if (!adminConfigured() || !payload || !payload.name) return '';
+            return `<button type="button" class="trend-add-btn" data-add="${trendPayloadJson(payload)}" title="${escAttr(label)}">➕ ${escAttr(label)}</button>`;
+        }
+
+        function trendPayloadFor(name) {
+            const kb = (TREND_KB || []).find(k => k.name === name);
+            return kb || null;
+        }
+
         function trendInCatalog(name) {
             return services.some(s => s.name === name);
         }
@@ -1480,9 +1643,14 @@
                         ? `<span class="trend-badge">${ru ? 'в каталоге' : 'in catalog'}</span>`
                         : '';
                     const link = item.url || '';
+                    const addBtn = item.in_catalog
+                        ? ''
+                        : trendAddButton(trendPayloadFor(item.name) || {
+                            name: item.name, url: link, source: item.source || '', author: item.author || '',
+                        }, ru ? 'Добавить' : 'Add');
                     return `<div class="trend-item">${
                         link ? `<a href="${escAttr(link)}" target="_blank" rel="noopener">${escAttr(item.name)}</a>` : escAttr(item.name)
-                    }${badge}<span class="trend-meta">${escAttr(meta)}</span></div>`;
+                    }${badge}${addBtn}<span class="trend-meta">${escAttr(meta)}</span></div>`;
                 }).join('');
             }
 
@@ -1511,6 +1679,7 @@
 
             // 3. Planned to add: rows explicitly marked in planned_for_next come
             // first with a "next update" badge; everything else is a backlog.
+            // Each row carries the data needed by the admin "add" button.
             const plannedBox = document.getElementById('trend-planned');
             if (plannedBox) {
                 const seen = new Set();
@@ -1518,12 +1687,25 @@
                 (TREND_DATA && TREND_DATA.candidates || []).forEach(c => {
                     if (seen.has(c.name) || trendInCatalog(c.name)) return;
                     seen.add(c.name);
-                    backlog.push({ name: c.name, meta: (c.source || '') + (c.author ? ' · ' + c.author : ''), url: c.url, planned: TREND_PLANNED.includes(c.name) });
+                    const kb = trendPayloadFor(c.name);
+                    backlog.push({
+                        name: c.name,
+                        meta: (c.source || '') + (c.author ? ' · ' + c.author : ''),
+                        url: kb && kb.url ? kb.url : c.url,
+                        payload: kb || { name: c.name, url: c.url, source: c.source || '', author: c.author || '' },
+                        planned: TREND_PLANNED.includes(c.name),
+                    });
                 });
                 TREND_KB.forEach(c => {
                     if (seen.has(c.name) || trendInCatalog(c.name)) return;
                     seen.add(c.name);
-                    backlog.push({ name: c.name, meta: (c.developer || ''), url: c.url, planned: TREND_PLANNED.includes(c.name) });
+                    backlog.push({
+                        name: c.name,
+                        meta: (c.developer || ''),
+                        url: c.url,
+                        payload: c,
+                        planned: TREND_PLANNED.includes(c.name),
+                    });
                 });
                 const ordered = backlog.slice()
                     .sort((a, b) => (b.planned ? 1 : 0) - (a.planned ? 1 : 0))
@@ -1532,9 +1714,10 @@
                     const badge = r.planned
                         ? `<span class="trend-badge trend-badge--next">${ru ? '🔜 ближайший апдейт' : '🔜 next update'}</span>`
                         : '';
+                    const addBtn = trendAddButton(r.payload, ru ? 'Добавить' : 'Add');
                     return `<div class="trend-item">${
                         r.url ? `<a href="${escAttr(r.url)}" target="_blank" rel="noopener">${escAttr(r.name)}</a>` : escAttr(r.name)
-                    }${badge}<span class="trend-meta">${escAttr(r.meta)}</span></div>`;
+                    }${badge}${addBtn}<span class="trend-meta">${escAttr(r.meta)}</span></div>`;
                 }).join('') ||
                     `<div class="trend-item">${ru ? 'Планов пока нет' : 'Nothing planned yet'}</div>`;
             }
@@ -1546,6 +1729,7 @@
                 || (addedBox && addedBox.querySelector('.trend-date'))
                 || (plannedBox && plannedBox.querySelector('a'));
             section.style.display = hasAny ? '' : 'none';
+            bindTrendAdminClicks();
         }
 
         async function loadTrendPipeline() {
@@ -1570,6 +1754,152 @@
                 TREND_PLANNED = [];
             }
             renderTrendPipeline();
+        }
+
+        // --- Admin: queue a review request with the GitHub contents API ---------
+        function b64encodeUtf8(str) {
+            const bytes = new TextEncoder().encode(str);
+            let bin = '';
+            bytes.forEach(b => { bin += String.fromCharCode(b); });
+            return btoa(bin);
+        }
+
+        function b64decodeUtf8(b64) {
+            const bin = atob(b64);
+            const bytes = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            return new TextDecoder().decode(bytes);
+        }
+
+        async function queuePendingRequest(payload, button, okLabel, errLabel) {
+            const apiBase = 'https://api.github.com/repos/' + encodeURIComponent(adminRepoOwner()) + '/contents/';
+            const path = 'pending-additions.json';
+            const headers = {
+                'Authorization': 'Bearer ' + adminToken(),
+                'Accept': 'application/vnd.github+json',
+                'X-GitHub-Api-Version': '2022-11-28',
+            };
+            let sha = null;
+            let existing = { requests: [] };
+            try {
+                const getRes = await fetch(apiBase + encodeURIComponent(path), { headers });
+                if (getRes.ok) {
+                    const meta = await getRes.json();
+                    sha = meta.sha;
+                    if (meta.encoding === 'base64') {
+                        existing = JSON.parse(b64decodeUtf8(meta.content) || '{}');
+                    }
+                } else if (getRes.status !== 404) {
+                    throw new Error('GET ' + getRes.status);
+                }
+            } catch (e) {
+                button.classList.remove('trend-add-btn');
+                button.classList.add('trend-add-err');
+                button.textContent = errLabel + ' (' + e.message + ')';
+                return;
+            }
+            existing.requests = Array.isArray(existing.requests) ? existing.requests : [];
+            if (!existing.requests.some(r => r && r.name === payload.name)) {
+                existing.requests.push(payload);
+            }
+            existing.last_updated = new Date().toISOString().slice(0, 16).replace('T', ' ');
+            const body = {
+                message: 'chore(catalog): queue ' + payload.name + ' for review via the admin button',
+                content: b64encodeUtf8(JSON.stringify(existing, null, 2) + '\n'),
+            };
+            if (sha) body.sha = sha;
+            try {
+                const putRes = await fetch(apiBase + encodeURIComponent(path), {
+                    method: 'PUT', headers, body: JSON.stringify(body),
+                });
+                if (!putRes.ok) throw new Error('PUT ' + putRes.status);
+                const prev = button.textContent;
+                button.disabled = true;
+                button.classList.remove('trend-add-btn');
+                button.classList.add('trend-add-msg');
+                button.textContent = okLabel;
+                setTimeout(() => {
+                    button.disabled = false;
+                    button.classList.remove('trend-add-msg');
+                    button.classList.add('trend-add-btn');
+                    button.textContent = prev;
+                }, 4000);
+                renderTrendPipeline();
+            } catch (e) {
+                button.classList.remove('trend-add-btn');
+                button.classList.add('trend-add-err');
+                button.textContent = errLabel + ' (' + e.message + ')';
+            }
+        }
+
+        // One-time event delegation: every add button painted by the renderer
+        // ends up here, so re-rendering never double-binds handlers.
+        function bindTrendAdminClicks() {
+            const section = document.getElementById('trend-pipeline-section');
+            if (!section || section.dataset.addBound) return;
+            section.dataset.addBound = '1';
+            section.addEventListener('click', (event) => {
+                const btn = event.target.closest && event.target.closest('.trend-add-btn');
+                if (!btn || btn.dataset.add === undefined) return;
+                event.preventDefault();
+                if (btn.disabled) return;
+                btn.disabled = true;
+                let payload;
+                try {
+                    payload = JSON.parse(btn.dataset.add);
+                } catch (e) {
+                    btn.disabled = false;
+                    return;
+                }
+                const ru = currentLang() === 'ru';
+                const okLabel = ru ? '✓ в очереди' : '✓ queued';
+                const errLabel = ru ? 'Ошибка' : 'Error';
+                btn.textContent = ru ? '⏳…' : '⏳…';
+                btn.disabled = false;
+                queuePendingRequest(payload, btn, okLabel, errLabel);
+            });
+        }
+
+        // Admin token box: show on request, save/clear from localStorage, and
+        // re-render so the add buttons appear or disappear on the spot.
+        function initTrendAdminBox() {
+            const link = document.getElementById('trend-admin-link');
+            const box = document.getElementById('trend-admin-box');
+            const input = document.getElementById('trend-admin-token');
+            if (!link || !box || !input) return;
+
+            link.addEventListener('click', () => {
+                const shown = box.style.display !== 'none';
+                box.style.display = shown ? 'none' : '';
+                if (!shown) {
+                    input.value = adminToken();
+                    input.focus();
+                }
+                const hide = document.getElementById('trend-admin-toggle');
+                if (hide) hide.style.display = shown ? '' : 'none';
+            });
+
+            const save = document.getElementById('trend-admin-save');
+            if (save) {
+                save.addEventListener('click', () => {
+                    const value = (input.value || '').trim();
+                    if (!value) return;
+                    try { localStorage.setItem(ADMIN_TOKEN_KEY, value); } catch (e) { /* private mode */ }
+                    box.style.display = 'none';
+                    input.value = '';
+                    renderTrendPipeline();
+                });
+            }
+
+            const clear = document.getElementById('trend-admin-clear');
+            if (clear) {
+                clear.addEventListener('click', () => {
+                    try { localStorage.removeItem(ADMIN_TOKEN_KEY); } catch (e) { /* private mode */ }
+                    input.value = '';
+                    box.style.display = 'none';
+                    renderTrendPipeline();
+                });
+            }
         }
 
         // --- AI Radar: what changed (status-history.json) and what Belarus sees (geo-checks.json)
@@ -1794,6 +2124,7 @@
             initEventListeners();
             renderChips();
             renderCards();
+            initTrendAdminBox();
             loadTrendPipeline();
             loadStatus();
             loadDetails();

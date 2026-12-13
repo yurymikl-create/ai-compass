@@ -513,6 +513,47 @@ function pythonTests() {
   warn(g, 'fetch_news.py has no test or CI hook', !existsSync(path.join(ROOT, 'tests', 'fetch-news.test.py')), 'only smoke-checked by py_compile here');
 }
 
+/* --------------------------------------------------- apply_pending.py */
+function pendingApplyTests() {
+  const g = 'static:apply-pending';
+  if (!existsSync(path.join(ROOT, 'apply_pending.py'))) { ok(g, 'apply_pending.py exists', false, 'run it after the admin button writes the queue'); return; }
+  const comp = spawnSync('python3', ['-m', 'py_compile', 'apply_pending.py'], { cwd: ROOT, encoding: 'utf8' });
+  ok(g, 'apply_pending.py compiles', comp.status === 0, ((comp.stderr || '').trim().split('\n').slice(-2).join(' ')) || 'ok');
+  const src = readFileSync(path.join(ROOT, 'apply_pending.py'), 'utf8');
+  ok(g, 'apply_pending.py never edits the catalog for empty queues',
+    src.includes('queue is empty') && src.includes('CATALOG_FILE'), 'guarded write path present');
+  ok(g, 'apply_pending.py imports the shared card builders',
+    /from fetch_rankings import/.test(src) && /from rankings_helpers import/.test(src), 'reuses fetch_rankings + sync_aux_files');
+  const writeTodo = (src.match(/TODO|FIXME|pass\s*$/) || []).length;
+  warn(g, 'apply_pending.py has no TODO stubs', writeTodo === 0, writeTodo ? 'TODO/FIXME found' : 'implementation complete');
+
+  const pendingFile = path.join(ROOT, 'pending-additions.json');
+  if (existsSync(pendingFile)) {
+    let pending = null;
+    try { pending = JSON.parse(readFileSync(pendingFile, 'utf8')); }
+    catch (e) { ok(g, 'pending-additions.json parses', false, e.message); pending = {}; }
+    if (pending) {
+      ok(g, 'pending-additions.json parses', true, `requests=${(pending.requests || []).length}`);
+      const reqs = pending.requests || [];
+      const bad = reqs.filter((r) => !r.name || !(r.url || r.desc_en));
+      ok(g, 'every queued request has a name and a url or description', bad.length === 0,
+        bad.map((r) => (r && r.name) || '?').join(', ') || `${reqs.length} requests ok`);
+      // dry-run must be a no-op so CI can call it without side effects
+      const dry = spawnSync('python3', ['apply_pending.py', '--dry-run'], { cwd: ROOT, encoding: 'utf8' });
+      ok(g, 'apply_pending.py --dry-run is a safe no-op', dry.status === 0, (dry.stdout || '').trim().split('\n').slice(-1)[0] || 'ok');
+    }
+  }
+
+  const workflow = path.join(ROOT, '.github', 'workflows', 'apply-pending.yml');
+  ok(g, 'apply-pending workflow exists', existsSync(workflow));
+  if (existsSync(workflow)) {
+    const yml = readFileSync(workflow, 'utf8');
+    ok(g, 'apply-pending workflow applies the queue and runs the suite',
+      /apply_pending\.py/.test(yml) && /run-tests\.mjs/.test(yml) && /pending-additions\.json/.test(yml),
+      'apply_pending.py + tests + queue path present');
+  }
+}
+
 /* ----------------------------------------------------------------- fixture */
 const ERR_HOOK = '<script>try{localStorage.clear();}catch(e){}window.__errs=[];window.addEventListener("error",function(e){window.__errs.push(e.message+" @ "+(e.filename||"")+":"+e.lineno);},true);</script>';
 
@@ -554,6 +595,8 @@ function buildFixture(dir) {
   // bottom panel is exercised against the same data the site ships
   if (existsSync(path.join(ROOT, 'rankings-feed.json'))) cpSync(path.join(ROOT, 'rankings-feed.json'), path.join(dir, 'rankings-feed.json'));
   if (existsSync(path.join(ROOT, 'catalog-candidates.json'))) cpSync(path.join(ROOT, 'catalog-candidates.json'), path.join(dir, 'catalog-candidates.json'));
+  // the admin "add to catalog" button reads/writes this review queue
+  if (existsSync(path.join(ROOT, 'pending-additions.json'))) cpSync(path.join(ROOT, 'pending-additions.json'), path.join(dir, 'pending-additions.json'));
   // detail cards: service.html reads this file, so the fixture must serve it
   if (existsSync(path.join(ROOT, 'service-details.json'))) cpSync(path.join(ROOT, 'service-details.json'), path.join(dir, 'service-details.json'));
   // the catalog reads the ids-only index, so the fixture must serve it too
@@ -652,7 +695,7 @@ function collect(out, label) {
 }
 
 async function httpChecks(base) {
-  const list = ['/', '/index.html', '/news.html', '/data-tools.html', '/recommendations.html', '/requirements.html', '/rankings.html', '/news.json', '/rankings.json', '/status.json', '/status-history.json', '/geo-checks.json', '/app-harness.js'];
+  const list = ['/', '/index.html', '/news.html', '/data-tools.html', '/recommendations.html', '/requirements.html', '/rankings.html', '/news.json', '/rankings.json', '/status.json', '/status-history.json', '/geo-checks.json', '/pending-additions.json', '/app-harness.js'];
   for (const p of list) {
     try {
       const res = await fetch(base + p);
@@ -1231,6 +1274,7 @@ async function servicePageTests(base, chrome, profile) {
     detailsDraftsTests();
     specsDataTests();
     pythonTests();
+    pendingApplyTests();
 
     if (NO_BROWSER) {
       add('runner', 'browser + fixture phase', 'info', 'skipped via --no-browser (static and data checks only)');

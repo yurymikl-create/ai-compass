@@ -1,0 +1,53 @@
+name: apply pending additions
+
+# Applies the admin review queue (pending-additions.json) that the "Add to
+# catalog" button on the site writes to GitHub. Runs whenever the queue changes
+# (a commit made through the site's admin button, or a manual push of the file).
+# The Python script turns each request into a full catalog card using the same
+# honest rules as the rankings feed, then syncs the auxiliary id/spec files and
+# clears the applied rows from the queue.
+on:
+  push:
+    branches: [main]
+    paths: ['pending-additions.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    name: apply review queue to the catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: apply the review queue to index.html
+        run: python3 apply_pending.py
+
+      # A commit pushed with GITHUB_TOKEN does not trigger other workflows,
+      # so the static checks run here instead, before anything is committed.
+      - name: validate the refreshed data
+        run: node tests/run-tests.mjs --no-browser
+
+      - name: commit if changed
+        run: |
+          if [ -z "$(git status --porcelain index.html service-ids.json specs-mapping.json model-specs.json pending-additions.json)" ]; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git config user.name "catalog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html service-ids.json specs-mapping.json model-specs.json pending-additions.json
+          git commit -m "chore(catalog): apply pending additions ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
