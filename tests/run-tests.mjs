@@ -554,6 +554,43 @@ function pendingApplyTests() {
   }
 }
 
+/* ---------------------------------------------------- guaranteed novelty quota */
+function noveltyQuotaTests() {
+  const g = 'static:novelty-quota';
+  const rankFile = path.join(ROOT, 'fetch_rankings.py');
+  if (!existsSync(rankFile)) { ok(g, 'fetch_rankings.py exists', false); return; }
+  const src = readFileSync(rankFile, 'utf8');
+
+  ok(g, 'fetch_rankings.py has a FILL_NOVELTIES quota switch',
+    /FILL_NOVELTIES\s*=\s*int\(os\.environ/.test(src), 'env-controlled quota present');
+  ok(g, 'the quota prefers planned_for_next candidates',
+    /planned_for_next/.test(src) && /novelty-quota/.test(src),
+    'planned-first ordering + auditable reason present');
+
+  const candFile = path.join(ROOT, 'catalog-candidates.json');
+  if (existsSync(candFile)) {
+    let kb = {};
+    try { kb = JSON.parse(readFileSync(candFile, 'utf8')); }
+    catch (e) { ok(g, 'catalog-candidates.json parses', false, e.message); return; }
+    const candidates = kb.candidates || [];
+    const planned = kb.planned_for_next || [];
+    ok(g, 'catalog-candidates.json has a novelty backlog', candidates.length >= 2,
+      `${candidates.length} candidate(s)`);
+    const unknownPlanned = planned.filter((n) => !candidates.some((c) => c.name === n));
+    ok(g, 'planned_for_next names a knowledge base candidate', unknownPlanned.length === 0,
+      unknownPlanned.join(', ') || `${planned.length} planned row(s)`);
+  }
+
+  const workflow = path.join(ROOT, '.github', 'workflows', 'update-novelties.yml');
+  ok(g, 'update-novelties workflow exists', existsSync(workflow));
+  if (existsSync(workflow)) {
+    const yml = readFileSync(workflow, 'utf8');
+    ok(g, 'update-novelties runs on a 3-day schedule and commits',
+      /cron:\s*'0 8 \*\/3 \* \*'/.test(yml) && /FILL_NOVELTIES=2/.test(yml) && /run-tests\.mjs/.test(yml) && /index\.html/.test(yml),
+      'cron */3 + FILL_NOVELTIES=2 + tests + index.html');
+  }
+}
+
 /* ----------------------------------------------------------------- fixture */
 const ERR_HOOK = '<script>try{localStorage.clear();}catch(e){}window.__errs=[];window.addEventListener("error",function(e){window.__errs.push(e.message+" @ "+(e.filename||"")+":"+e.lineno);},true);</script>';
 
@@ -1275,6 +1312,7 @@ async function servicePageTests(base, chrome, profile) {
     specsDataTests();
     pythonTests();
     pendingApplyTests();
+    noveltyQuotaTests();
 
     if (NO_BROWSER) {
       add('runner', 'browser + fixture phase', 'info', 'skipped via --no-browser (static and data checks only)');

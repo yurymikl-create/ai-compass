@@ -1,0 +1,52 @@
+name: update novelties
+
+# Guaranteed novelty cadence: every 3 days the catalog gains up to FILL_NOVELTIES
+# new "🆕" cards. Normal runs only add a service when a strong trend shows up, so
+# quiet weeks add nothing; this run tops the quota up from the curated candidate
+# base (catalog-candidates.json), planned_for_next rows first.
+# No user token is involved: this workflow commits through the repository's own
+# GITHUB_TOKEN, exactly like update-news.yml and update-rankings.yml.
+on:
+  schedule:
+    - cron: '0 8 */3 * *'   # every 3rd day at 08:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    name: top the catalog up to 2 new novelties
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: detect trends and fill the novelty quota
+        run: FILL_NOVELTIES=2 python3 fetch_rankings.py
+
+      # A commit pushed with GITHUB_TOKEN does not trigger other workflows,
+      # so the static checks run here instead, before anything is committed.
+      - name: validate the refreshed data
+        run: node tests/run-tests.mjs --no-browser
+
+      - name: commit if changed
+        run: |
+          if [ -z "$(git status --porcelain index.html service-ids.json specs-mapping.json model-specs.json rankings-feed.json)" ]; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git config user.name "news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html service-ids.json specs-mapping.json model-specs.json rankings-feed.json
+          git commit -m "chore(catalog): novelty quota refresh ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

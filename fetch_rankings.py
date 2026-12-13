@@ -46,6 +46,11 @@ MAX_CANDIDATES = 12
 AUTO_ADD_MAX = int(os.environ.get("AUTO_ADD_MAX", "2"))
 AUTO_ADD_MIN_HF_DOWNLOADS = int(os.environ.get("AUTO_ADD_MIN_HF_DOWNLOADS", "20000"))
 AUTO_ADD_MAX_OPENROUTER_RANK = int(os.environ.get("AUTO_ADD_MAX_OPENROUTER_RANK", "5"))
+# Guaranteed novelty cadence: when set, the run tops itself up to at least this
+# many additions by taking the next curated candidates from catalog-candidates.json
+# (planned_for_next first, then the backlog). The update-novelties workflow runs
+# it every 3 days so the catalog keeps getting "new" cards even on quiet trend days.
+FILL_NOVELTIES = int(os.environ.get("FILL_NOVELTIES", "0"))
 DRY_RUN = "--dry-run" in sys.argv
 
 # Hugging Face org -> country. An item whose vendor country is unknown is never
@@ -472,6 +477,42 @@ def main():
                 "downloads": item.get("downloads"),
                 "url": entry["url"],
                 "reason": "multi-source" if multi_source else "ranking-threshold",
+            })
+
+    # 2b. guaranteed novelty quota: quiet trend days add nothing, so the
+    # update-novelties workflow (every 3 days) sets FILL_NOVELTIES and this run
+    # tops itself up from the curated knowledge base. planned_for_next rows come
+    # first, then the backlog; everything is deduplicated against the catalog
+    # and against what was already added in this same run.
+    if FILL_NOVELTIES > 0 and len(added) < FILL_NOVELTIES:
+        with open(CANDIDATES_FILE, encoding="utf-8") as handle:
+            kb_data = json.load(handle)
+        kb_cands = kb_data.get("candidates", [])
+        planned = set(kb_data.get("planned_for_next", []) or [])
+        ordered = sorted(kb_cands, key=lambda c: (0 if c.get("name") in planned else 1, c.get("name")))
+        seen_now = set(cat_names) | set(added_names)
+        ids_now = set(cat_ids) | {e.get("id") for e in added}
+        for candidate in ordered:
+            if len(added) >= FILL_NOVELTIES:
+                break
+            name = candidate.get("name")
+            if not name or name in seen_now:
+                continue
+            entry = dict(candidate)
+            entry["id"] = slugify(name)
+            if entry["id"] in ids_now:
+                continue
+            seen_now.add(name)
+            ids_now.add(entry["id"])
+            added.append(entry)
+            added_names.add(name)
+            auto_details.append({
+                "name": name,
+                "source": f"catalog-candidates.json ({'planned' if name in planned else 'backlog'})",
+                "rank": None,
+                "downloads": None,
+                "url": entry.get("url"),
+                "reason": "novelty-quota",
             })
 
     # refresh ranking facts (and vendor dates where the source has them) for
