@@ -1,21 +1,72 @@
 {
-  "last_updated": "2026-12-12 22:12",
+  "last_updated": "2026-12-13 21:38",
   "news": [
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "date": "2026-12-13",
+      "score": 201,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "date": "2026-12-13",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "date": "2026-12-13",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "date": "2026-12-13",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "source": "Hacker News",
+      "date": "2026-12-12",
+      "score": 80,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "Search smuggling: AI rigs its research to prove its point",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "source": "Hacker News",
       "date": "2026-12-12",
-      "score": 669,
+      "score": 758,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "source": "Hacker News",
       "date": "2026-12-12",
-      "score": 95,
+      "score": 203,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "date": "2026-12-12",
+      "score": 181,
       "category": "model",
       "hot": false
     },
@@ -52,20 +103,11 @@
       "hot": false
     },
     {
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "Hacker News",
       "date": "2026-12-11",
-      "score": 344,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 503,
+      "score": 520,
       "category": "model",
       "hot": true
     },
@@ -74,16 +116,7 @@
       "url": "https://openface.co/",
       "source": "Hacker News",
       "date": "2026-12-11",
-      "score": 980,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 494,
+      "score": 998,
       "category": "model",
       "hot": true
     },
@@ -92,7 +125,7 @@
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News",
       "date": "2026-12-11",
-      "score": 1142,
+      "score": 1157,
       "category": "model",
       "hot": true
     },
@@ -101,7 +134,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
       "date": "2026-12-11",
-      "score": 1710,
+      "score": 1739,
       "category": "model",
       "hot": true
     },
@@ -110,16 +143,7 @@
       "url": "https://arxiv.org/abs/2509.24372",
       "source": "Hacker News",
       "date": "2026-12-11",
-      "score": 222,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-      "url": "https://news.ycombinator.com/item?id=50859956",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 75,
+      "score": 224,
       "category": "model",
       "hot": false
     },
@@ -212,19 +236,11 @@
       "hot": true
     },
     {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
       "date": "2026-12-10",
       "source": "The Verge",
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "date": "2026-12-10",
-      "source": "The Verge",
-      "category": "tool",
+      "category": "model",
       "hot": false
     },
     {
@@ -236,11 +252,19 @@
       "hot": false
     },
     {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "date": "2026-12-10",
       "source": "The Verge",
-      "category": "model",
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "date": "2026-12-10",
+      "source": "The Verge",
+      "category": "platform",
       "hot": false
     },
     {
@@ -249,30 +273,6 @@
       "date": "2026-12-10",
       "source": "The Verge",
       "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "category": "tool",
       "hot": false
     },
     {
@@ -334,16 +334,16 @@
   ],
   "regulation": [
     {
-      "title": "НАБУ сообщило о масштабной утечке персональных данных сотрудников и их родственников",
-      "url": "https://belta.by/world/view/nabu-soobschilo-o-masshtabnoj-utechke-personalnyh-dannyh-sotrudnikov-i-ih-rodstvennikov-815198-2026/",
-      "date": "2026-12-11",
+      "title": "FT: диалог между США и Китаем по искусственному интеллекту зашел в тупик",
+      "url": "https://belta.by/world/view/ft-dialog-mezhdu-ssha-i-kitaem-po-iskusstvennomu-intellektu-zashel-v-tupik-815348-2026/",
+      "date": "2026-12-13",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
-      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
-      "date": "2026-12-07",
+      "title": "НАБУ сообщило о масштабной утечке персональных данных сотрудников и их родственников",
+      "url": "https://belta.by/world/view/nabu-soobschilo-o-masshtabnoj-utechke-personalnyh-dannyh-sotrudnikov-i-ih-rodstvennikov-815198-2026/",
+      "date": "2026-12-11",
       "source": "БелТА",
       "hot": false
     },
@@ -355,6 +355,13 @@
       "hot": false
     },
     {
+      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
+      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
+      "date": "2026-12-07",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
       "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
       "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
       "date": "2026-12-06",
@@ -362,15 +369,15 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
@@ -383,22 +390,15 @@
       "hot": false
     },
     {
-      "title": "Роботизация и машиностроение. Юрий Селиверстов о перспективных направлениях сотрудничества с Челябинском 30 ноября 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/november/96055/",
-      "source": "pravo.by",
-      "date": "2026-11-30",
-      "hot": false
-    },
-    {
-      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
-      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
+      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
       "date": "2026-11-30",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
-      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
+      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
+      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
       "date": "2026-11-30",
       "source": "БелТА",
       "hot": false
