@@ -153,6 +153,17 @@ function dataTests() {
 
   const types = [...new Set(data.map((x) => x.type))];
   ok(g, 'type values are tab-supported', types.every((t) => ['model', 'tool', 'aggregator'].includes(t)), types.join(', '));
+
+  // Every type+category combo seen in the catalog must have a short "what is
+  // this" label, otherwise a card renders without its one-word kind badge.
+  const kindBlock = s.slice(s.indexOf('const KIND_LABELS'), s.indexOf('const SPECIAL_CHIPS'));
+  const kindKeys = [...kindBlock.matchAll(/'(model|tool|aggregator)\/([\w-]+)'\s*:/g)].map((m) => m[1] + '/' + m[2]);
+  const seenCombos = new Set((data || []).map((x) => `${x.type}/${x.category}`));
+  const missingKinds = [...seenCombos].filter((c) => kindKeys.indexOf(c) === -1);
+  ok(g, 'every service type/category has a "what is this" label', missingKinds.length === 0,
+    missingKinds.length ? 'no KIND_LABELS row for: ' + missingKinds.join(', ') : seenCombos.size + ' combo(s) covered');
+  ok(g, 'the kind badge has English and Russian text', /kindLabel\(service, lang\)/.test(s) && /card-kind/.test(s),
+    'render path present');
   const levels = [...new Set(data.map((x) => x.access_level || 'UNSET'))];
   ok(g, 'access_level values supported', levels.every((l) => ['available', 'limited', 'blocked', 'via_aggregator', 'UNSET'].includes(l)), levels.join(', '));
   const payments = [...new Set(data.map((x) => x.payment || 'UNSET'))];

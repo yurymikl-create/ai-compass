@@ -80,6 +80,22 @@
             flex-shrink: 0;
         }
 
+        /* Short "what is this" label on every card: one or two words that answer
+           "is it a chat, an open model, a platform…?". Derived from type+category,
+           so service rows added by the pipeline get it without any manual edit. */
+        .card-kind {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.01em;
+            color: var(--primary);
+            background: #eef2ff;
+            border: 1px solid #e0e7ff;
+            border-radius: 6px;
+            padding: 1px 7px;
+            margin-top: 0.2rem;
+        }
+
         .tag {
             display: inline-block;
             padding: 4px 10px;
@@ -1199,6 +1215,28 @@
                 { id: 'hub', en: '🗂️ Model hubs', ru: '🗂️ Хабы моделей', desc_en: 'Catalogs of models and datasets', desc_ru: 'Каталоги моделей и датасетов' }
             ]
         };
+        // Short "what is this" label for the card: one or two words derived from
+        // type+category. Every combo currently present in `services` has a row;
+        // an unknown combo falls back to a generic word instead of an empty badge.
+        const KIND_LABELS = {
+            'model/chat': { en: 'AI chatbot', ru: 'ИИ-чат' },
+            'model/open': { en: 'Open model', ru: 'Открытая модель' },
+            'model/search': { en: 'AI search', ru: 'ИИ-поиск' },
+            'tool/image': { en: 'Image generator', ru: 'Генератор картинок' },
+            'tool/video': { en: 'Video generator', ru: 'Генератор видео' },
+            'tool/audio': { en: 'Audio tool', ru: 'Аудио-инструмент' },
+            'tool/code': { en: 'Coding tool', ru: 'Инструмент для кода' },
+            'tool/productivity': { en: 'Productivity tool', ru: 'Инструмент продуктивности' },
+            'tool/research': { en: 'Research tool', ru: 'Инструмент исследований' },
+            'aggregator/api': { en: 'API platform', ru: 'API-платформа' },
+            'aggregator/chat': { en: 'Multi-model chat', ru: 'Мультимодельный чат' },
+            'aggregator/studio': { en: 'AI studio', ru: 'AI-студия' },
+            'aggregator/hub': { en: 'Model hub', ru: 'Хаб моделей' },
+        };
+        function kindLabel(service, lang) {
+            const row = KIND_LABELS[service.type + '/' + service.category] || { en: 'AI service', ru: 'ИИ-сервис' };
+            return lang === 'ru' ? row.ru : row.en;
+        }
         const SPECIAL_CHIPS = [
             { id: '__quality', en: '⭐ Top quality', ru: '⭐ Топ-качество', desc_en: 'Editorial tier 1: industry giants and category leaders', desc_ru: 'Редакционный топ-уровень: гиганты индустрии и лидеры категорий' },
             { id: '__no_vpn', en: '🟢 No VPN', ru: '🟢 Без VPN', desc_en: 'Work from Belarus without a VPN', desc_ru: 'Работают из Беларуси без VPN' },
@@ -1539,6 +1577,7 @@
                                     ${service.name}
                                     ${isTopQuality ? `<span class="card-quality-star" title="${lang === 'en' ? 'Top quality' : 'Топ-качество'}">⭐</span>` : ''}
                                 </h3>
+                                <div class="card-kind">${escAttr(kindLabel(service, lang))}</div>
                             </div>
                             <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 500; margin-top: 0.2rem;">
                                 ${service.developer || 'Unknown'}${service.developer_country ? ' · ' + countryLabel(service.developer_country, lang) : ''}

@@ -163,6 +163,21 @@
     var noDesc = el.filter(function (c) { return cardDesc(c).length < 20; }).map(cardName);
     ok(g, 'every card has a description', noDesc.length === 0, noDesc.join(', ') || 'ok');
 
+    // Short "what is this" badge: one or two words answering "is it a model, a
+    // tool, a platform?". Absent on a card means kindLabel() had no row for it.
+    var noKind = el.filter(function (c) {
+      var k = c.querySelector('.card-kind');
+      return !k || !k.textContent.trim();
+    }).map(cardName);
+    ok(g, 'every card carries a short "what is this" badge', noKind.length === 0,
+      noKind.slice(0, 4).join(', ') || el.length + ' cards with .card-kind');
+    var kindText = el.filter(function (c) {
+      var k = c.querySelector('.card-kind');
+      return k && !/^[A-Za-z][A-Za-z &-]*$/.test(k.textContent.trim());
+    }).map(cardName);
+    ok(g, 'kind badges render in English by default', kindText.length === 0,
+      kindText.slice(0, 4).join(', ') || 'all .card-kind readable in EN');
+
     var links = el.map(function (c) { return c.querySelector('a.card-link'); });
     var badLinks = links.filter(function (a) { return !a || !/^https?:\/\//.test(a.getAttribute('href') || ''); });
     ok(g, 'every card links to a service site', badLinks.length === 0, badLinks.length + ' broken links');
@@ -523,6 +538,12 @@
 
     var descCyr = cards().filter(function (c) { return CYR.test(cardDesc(c)); });
     ok(g, 'RU switch translates card descriptions', cards().length > 0 && descCyr.length === cards().length, descCyr.length + '/' + cards().length + ' cards in Russian');
+    var kindCyr = cards().filter(function (c) {
+      var k = c.querySelector('.card-kind');
+      return k && CYR.test(k.textContent);
+    });
+    ok(g, 'RU switch translates the "what is this" badge', cards().length > 0 && kindCyr.length === cards().length,
+      kindCyr.length + '/' + cards().length + ' .card-kind in Russian');
     var hdr = document.querySelector('header h2.lang-ru');
     warn(g, 'static RU blocks become visible', hdr && hdr.style.display !== 'none', hdr ? 'header RU subtitle shown' : 'no RU header element');
     var sel = document.getElementById('sort-select');
