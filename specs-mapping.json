@@ -101,9 +101,9 @@
       "why": "The card names MiMo-V2-Flash; OpenRouter's current Flash row is V2.6, so the version differs from the card."
     },
     "ernie": {
-      "openrouter": "baidu/ernie-5.5-flash-preview:free",
+      "openrouter": "baidu/ernie-5.5-flash-preview",
       "match": "named",
-      "why": "The card names the ERNIE-5.5 release. OpenRouter only lists the free preview row for it, and that row prices at $0, so the block shows the preview's own price, not Baidu's paid API."
+      "why": "The card names the ERNIE-5.5 release. OpenRouter retired the ':free' preview row in December 2026 and now lists the same preview under baidu/ernie-5.5-flash-preview at near-zero prices, so the block shows that row."
     },
     "llama": {
       "openrouter": "meta-llama/llama-4-maverick",

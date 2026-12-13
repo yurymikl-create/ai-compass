@@ -1,15 +1,13 @@
 {
-  "generated_at": "2026-12-07T17:59:30Z",
+  "generated_at": "2026-12-13T09:32:14Z",
   "source": "https://openrouter.ai/api/v1/models",
   "counts": {
     "total": 39,
-    "mapped": 19,
-    "missing": 1,
+    "mapped": 20,
+    "missing": 0,
     "unmapped": 19
   },
-  "missing": [
-    "baidu/ernie-5.5-flash-preview:free"
-  ],
+  "missing": [],
   "services": {
     "chatgpt": {
       "openrouter": "openai/gpt-chat-latest",
@@ -61,8 +59,8 @@
       "match": "vendor_family",
       "context_length": 1048576,
       "max_completion_tokens": 393216,
-      "price_prompt_per_mtok": 0.7573,
-      "price_completion_per_mtok": 1.5851,
+      "price_prompt_per_mtok": 0.89,
+      "price_completion_per_mtok": 1.5069,
       "modality": "text->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
@@ -85,8 +83,8 @@
       "match": "vendor_family",
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "price_prompt_per_mtok": 0.1453,
-      "price_completion_per_mtok": 12.2894,
+      "price_prompt_per_mtok": 0.192,
+      "price_completion_per_mtok": 15.9,
       "modality": "text+image+video->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/~moonshotai/kimi-latest",
@@ -112,7 +110,7 @@
       "model": "Z.ai: GLM Latest",
       "match": "vendor_family",
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "price_prompt_per_mtok": 1.2,
       "price_completion_per_mtok": 4.0,
       "modality": "text+image+video->text",
@@ -169,9 +167,9 @@
       "model": "Tencent: Hy4",
       "match": "named",
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "price_prompt_per_mtok": 0.834,
-      "price_completion_per_mtok": 2.501,
+      "max_completion_tokens": 65536,
+      "price_prompt_per_mtok": 0.417,
+      "price_completion_per_mtok": 1.2505,
       "modality": "text+image->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/tencent/hy4"
@@ -181,7 +179,7 @@
       "model": "StepFun: Step 5",
       "match": "named",
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 64000,
       "price_prompt_per_mtok": 1.0,
       "price_completion_per_mtok": 2.7,
       "modality": "text+image+video->text",
@@ -199,6 +197,18 @@
       "modality": "text+image+audio+video->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash"
+    },
+    "ernie": {
+      "openrouter": "baidu/ernie-5.5-flash-preview",
+      "model": "Baidu: ERNIE-5.5-Flash-Preview",
+      "match": "named",
+      "context_length": 1024000,
+      "max_completion_tokens": 921600,
+      "price_prompt_per_mtok": 0.28,
+      "price_completion_per_mtok": 1.13,
+      "modality": "text->text",
+      "knowledge_cutoff": null,
+      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview"
     },
     "llama": {
       "openrouter": "meta-llama/llama-4-maverick",
@@ -218,8 +228,8 @@
       "match": "vendor_family",
       "context_length": 262144,
       "max_completion_tokens": 235929,
-      "price_prompt_per_mtok": 0.5,
-      "price_completion_per_mtok": 2.15,
+      "price_prompt_per_mtok": 0.3,
+      "price_completion_per_mtok": 1.2,
       "modality": "text->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b"
@@ -241,9 +251,9 @@
       "model": "Thinking Machines: Inkling",
       "match": "named",
       "context_length": 1048576,
-      "max_completion_tokens": 471859,
-      "price_prompt_per_mtok": 1.0,
-      "price_completion_per_mtok": 4.05,
+      "max_completion_tokens": 262144,
+      "price_prompt_per_mtok": 1.2,
+      "price_completion_per_mtok": 5.0,
       "modality": "text+image+audio->text",
       "knowledge_cutoff": null,
       "url": "https://openrouter.ai/thinkingmachines/inkling"
