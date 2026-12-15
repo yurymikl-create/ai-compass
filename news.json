@@ -1,12 +1,268 @@
 {
-  "last_updated": "2026-12-13 21:38",
+  "last_updated": "2026-12-15 01:46",
   "news": [
     {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "date": "2026-12-15",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
       "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 522,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 408,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 1878,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 167,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 67,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 97,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How AI is impacting Math 55 at Harvard",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 83,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 64,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "score": 42,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "date": "2026-12-14",
+      "source": "BAIR",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "BAIR at CDC 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "date": "2026-12-14",
+      "source": "BAIR",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "date": "2026-12-14",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "date": "2026-12-14",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-14",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "date": "2026-12-14",
+      "source": "NVIDIA",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "platform",
+      "hot": false
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "date": "2026-12-14",
+      "source": "Hugging Face",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
       "date": "2026-12-13",
-      "score": 201,
+      "source": "BAIR",
       "category": "model",
       "hot": false
     },
@@ -19,8 +275,8 @@
       "hot": false
     },
     {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "date": "2026-12-13",
       "source": "TechCrunch AI",
       "category": "model",
@@ -31,50 +287,6 @@
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "date": "2026-12-13",
       "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
-      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
-      "source": "Hacker News",
-      "date": "2026-12-12",
-      "score": 80,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "Hacker News",
-      "date": "2026-12-12",
-      "score": 758,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "source": "Hacker News",
-      "date": "2026-12-12",
-      "score": 203,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "source": "Hacker News",
-      "date": "2026-12-12",
-      "score": 181,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "date": "2026-12-12",
-      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -103,91 +315,6 @@
       "hot": false
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 520,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 998,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 1157,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 1739,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "source": "Hacker News",
-      "date": "2026-12-11",
-      "score": 224,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "date": "2026-12-11",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "date": "2026-12-11",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "date": "2026-12-11",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "date": "2026-12-11",
-      "source": "TechCrunch AI",
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "date": "2026-12-11",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "date": "2026-12-11",
@@ -196,138 +323,10 @@
       "hot": false
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "date": "2026-12-11",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "date": "2026-12-11",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "date": "2026-12-11",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "date": "2026-12-11",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "date": "2026-12-10",
-      "source": "NVIDIA",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "date": "2026-12-10",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "date": "2026-12-10",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "date": "2026-12-10",
-      "source": "The Verge",
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "date": "2026-12-10",
-      "source": "The Verge",
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "date": "2026-12-10",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-10",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "date": "2026-12-10",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "date": "2026-12-10",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "date": "2026-12-10",
-      "source": "Google AI",
       "category": "model",
       "hot": false
     }
@@ -348,17 +347,17 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
-      "hot": false
-    },
-    {
       "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
       "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
       "date": "2026-12-07",
       "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07",
       "hot": false
     },
     {
@@ -369,15 +368,15 @@
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
@@ -390,15 +389,15 @@
       "hot": false
     },
     {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
-      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
+      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
+      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
       "date": "2026-11-30",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
-      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
+      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
       "date": "2026-11-30",
       "source": "БелТА",
       "hot": false
