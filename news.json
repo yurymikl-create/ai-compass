@@ -1,39 +1,137 @@
 {
-  "last_updated": "2026-12-16 02:20",
+  "last_updated": "2026-12-16 17:15",
   "news": [
     {
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 146,
+      "date": "2026-12-16",
+      "score": 41,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
       "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 126,
+      "date": "2026-12-16",
+      "score": 56,
       "category": "model",
       "hot": false
     },
     {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "url": "https://arxiv.org/abs/2612.19018",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 53,
+      "date": "2026-12-16",
+      "score": 174,
       "category": "model",
       "hot": false
     },
     {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 169,
+      "date": "2026-12-16",
+      "score": 128,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 65,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 211,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "date": "2026-12-16",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16",
+      "source": "Hugging Face",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16",
+      "source": "Hugging Face",
       "category": "model",
       "hot": false
     },
@@ -42,18 +140,35 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "source": "Hacker News",
       "date": "2026-12-15",
-      "score": 78,
+      "score": 356,
       "category": "model",
-      "hot": false
+      "hot": true
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "date": "2026-12-15",
+      "score": 499,
+      "category": "model",
+      "hot": true
     },
     {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Hacker News",
       "date": "2026-12-15",
-      "score": 205,
+      "score": 560,
       "category": "model",
-      "hot": false
+      "hot": true
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": true
     },
     {
       "title": "Public’s new trading platform is built around AI",
@@ -64,18 +179,11 @@
       "hot": false
     },
     {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
       "date": "2026-12-15",
-      "source": "The Verge",
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "date": "2026-12-15",
-      "source": "The Verge",
+      "score": 242,
       "category": "model",
       "hot": false
     },
@@ -108,14 +216,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "date": "2026-12-15",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -192,6 +292,22 @@
       "hot": false
     },
     {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "date": "2026-12-15",
@@ -214,120 +330,6 @@
       "source": "Google AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "date": "2026-12-15",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "date": "2026-12-15",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "date": "2026-12-15",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "2026-12-15",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "date": "2026-12-15",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "source": "Hacker News",
-      "date": "2026-12-14",
-      "score": 625,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "source": "Hacker News",
-      "date": "2026-12-14",
-      "score": 2327,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "date": "2026-12-14",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "date": "2026-12-14",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
@@ -346,17 +348,17 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
-      "hot": false
-    },
-    {
       "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
       "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
       "date": "2026-12-07",
       "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07",
       "hot": false
     },
     {
@@ -367,15 +369,15 @@
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
@@ -388,15 +390,15 @@
       "hot": false
     },
     {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
-      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
+      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
+      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
       "date": "2026-11-30",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
-      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
+      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
+      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
       "date": "2026-11-30",
       "source": "БелТА",
       "hot": false
