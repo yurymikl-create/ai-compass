@@ -1,12 +1,12 @@
 {
   "counts": {
     "moved": 3,
-    "ok": 87,
+    "ok": 88,
     "shutdown": 1,
-    "unverified": 12
+    "unverified": 11
   },
   "fail_threshold": 2,
-  "generated_at": "2026-12-16T01:12:51Z",
+  "generated_at": "2026-12-16T15:58:54Z",
   "generated_by": "check_status.py",
   "note": "Lifecycle only. Access from Belarus lives in access_level/vpn in index.html and is not probed here.",
   "services": {
@@ -981,13 +981,13 @@
       "consecutive_failures": 0,
       "final_host": "poe.com",
       "host": "poe.com",
-      "http": 403,
-      "note_en": "The probe got a refusal from the US server, so the service could not be confirmed. That usually means the site blocks foreign IPs, not that it is gone.",
-      "note_ru": "Проверка получила отказ с сервера в США, поэтому сервис не подтверждён. Обычно это значит, что сайт блокирует зарубежные IP, а не что он закрыт.",
-      "probe": "forbidden",
-      "reason": "http-403",
+      "http": 200,
+      "note_en": "",
+      "note_ru": "",
+      "probe": "ok",
+      "reason": "ok",
       "source": "probe",
-      "state": "unverified",
+      "state": "ok",
       "url": "https://poe.com"
     },
     "ProxyAPI": {
