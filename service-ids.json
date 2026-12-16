@@ -103,6 +103,8 @@
     "Command (Cohere)": "cohere-command",
     "EXAONE (LG AI Research)": "exaone-lg",
     "Yi (01.AI)": "yi-01ai",
-    "MiniCPM (OpenBMB)": "minicpm"
+    "MiniCPM (OpenBMB)": "minicpm",
+    "InternLM (Shanghai AI Lab)": "internlm-shanghai-ai-lab",
+    "Particle (Particle-1)": "particle-particle-1"
   }
 }

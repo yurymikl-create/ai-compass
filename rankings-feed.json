@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 17:37",
+  "last_updated": "2026-12-16 18:29",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -68,14 +68,14 @@
       "in_catalog": true
     },
     {
-      "name": "Ideogram-4.6-dev",
-      "author": "ideogram-ai",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
+      "name": "Ideogram-4.6-dev",
+      "author": "ideogram-ai",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -164,12 +164,6 @@
       "in_catalog": false
     },
     {
-      "name": "magenta-realtime-3",
-      "author": "google",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
       "author": "OpenUncensored",
       "source": "Hugging Face",
@@ -178,6 +172,12 @@
     {
       "name": "Unlimited-SVG",
       "author": "baidu",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "magenta-realtime-3",
+      "author": "google",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -194,14 +194,14 @@
       "in_catalog": true
     },
     {
-      "name": "universal-brain-base",
-      "author": "facebook",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "author": "AtomicChat",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "author": "AtomicChat",
+      "name": "universal-brain-base",
+      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -230,10 +230,10 @@
       "in_catalog": false
     },
     {
-      "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-      "author": "huihui-ai",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "author": "banyohavlusu23",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -308,14 +308,29 @@
       "in_catalog": true
     }
   ],
-  "auto_added": [],
-  "auto_added_details": [],
-  "auto_add_skipped": [
+  "auto_added": [
+    "InternLM (Shanghai AI Lab)",
+    "Particle (Particle-1)"
+  ],
+  "auto_added_details": [
     {
-      "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
+      "name": "InternLM (Shanghai AI Lab)",
+      "source": "catalog-candidates.json (planned)",
+      "rank": null,
+      "downloads": null,
+      "url": "https://github.com/InternLM/InternLM",
+      "reason": "novelty-quota"
     },
+    {
+      "name": "Particle (Particle-1)",
+      "source": "catalog-candidates.json (planned)",
+      "rank": null,
+      "downloads": null,
+      "url": "https://particle.ai",
+      "reason": "novelty-quota"
+    }
+  ],
+  "auto_add_skipped": [
     {
       "name": "cohere-transcribe-2.0",
       "source": "Hugging Face",
@@ -3891,14 +3906,14 @@
           "in_catalog": true
         },
         {
-          "name": "Ideogram-4.6-dev",
-          "author": "ideogram-ai",
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
+          "name": "Ideogram-4.6-dev",
+          "author": "ideogram-ai",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -3987,12 +4002,6 @@
           "in_catalog": false
         },
         {
-          "name": "magenta-realtime-3",
-          "author": "google",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
           "author": "OpenUncensored",
           "source": "Hugging Face",
@@ -4001,6 +4010,12 @@
         {
           "name": "Unlimited-SVG",
           "author": "baidu",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "magenta-realtime-3",
+          "author": "google",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4017,14 +4032,14 @@
           "in_catalog": true
         },
         {
-          "name": "universal-brain-base",
-          "author": "facebook",
+          "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "author": "AtomicChat",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-          "author": "AtomicChat",
+          "name": "universal-brain-base",
+          "author": "facebook",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4053,10 +4068,10 @@
           "in_catalog": false
         },
         {
-          "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-          "author": "huihui-ai",
+          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "author": "banyohavlusu23",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -4131,7 +4146,10 @@
           "in_catalog": true
         }
       ],
-      "auto_added": [],
+      "auto_added": [
+        "InternLM (Shanghai AI Lab)",
+        "Particle (Particle-1)"
+      ],
       "candidates": [
         {
           "name": "Nex N3-Flash-Preview",
