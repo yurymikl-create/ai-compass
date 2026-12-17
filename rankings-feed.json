@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 00:38",
+  "last_updated": "2026-12-17 13:49",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -74,20 +74,14 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "ACE-Music-V1-Flash",
       "author": "ACE-Music",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Ideogram-4.6-dev",
-      "author": "ideogram-ai",
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -98,7 +92,7 @@
       "in_catalog": true
     },
     {
-      "name": "Ideogram-4.6-dev-Comfy",
+      "name": "Ideogram-4.6-dev",
       "author": "ideogram-ai",
       "source": "Hugging Face",
       "in_catalog": true
@@ -110,10 +104,10 @@
       "in_catalog": false
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "author": "Nanbeige",
+      "name": "Ideogram-4.6-dev-Comfy",
+      "author": "ideogram-ai",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Dexter-1-0.8B",
@@ -140,16 +134,22 @@
       "in_catalog": false
     },
     {
+      "name": "Nanbeige4.3-3B",
+      "author": "Nanbeige",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "Bilge-9B-base",
       "author": "BILGEM-AI",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "author": "SC117",
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
       "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "DeepSeek-V4.1-Flash-1214-GGUF",
@@ -164,26 +164,14 @@
       "in_catalog": true
     },
     {
-      "name": "cohere-transcribe-2.0",
-      "author": "CohereLabs",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Unlimited-SVG",
-      "author": "baidu",
+      "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "author": "SC117",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Qwen4-35B-A3B-Strata",
-      "author": "strata-engine",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "author": "banyohavlusu23",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -200,10 +188,22 @@
       "in_catalog": true
     },
     {
-      "name": "grog3d",
-      "author": "facebook",
+      "name": "Unlimited-SVG",
+      "author": "baidu",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "cohere-transcribe-2.0",
+      "author": "CohereLabs",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-Strata",
+      "author": "strata-engine",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
@@ -212,16 +212,10 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "author": "banyohavlusu23",
+      "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "author": "ukisai",
       "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "magenta-realtime-3",
-      "author": "google",
-      "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "Inkling-2-Mini",
@@ -230,10 +224,16 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-Cyber-GGUF",
-      "author": "sergiogmn",
+      "name": "dust-research-v1-9b",
+      "author": "Sandflow",
       "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
+    },
+    {
+      "name": "sam3",
+      "author": "facebook",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -312,6 +312,21 @@
   "auto_added_details": [],
   "auto_add_skipped": [
     {
+      "name": "sam3",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "loyal-6gb",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
       "name": "cohere-transcribe-2.0",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
@@ -347,17 +362,17 @@
       "rank": null
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "author": "Nanbeige",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "rank": null
-    },
-    {
       "name": "clef-2",
       "author": "Cloudflare",
       "source": "Hugging Face",
       "url": "https://huggingface.co/Cloudflare/clef-2",
+      "rank": null
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "author": "Nanbeige",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "rank": null
     },
     {
@@ -372,6 +387,13 @@
       "author": "LoyalAI",
       "source": "Hugging Face",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "rank": null
+    },
+    {
+      "name": "dust-research-v1-9b",
+      "author": "Sandflow",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "rank": null
     }
   ],
@@ -4265,20 +4287,14 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "ACE-Music-V1-Flash",
           "author": "ACE-Music",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "Ideogram-4.6-dev",
-          "author": "ideogram-ai",
+          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4289,7 +4305,7 @@
           "in_catalog": true
         },
         {
-          "name": "Ideogram-4.6-dev-Comfy",
+          "name": "Ideogram-4.6-dev",
           "author": "ideogram-ai",
           "source": "Hugging Face",
           "in_catalog": true
@@ -4301,10 +4317,10 @@
           "in_catalog": false
         },
         {
-          "name": "Nanbeige4.3-3B",
-          "author": "Nanbeige",
+          "name": "Ideogram-4.6-dev-Comfy",
+          "author": "ideogram-ai",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "Dexter-1-0.8B",
@@ -4331,16 +4347,22 @@
           "in_catalog": false
         },
         {
+          "name": "Nanbeige4.3-3B",
+          "author": "Nanbeige",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
           "name": "Bilge-9B-base",
           "author": "BILGEM-AI",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "author": "SC117",
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
           "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "DeepSeek-V4.1-Flash-1214-GGUF",
@@ -4355,26 +4377,14 @@
           "in_catalog": true
         },
         {
-          "name": "cohere-transcribe-2.0",
-          "author": "CohereLabs",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Unlimited-SVG",
-          "author": "baidu",
+          "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "author": "SC117",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Qwen4-35B-A3B-Strata",
-          "author": "strata-engine",
+          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "author": "banyohavlusu23",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4391,10 +4401,22 @@
           "in_catalog": true
         },
         {
-          "name": "grog3d",
-          "author": "facebook",
+          "name": "Unlimited-SVG",
+          "author": "baidu",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "cohere-transcribe-2.0",
+          "author": "CohereLabs",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-Strata",
+          "author": "strata-engine",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
@@ -4403,16 +4425,10 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "author": "banyohavlusu23",
+          "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ukisai",
           "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "magenta-realtime-3",
-          "author": "google",
-          "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "Inkling-2-Mini",
@@ -4421,10 +4437,16 @@
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-Cyber-GGUF",
-          "author": "sergiogmn",
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
           "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
+        },
+        {
+          "name": "sam3",
+          "author": "facebook",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -4530,17 +4552,17 @@
           "rank": null
         },
         {
-          "name": "Nanbeige4.3-3B",
-          "author": "Nanbeige",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-          "rank": null
-        },
-        {
           "name": "clef-2",
           "author": "Cloudflare",
           "source": "Hugging Face",
           "url": "https://huggingface.co/Cloudflare/clef-2",
+          "rank": null
+        },
+        {
+          "name": "Nanbeige4.3-3B",
+          "author": "Nanbeige",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "rank": null
         },
         {
@@ -4555,6 +4577,13 @@
           "author": "LoyalAI",
           "source": "Hugging Face",
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "rank": null
+        },
+        {
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
           "rank": null
         }
       ]
