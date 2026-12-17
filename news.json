@@ -1,6 +1,58 @@
 {
-  "last_updated": "2026-12-16 17:15",
+  "last_updated": "2026-12-17 00:05",
   "news": [
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 547,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 398,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 414,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 339,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "date": "2026-12-16",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "date": "2026-12-16",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -10,56 +62,63 @@
       "hot": true
     },
     {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "date": "2026-12-16",
+      "source": "Google AI",
+      "category": "model",
+      "hot": true
+    },
+    {
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 41,
+      "score": 190,
       "category": "model",
       "hot": false
     },
     {
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 56,
+      "score": 206,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 174,
+      "score": 122,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 128,
+      "score": 205,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 65,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 211,
+      "score": 177,
       "category": "model",
       "hot": false
     },
@@ -96,8 +155,40 @@
       "hot": false
     },
     {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "date": "2026-12-16",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "date": "2026-12-16",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "date": "2026-12-16",
       "source": "TechCrunch AI",
       "category": "model",
@@ -140,25 +231,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "source": "Hacker News",
       "date": "2026-12-15",
-      "score": 356,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 499,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 560,
+      "score": 383,
       "category": "model",
       "hot": true
     },
@@ -169,31 +242,6 @@
       "source": "Google DeepMind",
       "category": "model",
       "hot": true
-    },
-    {
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "date": "2026-12-15",
-      "source": "The Verge",
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 242,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Muse AI now has a Windows app",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "date": "2026-12-15",
-      "source": "The Verge",
-      "category": "tool",
-      "hot": false
     },
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -216,38 +264,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "date": "2026-12-15",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -314,25 +330,16 @@
       "source": "Google AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "date": "2026-12-15",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "date": "2026-12-15",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
+    {
+      "title": "В Евросоюзе предупредили о предстоящих на Новый год кибератаках с использованием ИИ",
+      "url": "https://belta.by/world/view/v-evrosojuze-predupredili-o-predstojaschih-na-novyj-god-kiberatakah-s-ispolzovaniem-ii-815938-2026/",
+      "date": "2026-12-16",
+      "source": "БелТА",
+      "hot": false
+    },
     {
       "title": "FT: диалог между США и Китаем по искусственному интеллекту зашел в тупик",
       "url": "https://belta.by/world/view/ft-dialog-mezhdu-ssha-i-kitaem-po-iskusstvennomu-intellektu-zashel-v-tupik-815348-2026/",
@@ -348,13 +355,6 @@
       "hot": false
     },
     {
-      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
-      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
-      "date": "2026-12-07",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
       "source": "pravo.by",
@@ -362,16 +362,16 @@
       "hot": false
     },
     {
-      "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
-      "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
-      "date": "2026-12-06",
+      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
+      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
+      "date": "2026-12-07",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
-      "date": "2026-12-04",
+      "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
+      "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
+      "date": "2026-12-06",
       "source": "БелТА",
       "hot": false
     },
@@ -383,17 +383,17 @@
       "hot": false
     },
     {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "date": "2026-12-04",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
       "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства? 1 декабря 2026",
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96075/",
       "source": "pravo.by",
       "date": "2026-12-02",
-      "hot": false
-    },
-    {
-      "title": "Что нейросети знают о туризме в Беларуси, рассказал эксперт",
-      "url": "https://belta.by/society/view/chto-nejroseti-znajut-o-turizme-v-belarusi-rasskazal-ekspert-813320-2026/",
-      "date": "2026-11-30",
-      "source": "БелТА",
       "hot": false
     },
     {
