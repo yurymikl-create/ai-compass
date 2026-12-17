@@ -1,12 +1,86 @@
 {
-  "last_updated": "2026-12-17 00:05",
+  "last_updated": "2026-12-17 13:06",
   "news": [
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "2026-12-17",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "date": "2026-12-17",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "date": "2026-12-17",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 507,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 547,
+      "score": 601,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 1629,
       "category": "model",
       "hot": true
     },
@@ -15,7 +89,7 @@
       "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 398,
+      "score": 516,
       "category": "model",
       "hot": true
     },
@@ -24,7 +98,16 @@
       "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 414,
+      "score": 541,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 331,
       "category": "model",
       "hot": true
     },
@@ -33,7 +116,16 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 339,
+      "score": 538,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 349,
       "category": "model",
       "hot": true
     },
@@ -55,22 +147,6 @@
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date": "2026-12-16",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "date": "2026-12-16",
       "source": "Google AI",
@@ -78,55 +154,11 @@
       "hot": true
     },
     {
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 190,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 206,
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 122,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 205,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 177,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "date": "2026-12-16",
-      "source": "The Verge",
+      "score": 170,
       "category": "model",
       "hot": false
     },
@@ -227,21 +259,37 @@
       "hot": false
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "source": "Hacker News",
-      "date": "2026-12-15",
-      "score": 383,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "date": "2026-12-15",
       "source": "Google DeepMind",
       "category": "model",
       "hot": true
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "Hacker News",
+      "date": "2026-12-15",
+      "score": 397,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -268,30 +316,6 @@
       "hot": false
     },
     {
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "date": "2026-12-15",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "date": "2026-12-15",
@@ -306,33 +330,23 @@
       "source": "TechCrunch AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "date": "2026-12-15",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "date": "2026-12-15",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "date": "2026-12-15",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
+    {
+      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
+      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
     {
       "title": "В Евросоюзе предупредили о предстоящих на Новый год кибератаках с использованием ИИ",
       "url": "https://belta.by/world/view/v-evrosojuze-predupredili-o-predstojaschih-na-novyj-god-kiberatakah-s-ispolzovaniem-ii-815938-2026/",
@@ -355,13 +369,6 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
-      "hot": false
-    },
-    {
       "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
       "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
       "date": "2026-12-07",
@@ -369,16 +376,16 @@
       "hot": false
     },
     {
-      "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
-      "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
-      "date": "2026-12-06",
-      "source": "БелТА",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07",
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
-      "date": "2026-12-04",
+      "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
+      "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
+      "date": "2026-12-06",
       "source": "БелТА",
       "hot": false
     },
@@ -390,16 +397,9 @@
       "hot": false
     },
     {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства? 1 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96075/",
-      "source": "pravo.by",
-      "date": "2026-12-02",
-      "hot": false
-    },
-    {
-      "title": "Развитие суперприложений, ИИ. Что объединяет подходы стран СНГ к развитию цифрового государства?",
-      "url": "https://belta.by/society/view/razvitie-superprilozhenij-ii-chto-objedinjaet-podhody-stran-sng-k-razvitiju-tsifrovogo-gosudarstva-813339-2026/",
-      "date": "2026-11-30",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     }
