@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 13:49",
+  "last_updated": "2026-12-17 22:31",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -68,16 +68,16 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "ACE-Music-V1-Flash",
       "author": "ACE-Music",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -86,14 +86,14 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-GGUF",
-      "author": "unsloth",
+      "name": "NemoChonk-Nano-95B-A7B-Preview",
+      "author": "mistralai",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Ideogram-4.6-dev",
-      "author": "ideogram-ai",
+      "name": "Qwen4-35B-A3B-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -105,6 +105,12 @@
     },
     {
       "name": "Ideogram-4.6-dev-Comfy",
+      "author": "ideogram-ai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Ideogram-4.6-dev",
       "author": "ideogram-ai",
       "source": "Hugging Face",
       "in_catalog": true
@@ -134,18 +140,6 @@
       "in_catalog": false
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "author": "Nanbeige",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Bilge-9B-base",
-      "author": "BILGEM-AI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "loyal-6gb",
       "author": "LoyalAI",
       "source": "Hugging Face",
@@ -158,8 +152,26 @@
       "in_catalog": true
     },
     {
+      "name": "Bilge-9B-base",
+      "author": "BILGEM-AI",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "author": "Nanbeige",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
       "author": "OpenUncensored",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "author": "banyohavlusu23",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -170,8 +182,8 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "author": "banyohavlusu23",
+      "name": "NemoChonk-Flash-422B-A24B-Preview",
+      "author": "mistralai",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -200,16 +212,10 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "author": "strata-engine",
+      "name": "dust-research-v1-9b",
+      "author": "Sandflow",
       "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "author": "shinmegamiboson",
-      "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -218,22 +224,28 @@
       "in_catalog": false
     },
     {
+      "name": "Qwen4-35B-A3B-Strata",
+      "author": "strata-engine",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "Inkling-2-Mini",
       "author": "thinkingmachines",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "dust-research-v1-9b",
-      "author": "Sandflow",
-      "source": "Hugging Face",
-      "in_catalog": false
+      "name": "Mistral 5 Flash (Max)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
     },
     {
-      "name": "sam3",
-      "author": "facebook",
-      "source": "Hugging Face",
-      "in_catalog": false
+      "name": "Mistral 5 Nano (Max)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
     },
     {
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -294,28 +306,11 @@
       "author": "",
       "source": "Artificial Analysis",
       "in_catalog": true
-    },
-    {
-      "name": "Qwen4 35B A3B (Low)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4 35B A3B (High)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
     }
   ],
   "auto_added": [],
   "auto_added_details": [],
   "auto_add_skipped": [
-    {
-      "name": "sam3",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
     {
       "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "Hugging Face",
@@ -369,10 +364,10 @@
       "rank": null
     },
     {
-      "name": "Nanbeige4.3-3B",
-      "author": "Nanbeige",
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "rank": null
     },
     {
@@ -383,10 +378,10 @@
       "rank": null
     },
     {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
+      "name": "Nanbeige4.3-3B",
+      "author": "Nanbeige",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "rank": null
     },
     {
@@ -4281,16 +4276,16 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "ACE-Music-V1-Flash",
           "author": "ACE-Music",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -4299,14 +4294,14 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-GGUF",
-          "author": "unsloth",
+          "name": "NemoChonk-Nano-95B-A7B-Preview",
+          "author": "mistralai",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "Ideogram-4.6-dev",
-          "author": "ideogram-ai",
+          "name": "Qwen4-35B-A3B-GGUF",
+          "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4318,6 +4313,12 @@
         },
         {
           "name": "Ideogram-4.6-dev-Comfy",
+          "author": "ideogram-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Ideogram-4.6-dev",
           "author": "ideogram-ai",
           "source": "Hugging Face",
           "in_catalog": true
@@ -4347,18 +4348,6 @@
           "in_catalog": false
         },
         {
-          "name": "Nanbeige4.3-3B",
-          "author": "Nanbeige",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Bilge-9B-base",
-          "author": "BILGEM-AI",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "loyal-6gb",
           "author": "LoyalAI",
           "source": "Hugging Face",
@@ -4371,8 +4360,26 @@
           "in_catalog": true
         },
         {
+          "name": "Bilge-9B-base",
+          "author": "BILGEM-AI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Nanbeige4.3-3B",
+          "author": "Nanbeige",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
           "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
           "author": "OpenUncensored",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "author": "banyohavlusu23",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4383,8 +4390,8 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "author": "banyohavlusu23",
+          "name": "NemoChonk-Flash-422B-A24B-Preview",
+          "author": "mistralai",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -4413,16 +4420,10 @@
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-Strata",
-          "author": "strata-engine",
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
           "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-          "author": "shinmegamiboson",
-          "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -4431,22 +4432,28 @@
           "in_catalog": false
         },
         {
+          "name": "Qwen4-35B-A3B-Strata",
+          "author": "strata-engine",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
           "name": "Inkling-2-Mini",
           "author": "thinkingmachines",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "dust-research-v1-9b",
-          "author": "Sandflow",
-          "source": "Hugging Face",
-          "in_catalog": false
+          "name": "Mistral 5 Flash (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
         },
         {
-          "name": "sam3",
-          "author": "facebook",
-          "source": "Hugging Face",
-          "in_catalog": false
+          "name": "Mistral 5 Nano (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
         },
         {
           "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -4507,18 +4514,6 @@
           "author": "",
           "source": "Artificial Analysis",
           "in_catalog": true
-        },
-        {
-          "name": "Qwen4 35B A3B (Low)",
-          "author": "",
-          "source": "Artificial Analysis",
-          "in_catalog": true
-        },
-        {
-          "name": "Qwen4 35B A3B (High)",
-          "author": "",
-          "source": "Artificial Analysis",
-          "in_catalog": true
         }
       ],
       "auto_added": [],
@@ -4559,10 +4554,10 @@
           "rank": null
         },
         {
-          "name": "Nanbeige4.3-3B",
-          "author": "Nanbeige",
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "rank": null
         },
         {
@@ -4573,10 +4568,10 @@
           "rank": null
         },
         {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
+          "name": "Nanbeige4.3-3B",
+          "author": "Nanbeige",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "rank": null
         },
         {
