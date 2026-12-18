@@ -1,21 +1,101 @@
 {
-  "last_updated": "2026-12-18 12:47",
+  "last_updated": "2026-12-18 21:59",
   "news": [
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 501,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 344,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 82,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 120,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 44,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 135,
+      "category": "model",
+      "hot": false
+    },
     {
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 158,
+      "score": 267,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 153,
+      "score": 87,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 78,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 100,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "date": "2026-12-18",
+      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -28,39 +108,76 @@
       "hot": false
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "date": "2026-12-18",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "date": "2026-12-18",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "date": "2026-12-18",
+      "source": "Google AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "date": "2026-12-18",
       "source": "Hugging Face",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 442,
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18",
+      "source": "Hugging Face",
       "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 740,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 616,
-      "category": "model",
-      "hot": true
+      "hot": false
     },
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -91,33 +208,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "date": "2026-12-17",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "The Shrinking Half-Life of an Inference Advantage",
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 58,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 147,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 70,
       "category": "model",
       "hot": false
     },
@@ -186,7 +276,7 @@
       "hot": false
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "date": "2026-12-17",
       "source": "TechCrunch AI",
@@ -240,109 +330,33 @@
       "source": "Hugging Face",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date": "2026-12-16",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 493,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 621,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "date": "2026-12-16",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "date": "2026-12-16",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "date": "2026-12-16",
-      "source": "Google AI",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "date": "2026-12-16",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "date": "2026-12-16",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
-      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
-      "date": "2026-12-17",
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
+      "date": "2026-12-18",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
+      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
       "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
+      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
@@ -369,13 +383,6 @@
       "hot": false
     },
     {
-      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
-      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
-      "date": "2026-12-07",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
       "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
       "source": "pravo.by",
@@ -383,23 +390,16 @@
       "hot": false
     },
     {
+      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
+      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
+      "date": "2026-12-07",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
       "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
       "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
       "date": "2026-12-06",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
-      "date": "2026-12-04",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
-      "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     }
