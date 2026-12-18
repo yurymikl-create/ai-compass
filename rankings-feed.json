@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 22:31",
+  "last_updated": "2026-12-18 13:25",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -14,7 +14,13 @@
       "in_catalog": true
     },
     {
-      "name": "Muse Ember 1.1 (free) meta 22.4T tokens &gt;999% 4 DeepSeek V4.1 Flash",
+      "name": "Muse Ember 1.1 (free)",
+      "author": "meta",
+      "source": "OpenRouter",
+      "in_catalog": true
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
       "author": "deepseek",
       "source": "OpenRouter",
       "in_catalog": true
@@ -38,14 +44,14 @@
       "in_catalog": true
     },
     {
-      "name": "Kimi K3.1 Pro",
-      "author": "moonshotai",
+      "name": "Hy4 flash",
+      "author": "tencent",
       "source": "OpenRouter",
       "in_catalog": true
     },
     {
-      "name": "Hy4 flash",
-      "author": "tencent",
+      "name": "Kimi K3.1 Pro",
+      "author": "moonshotai",
       "source": "OpenRouter",
       "in_catalog": true
     },
@@ -68,16 +74,16 @@
       "in_catalog": true
     },
     {
+      "name": "NemoChonk-Nano-95B-A7B-Preview",
+      "author": "mistralai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "ACE-Music-V1-Flash",
       "author": "ACE-Music",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -86,8 +92,8 @@
       "in_catalog": true
     },
     {
-      "name": "NemoChonk-Nano-95B-A7B-Preview",
-      "author": "mistralai",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -104,38 +110,20 @@
       "in_catalog": false
     },
     {
+      "name": "NemoChonk-Flash-422B-A24B-Preview",
+      "author": "mistralai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "Ideogram-4.6-dev-Comfy",
       "author": "ideogram-ai",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Ideogram-4.6-dev",
-      "author": "ideogram-ai",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Dexter-1-0.8B",
-      "author": "SteelmanLabs",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Inkling-2-Mini-Base",
       "author": "thinkingmachines",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "LTX-2.5",
-      "author": "Lightricks",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "clef-2",
-      "author": "Cloudflare",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -146,20 +134,32 @@
       "in_catalog": false
     },
     {
+      "name": "LTX-2.5",
+      "author": "Lightricks",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Ideogram-4.6-dev",
+      "author": "ideogram-ai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "clef-2",
+      "author": "Cloudflare",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "DeepSeek-V4.1-Flash-1214-GGUF",
       "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Bilge-9B-base",
-      "author": "BILGEM-AI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Nanbeige4.3-3B",
-      "author": "Nanbeige",
+      "name": "Dexter-1-0.8B",
+      "author": "SteelmanLabs",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -170,20 +170,14 @@
       "in_catalog": true
     },
     {
+      "name": "FLiTo",
+      "author": "apple",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "author": "banyohavlusu23",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "author": "SC117",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "NemoChonk-Flash-422B-A24B-Preview",
-      "author": "mistralai",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -200,20 +194,26 @@
       "in_catalog": true
     },
     {
-      "name": "Unlimited-SVG",
-      "author": "baidu",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "cohere-transcribe-2.0",
-      "author": "CohereLabs",
+      "name": "Nanbeige4.3-3B",
+      "author": "Nanbeige",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
+      "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "author": "SC117",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "dust-research-v1-9b",
       "author": "Sandflow",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Bilge-9B-base",
+      "author": "BILGEM-AI",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -224,15 +224,39 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-Strata",
-      "author": "strata-engine",
+      "name": "Unlimited-SVG",
+      "author": "baidu",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Inkling-2-Mini",
-      "author": "thinkingmachines",
+      "name": "Gemma-4-31B-Persona-Voice-GGUF",
+      "author": "ego-ai",
       "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "cohere-transcribe-2.0",
+      "author": "CohereLabs",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Kimi K3.1 Pro (High)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
+    },
+    {
+      "name": "Inkling Interaction",
+      "author": "",
+      "source": "Artificial Analysis",
       "in_catalog": false
     },
     {
@@ -288,24 +312,6 @@
       "author": "",
       "source": "Artificial Analysis",
       "in_catalog": true
-    },
-    {
-      "name": "GPT-6.3 Astra (Xhigh)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
-    },
-    {
-      "name": "GPT-6.3 Astra (Persistent)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4 35B A3B (Non-reasoning)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
     }
   ],
   "auto_added": [],
@@ -357,13 +363,6 @@
       "rank": null
     },
     {
-      "name": "clef-2",
-      "author": "Cloudflare",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/Cloudflare/clef-2",
-      "rank": null
-    },
-    {
       "name": "loyal-6gb",
       "author": "LoyalAI",
       "source": "Hugging Face",
@@ -371,10 +370,10 @@
       "rank": null
     },
     {
-      "name": "Bilge-9B-base",
-      "author": "BILGEM-AI",
+      "name": "clef-2",
+      "author": "Cloudflare",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
       "rank": null
     },
     {
@@ -389,6 +388,13 @@
       "author": "Sandflow",
       "source": "Hugging Face",
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "rank": null
+    },
+    {
+      "name": "Bilge-9B-base",
+      "author": "BILGEM-AI",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "rank": null
     }
   ],
@@ -4579,6 +4585,389 @@
           "author": "Sandflow",
           "source": "Hugging Face",
           "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "rank": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "top": [
+        {
+          "name": "DeepSeek V4.1 Flash",
+          "author": "deepseek",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "DeepSeek V4.1 Flash",
+          "author": "deepseek",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "Muse Ember 1.1 (free)",
+          "author": "meta",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "DeepSeek V4.1 Flash",
+          "author": "deepseek",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "GLM 5.3 Flash",
+          "author": "z-ai",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "Claude Opus 5.5",
+          "author": "anthropic",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "GPT-6 Luna",
+          "author": "openai",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "Hy4 flash",
+          "author": "tencent",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "Kimi K3.1 Pro",
+          "author": "moonshotai",
+          "source": "OpenRouter",
+          "in_catalog": true
+        },
+        {
+          "name": "Jev 1.13",
+          "author": "typesafe",
+          "source": "OpenRouter",
+          "in_catalog": false
+        },
+        {
+          "name": "DeepSeek-V4.1-Flash-1214",
+          "author": "deepseek-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Qwen4-35B-A3B",
+          "author": "Qwen",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "NemoChonk-Nano-95B-A7B-Preview",
+          "author": "mistralai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "ACE-Music-V1-Flash",
+          "author": "ACE-Music",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Qwen4-35B-A3B-GGUF",
+          "author": "unsloth",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Swift-Qwen4-35B-A3B",
+          "author": "ukisai",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "NemoChonk-Flash-422B-A24B-Preview",
+          "author": "mistralai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Ideogram-4.6-dev-Comfy",
+          "author": "ideogram-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Inkling-2-Mini-Base",
+          "author": "thinkingmachines",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "LTX-2.5",
+          "author": "Lightricks",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Ideogram-4.6-dev",
+          "author": "ideogram-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "clef-2",
+          "author": "Cloudflare",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "DeepSeek-V4.1-Flash-1214-GGUF",
+          "author": "unsloth",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Dexter-1-0.8B",
+          "author": "SteelmanLabs",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
+          "author": "OpenUncensored",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "FLiTo",
+          "author": "apple",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "author": "banyohavlusu23",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "realtime1-mini-thinker",
+          "author": "fishaudio",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Nanbeige4.3-3B",
+          "author": "Nanbeige",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "author": "SC117",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Bilge-9B-base",
+          "author": "BILGEM-AI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ukisai",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Unlimited-SVG",
+          "author": "baidu",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Gemma-4-31B-Persona-Voice-GGUF",
+          "author": "ego-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "cohere-transcribe-2.0",
+          "author": "CohereLabs",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Kimi K3.1 Pro (High)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1214 (High)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "Inkling Interaction",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": false
+        },
+        {
+          "name": "Mistral 5 Flash (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "Mistral 5 Nano (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1214 (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "Nex N3-Flash-Preview (max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": false
+        },
+        {
+          "name": "Beam 2.0 (Pre-RL Checkpoint)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": false
+        },
+        {
+          "name": "GPT-6.3 Astra (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "GPT-6.3 Astra (Low)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "GPT-6.3 Astra (Medium)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "GPT-6.3 Astra (High)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        }
+      ],
+      "auto_added": [],
+      "candidates": [
+        {
+          "name": "Jev 1.13",
+          "author": "typesafe",
+          "source": "OpenRouter",
+          "url": "https://openrouter.ai/rankings",
+          "rank": 10
+        },
+        {
+          "name": "Nex N3-Flash-Preview",
+          "author": "",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/",
+          "rank": null
+        },
+        {
+          "name": "Beam 2.0",
+          "author": "",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/",
+          "rank": null
+        },
+        {
+          "name": "Swift-Qwen4-35B-A3B",
+          "author": "ukisai",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+          "rank": null
+        },
+        {
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "rank": null
+        },
+        {
+          "name": "clef-2",
+          "author": "Cloudflare",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "rank": null
+        },
+        {
+          "name": "Nanbeige4.3-3B",
+          "author": "Nanbeige",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "rank": null
+        },
+        {
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "rank": null
+        },
+        {
+          "name": "Bilge-9B-base",
+          "author": "BILGEM-AI",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
           "rank": null
         }
       ]
