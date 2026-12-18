@@ -1,12 +1,55 @@
 {
-  "last_updated": "2026-12-17 22:06",
+  "last_updated": "2026-12-18 12:47",
   "news": [
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 158,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 153,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "date": "2026-12-18",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18",
+      "source": "Hugging Face",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "Hacker News",
+      "date": "2026-12-17",
+      "score": 442,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "url": "https://news.ycombinator.com/item?id=50933107",
       "source": "Hacker News",
       "date": "2026-12-17",
-      "score": 658,
+      "score": 740,
       "category": "model",
       "hot": true
     },
@@ -15,7 +58,7 @@
       "url": "https://www.anthropic.com/conjectures",
       "source": "Hacker News",
       "date": "2026-12-17",
-      "score": 388,
+      "score": 616,
       "category": "model",
       "hot": true
     },
@@ -52,11 +95,11 @@
       "hot": false
     },
     {
-      "title": "New Mistral Model",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
       "source": "Hacker News",
       "date": "2026-12-17",
-      "score": 125,
+      "score": 58,
       "category": "model",
       "hot": false
     },
@@ -65,25 +108,16 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "Hacker News",
       "date": "2026-12-17",
-      "score": 89,
+      "score": 147,
       "category": "model",
       "hot": false
     },
     {
-      "title": "The Shrinking Half-Life of an Inference Advantage",
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
       "source": "Hacker News",
       "date": "2026-12-17",
-      "score": 46,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "source": "Hacker News",
-      "date": "2026-12-17",
-      "score": 40,
+      "score": 70,
       "category": "model",
       "hot": false
     },
@@ -106,6 +140,14 @@
     {
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
@@ -216,14 +258,6 @@
       "hot": false
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "date": "2026-12-16",
@@ -232,20 +266,10 @@
       "hot": true
     },
     {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "Hacker News",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "date": "2026-12-16",
-      "score": 590,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 607,
+      "source": "Google DeepMind",
       "category": "model",
       "hot": true
     },
@@ -254,7 +278,16 @@
       "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
       "date": "2026-12-16",
-      "score": 471,
+      "score": 493,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "date": "2026-12-16",
+      "score": 621,
       "category": "model",
       "hot": true
     },
@@ -291,41 +324,8 @@
       "hot": false
     },
     {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "source": "Hacker News",
-      "date": "2026-12-16",
-      "score": 173,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "date": "2026-12-16",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "date": "2026-12-16",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "date": "2026-12-16",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "date": "2026-12-16",
       "source": "The Verge",
       "category": "model",
@@ -334,15 +334,15 @@
   ],
   "regulation": [
     {
-      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
-      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
+      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
-      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
@@ -369,17 +369,17 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
-      "hot": false
-    },
-    {
       "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
       "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
       "date": "2026-12-07",
       "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07",
       "hot": false
     },
     {
@@ -390,15 +390,15 @@
       "hot": false
     },
     {
-      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
-      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
+      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Залесский",
-      "url": "https://belta.by/society/view/kakie-vozmozhnosti-otkroet-dlja-juridicheskoj-sfery-vnedrenie-tehnologij-ii-rasskazal-zalesskij-814014-2026/",
+      "title": "В Китае предлагают этические требования для производителей человекоподобных роботов",
+      "url": "https://belta.by/tech/view/v-kitae-predlagajut-eticheskie-trebovanija-dlja-proizvoditelej-chelovekopodobnyh-robotov-814122-2026/",
       "date": "2026-12-04",
       "source": "БелТА",
       "hot": false
