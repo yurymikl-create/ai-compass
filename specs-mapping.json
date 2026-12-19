@@ -209,6 +209,16 @@
       "openrouter": null,
       "match": "none",
       "why": "Auto-added from the rankings feed; no stable OpenRouter row to read yet."
+    },
+    "jamba-ai21-labs": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Auto-added from the rankings feed; no stable OpenRouter row to read yet."
+    },
+    "pangu-huawei": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Auto-added from the rankings feed; no stable OpenRouter row to read yet."
     }
   }
 }
