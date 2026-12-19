@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18 21:59",
+  "last_updated": "2026-12-19 12:09",
   "news": [
     {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 501,
+      "score": 529,
       "category": "model",
       "hot": true
     },
@@ -15,34 +15,43 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 344,
+      "score": 445,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 487,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 690,
       "category": "model",
       "hot": true
     },
     {
       "title": "Gemini Helium",
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 82,
+      "score": 725,
       "category": "model",
-      "hot": false
+      "hot": true
     },
     {
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 120,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 44,
+      "score": 289,
       "category": "model",
       "hot": false
     },
@@ -51,25 +60,7 @@
       "url": "https://www.gr.inc/releases/relic",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 135,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 267,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 87,
+      "score": 146,
       "category": "model",
       "hot": false
     },
@@ -78,7 +69,7 @@
       "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 78,
+      "score": 88,
       "category": "model",
       "hot": false
     },
@@ -87,7 +78,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 100,
+      "score": 179,
       "category": "model",
       "hot": false
     },
@@ -124,6 +115,22 @@
       "hot": false
     },
     {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "date": "2026-12-18",
+      "source": "TechCrunch AI",
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "date": "2026-12-18",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "date": "2026-12-18",
@@ -132,8 +139,32 @@
       "hot": false
     },
     {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "date": "2026-12-18",
       "source": "OpenAI",
       "category": "model",
@@ -204,6 +235,14 @@
       "hot": true
     },
     {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "2026-12-17",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "date": "2026-12-17",
@@ -240,22 +279,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "date": "2026-12-17",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -306,37 +329,13 @@
       "source": "Google AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "date": "2026-12-17",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "date": "2026-12-17",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
+      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
+      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -348,15 +347,22 @@
       "hot": false
     },
     {
-      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
-      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
-      "date": "2026-12-17",
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
       "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
@@ -383,13 +389,6 @@
       "hot": false
     },
     {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
-      "hot": false
-    },
-    {
       "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
       "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
       "date": "2026-12-07",
@@ -397,10 +396,10 @@
       "hot": false
     },
     {
-      "title": "\"Идеальный собеседник\" с темной стороной: чем опасна зависимость от нейросетей",
-      "url": "https://belta.by/society/view/idealnyj-sobesednik-s-temnoj-storonoj-chem-opasna-zavisimost-ot-nejrosetej-814244-2026/",
-      "date": "2026-12-06",
-      "source": "БелТА",
+      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
+      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
+      "source": "pravo.by",
+      "date": "2026-12-07",
       "hot": false
     }
   ]
