@@ -1,39 +1,81 @@
 {
-  "last_updated": "2026-12-19 12:09",
+  "last_updated": "2026-12-19 21:19",
   "news": [
     {
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 529,
+      "date": "2026-12-19",
+      "score": 711,
       "category": "model",
       "hot": true
     },
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 445,
+      "date": "2026-12-19",
+      "score": 1548,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 487,
+      "date": "2026-12-19",
+      "score": 1339,
       "category": "model",
       "hot": true
+    },
+    {
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "source": "Hacker News",
+      "date": "2026-12-19",
+      "score": 72,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "date": "2026-12-19",
+      "score": 42,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "date": "2026-12-19",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "date": "2026-12-19",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "date": "2026-12-19",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 690,
+      "score": 789,
       "category": "model",
       "hot": true
     },
@@ -42,49 +84,39 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 725,
+      "score": 803,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 289,
+      "score": 468,
       "category": "model",
-      "hot": false
+      "hot": true
     },
     {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 146,
+      "score": 552,
       "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 88,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 179,
-      "category": "model",
-      "hot": false
+      "hot": true
     },
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-18",
       "source": "The Verge",
       "category": "model",
@@ -235,24 +267,16 @@
       "hot": true
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
@@ -283,14 +307,6 @@
       "hot": false
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "date": "2026-12-17",
@@ -313,22 +329,6 @@
       "source": "Google AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "date": "2026-12-17",
-      "source": "Google AI",
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "date": "2026-12-17",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
@@ -340,9 +340,9 @@
       "hot": false
     },
     {
-      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
-      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
-      "date": "2026-12-18",
+      "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
+      "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -354,15 +354,22 @@
       "hot": false
     },
     {
-      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
-      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
-      "date": "2026-12-17",
+      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
+      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
       "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
+      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
@@ -385,13 +392,6 @@
       "title": "НАБУ сообщило о масштабной утечке персональных данных сотрудников и их родственников",
       "url": "https://belta.by/world/view/nabu-soobschilo-o-masshtabnoj-utechke-personalnyh-dannyh-sotrudnikov-i-ih-rodstvennikov-815198-2026/",
       "date": "2026-12-11",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "\"Вывести подготовку кадров на новый уровень\". В минском колледже открылась уникальная лаборатория ИИ",
-      "url": "https://belta.by/regions/view/vyvesti-podgotovku-kadrov-na-novyj-uroven-v-minskom-kolledzhe-otkrylas-unikalnaja-laboratorija-ii-814412-2026/",
-      "date": "2026-12-07",
       "source": "БелТА",
       "hot": false
     },
