@@ -1,6 +1,33 @@
 {
-  "last_updated": "2026-12-20 12:18",
+  "last_updated": "2026-12-20 21:37",
   "news": [
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 64,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 133,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 81,
+      "category": "model",
+      "hot": false
+    },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -10,20 +37,36 @@
       "hot": false
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 784,
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "date": "2026-12-20",
+      "source": "TechCrunch AI",
       "category": "model",
-      "hot": true
+      "hot": false
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "date": "2026-12-20",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 420,
+      "score": 438,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News",
+      "date": "2026-12-19",
+      "score": 806,
       "category": "model",
       "hot": true
     },
@@ -32,16 +75,7 @@
       "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 1958,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 2529,
+      "score": 2066,
       "category": "model",
       "hot": true
     },
@@ -50,8 +84,17 @@
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 815,
+      "score": 948,
       "category": "platform",
+      "hot": true
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "date": "2026-12-19",
+      "score": 2828,
+      "category": "model",
       "hot": true
     },
     {
@@ -59,7 +102,7 @@
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 83,
+      "score": 90,
       "category": "model",
       "hot": false
     },
@@ -88,38 +131,11 @@
       "hot": false
     },
     {
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 546,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 805,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 818,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 572,
+      "score": 579,
       "category": "model",
       "hot": true
     },
@@ -260,14 +276,6 @@
       "hot": false
     },
     {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "date": "2026-12-17",
@@ -284,8 +292,8 @@
       "hot": true
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
@@ -300,8 +308,8 @@
       "hot": false
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
@@ -322,21 +330,20 @@
       "source": "The Verge",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
-      "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
-      "date": "2026-12-19",
+      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
+      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
+      "date": "2026-12-20",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
+      "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
+      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
@@ -348,9 +355,9 @@
       "hot": false
     },
     {
-      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
-      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
-      "date": "2026-12-18",
+      "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
+      "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -362,15 +369,22 @@
       "hot": false
     },
     {
-      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
-      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
-      "date": "2026-12-17",
+      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
+      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
       "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
+      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
@@ -387,20 +401,6 @@
       "url": "https://belta.by/world/view/ft-dialog-mezhdu-ssha-i-kitaem-po-iskusstvennomu-intellektu-zashel-v-tupik-815348-2026/",
       "date": "2026-12-13",
       "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "НАБУ сообщило о масштабной утечке персональных данных сотрудников и их родственников",
-      "url": "https://belta.by/world/view/nabu-soobschilo-o-masshtabnoj-utechke-personalnyh-dannyh-sotrudnikov-i-ih-rodstvennikov-815198-2026/",
-      "date": "2026-12-11",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Какие возможности откроет для юридической сферы внедрение технологий ИИ, рассказал Кирилл Залесский 4 декабря 2026",
-      "url": "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/december/96135/",
-      "source": "pravo.by",
-      "date": "2026-12-07",
       "hot": false
     }
   ]
