@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 12:54",
+  "last_updated": "2026-12-20 21:57",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -92,8 +92,20 @@
       "in_catalog": true
     },
     {
-      "name": "ACE-Music-V1-Flash",
-      "author": "ACE-Music",
+      "name": "FLiTo",
+      "author": "apple",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -104,20 +116,14 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "FLiTo",
-      "author": "apple",
+      "name": "ACE-Music-V1-Flash",
+      "author": "ACE-Music",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
+      "name": "Muse-Glimmer-1.5-30B-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -128,20 +134,20 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "author": "nvidia",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GGUF",
-      "author": "unsloth",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "DeepSeek-V4.1-Flash-1214-GGUF",
       "author": "unsloth",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -152,28 +158,10 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "author": "banyohavlusu23",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Ideogram-4.6-dev-Comfy",
-      "author": "ideogram-ai",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "realtime1-mini-thinker",
       "author": "fishaudio",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-      "author": "nvidia",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
@@ -188,10 +176,10 @@
       "in_catalog": false
     },
     {
-      "name": "Dexter-1-0.8B",
-      "author": "SteelmanLabs",
+      "name": "Ideogram-4.6-dev-Comfy",
+      "author": "ideogram-ai",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
@@ -200,8 +188,8 @@
       "in_catalog": false
     },
     {
-      "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "author": "nvidia",
+      "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "author": "banyohavlusu23",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -212,10 +200,16 @@
       "in_catalog": false
     },
     {
-      "name": "Ideogram-4.6-dev",
-      "author": "ideogram-ai",
+      "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "author": "nvidia",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "Dexter-1-0.8B",
+      "author": "SteelmanLabs",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "Relic-Y2K-20B-Chat",
@@ -224,10 +218,10 @@
       "in_catalog": false
     },
     {
-      "name": "Swift-Qwen4-35B-A3B",
-      "author": "ukisai",
+      "name": "Muse-Glimmer-1.5-30B-GGUF",
+      "author": "meta-models",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "caramel-2",
@@ -236,8 +230,14 @@
       "in_catalog": false
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GGUF",
-      "author": "meta-models",
+      "name": "Ideogram-4.6-dev",
+      "author": "ideogram-ai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Mistral-5-Nano-Basalt",
+      "author": "jesdga",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -366,13 +366,6 @@
       "author": "GeneralReasoning",
       "source": "Hugging Face",
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-      "rank": null
-    },
-    {
-      "name": "Swift-Qwen4-35B-A3B",
-      "author": "ukisai",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "rank": null
     },
     {
@@ -5407,8 +5400,20 @@
           "in_catalog": true
         },
         {
-          "name": "ACE-Music-V1-Flash",
-          "author": "ACE-Music",
+          "name": "FLiTo",
+          "author": "apple",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -5419,20 +5424,14 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "FLiTo",
-          "author": "apple",
+          "name": "ACE-Music-V1-Flash",
+          "author": "ACE-Music",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
+          "name": "Muse-Glimmer-1.5-30B-GGUF",
+          "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -5443,20 +5442,20 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+          "author": "nvidia",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-GGUF",
-          "author": "unsloth",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "DeepSeek-V4.1-Flash-1214-GGUF",
           "author": "unsloth",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -5467,28 +5466,10 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "author": "banyohavlusu23",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Ideogram-4.6-dev-Comfy",
-          "author": "ideogram-ai",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "realtime1-mini-thinker",
           "author": "fishaudio",
           "source": "Hugging Face",
           "in_catalog": false
-        },
-        {
-          "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-          "author": "nvidia",
-          "source": "Hugging Face",
-          "in_catalog": true
         },
         {
           "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
@@ -5503,10 +5484,10 @@
           "in_catalog": false
         },
         {
-          "name": "Dexter-1-0.8B",
-          "author": "SteelmanLabs",
+          "name": "Ideogram-4.6-dev-Comfy",
+          "author": "ideogram-ai",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
@@ -5515,8 +5496,8 @@
           "in_catalog": false
         },
         {
-          "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-          "author": "nvidia",
+          "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "author": "banyohavlusu23",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -5527,10 +5508,16 @@
           "in_catalog": false
         },
         {
-          "name": "Ideogram-4.6-dev",
-          "author": "ideogram-ai",
+          "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "author": "nvidia",
           "source": "Hugging Face",
           "in_catalog": true
+        },
+        {
+          "name": "Dexter-1-0.8B",
+          "author": "SteelmanLabs",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "Relic-Y2K-20B-Chat",
@@ -5539,10 +5526,10 @@
           "in_catalog": false
         },
         {
-          "name": "Swift-Qwen4-35B-A3B",
-          "author": "ukisai",
+          "name": "Muse-Glimmer-1.5-30B-GGUF",
+          "author": "meta-models",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "caramel-2",
@@ -5551,8 +5538,14 @@
           "in_catalog": false
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-GGUF",
-          "author": "meta-models",
+          "name": "Ideogram-4.6-dev",
+          "author": "ideogram-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Mistral-5-Nano-Basalt",
+          "author": "jesdga",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -5658,13 +5651,6 @@
           "author": "GeneralReasoning",
           "source": "Hugging Face",
           "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-          "rank": null
-        },
-        {
-          "name": "Swift-Qwen4-35B-A3B",
-          "author": "ukisai",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
           "rank": null
         },
         {
