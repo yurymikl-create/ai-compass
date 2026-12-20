@@ -1,21 +1,29 @@
 {
-  "last_updated": "2026-12-19 21:19",
+  "last_updated": "2026-12-20 12:18",
   "news": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "date": "2026-12-20",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
     {
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 711,
+      "score": 784,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 1548,
+      "score": 420,
       "category": "model",
       "hot": true
     },
@@ -24,25 +32,34 @@
       "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 1339,
+      "score": 1958,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 72,
+      "score": 2529,
       "category": "model",
-      "hot": false
+      "hot": true
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "date": "2026-12-19",
+      "score": 815,
+      "category": "platform",
+      "hot": true
     },
     {
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "Hacker News",
       "date": "2026-12-19",
-      "score": 42,
+      "score": 83,
       "category": "model",
       "hot": false
     },
@@ -71,11 +88,20 @@
       "hot": false
     },
     {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "date": "2026-12-18",
+      "score": 546,
+      "category": "model",
+      "hot": true
+    },
+    {
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 789,
+      "score": 805,
       "category": "model",
       "hot": true
     },
@@ -84,16 +110,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 803,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 468,
+      "score": 818,
       "category": "model",
       "hot": true
     },
@@ -102,7 +119,7 @@
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
       "date": "2026-12-18",
-      "score": 552,
+      "score": 572,
       "category": "model",
       "hot": true
     },
@@ -267,8 +284,8 @@
       "hot": true
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
@@ -283,8 +300,8 @@
       "hot": false
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "date": "2026-12-17",
       "source": "The Verge",
       "category": "model",
@@ -313,32 +330,9 @@
       "source": "TechCrunch AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "date": "2026-12-17",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
-    {
-      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
-      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
-      "date": "2026-12-19",
-      "source": "БелТА",
-      "hot": false
-    },
     {
       "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
       "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
@@ -347,9 +341,9 @@
       "hot": false
     },
     {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
+      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
+      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -361,15 +355,22 @@
       "hot": false
     },
     {
-      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
-      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
-      "date": "2026-12-17",
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
       "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
