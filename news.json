@@ -1,36 +1,178 @@
 {
-  "last_updated": "2026-12-20 21:37",
+  "last_updated": "2026-12-21 15:24",
   "news": [
     {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "source": "Hacker News",
-      "date": "2026-12-20",
-      "score": 64,
+      "date": "2026-12-21",
+      "score": 878,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
+      "source": "Hacker News",
+      "date": "2026-12-21",
+      "score": 199,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
       "source": "Hacker News",
-      "date": "2026-12-20",
-      "score": 133,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "date": "2026-12-20",
-      "score": 81,
+      "date": "2026-12-21",
+      "score": 62,
       "category": "model",
       "hot": false
     },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "date": "2026-12-21",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-21",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "date": "2026-12-21",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 1599,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 1621,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 826,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 472,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "What models do when humanity disappears",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 111,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "source": "Hacker News",
+      "date": "2026-12-20",
+      "score": 153,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "date": "2026-12-20",
       "source": "The Verge",
       "category": "model",
@@ -53,64 +195,19 @@
       "hot": false
     },
     {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 438,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 806,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 2066,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 948,
-      "category": "platform",
-      "hot": true
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 2828,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 90,
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "2026-12-20",
+      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "url": "https://goodrag.design/",
+      "source": "Hacker News",
       "date": "2026-12-19",
-      "source": "The Verge",
+      "score": 53,
       "category": "model",
       "hot": false
     },
@@ -131,15 +228,6 @@
       "hot": false
     },
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "Hacker News",
-      "date": "2026-12-18",
-      "score": 579,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "date": "2026-12-18",
@@ -152,30 +240,6 @@
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-18",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "date": "2026-12-18",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "date": "2026-12-18",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "date": "2026-12-18",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -212,14 +276,6 @@
       "hot": false
     },
     {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "date": "2026-12-18",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
       "date": "2026-12-18",
@@ -230,6 +286,14 @@
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "date": "2026-12-18",
       "source": "OpenAI",
       "category": "model",
@@ -266,77 +330,13 @@
       "source": "Hugging Face",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "date": "2026-12-18",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "date": "2026-12-17",
-      "source": "NVIDIA",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "date": "2026-12-17",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "date": "2026-12-17",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "date": "2026-12-17",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "date": "2026-12-17",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "date": "2026-12-17",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
-      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
-      "date": "2026-12-20",
+      "title": "Беларусь формирует собственную модель роботизации, не копирующую чужие - аналитик",
+      "url": "https://belta.by/society/view/belarus-formiruet-sobstvennuju-model-robotizatsii-ne-kopirujuschuju-chuzhie-analitik-816653-2026/",
+      "date": "2026-12-21",
       "source": "БелТА",
       "hot": false
     },
@@ -348,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
-      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
-      "date": "2026-12-19",
+      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
+      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
+      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
@@ -362,9 +362,9 @@
       "hot": false
     },
     {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
+      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
+      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -376,9 +376,9 @@
       "hot": false
     },
     {
-      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
-      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
-      "date": "2026-12-17",
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
@@ -390,16 +390,16 @@
       "hot": false
     },
     {
-      "title": "В Евросоюзе предупредили о предстоящих на Новый год кибератаках с использованием ИИ",
-      "url": "https://belta.by/world/view/v-evrosojuze-predupredili-o-predstojaschih-na-novyj-god-kiberatakah-s-ispolzovaniem-ii-815938-2026/",
-      "date": "2026-12-16",
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "FT: диалог между США и Китаем по искусственному интеллекту зашел в тупик",
-      "url": "https://belta.by/world/view/ft-dialog-mezhdu-ssha-i-kitaem-po-iskusstvennomu-intellektu-zashel-v-tupik-815348-2026/",
-      "date": "2026-12-13",
+      "title": "В Евросоюзе предупредили о предстоящих на Новый год кибератаках с использованием ИИ",
+      "url": "https://belta.by/world/view/v-evrosojuze-predupredili-o-predstojaschih-na-novyj-god-kiberatakah-s-ispolzovaniem-ii-815938-2026/",
+      "date": "2026-12-16",
       "source": "БелТА",
       "hot": false
     }
