@@ -1,72 +1,115 @@
 {
-  "last_updated": "2026-12-22 14:01",
+  "last_updated": "2026-12-22 23:07",
   "news": [
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 604,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 663,
+      "score": 1236,
       "category": "model",
       "hot": true
     },
     {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 736,
-      "category": "platform",
-      "hot": true
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Hacker News",
-      "date": "2026-12-22",
-      "score": 882,
+      "score": 149,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 663,
+      "score": 1180,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 1051,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "With models later than Claude 5.5, structured outputs might never match schema",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "source": "Hacker News",
-      "date": "2026-12-22",
-      "score": 56,
+      "score": 140,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 109,
-      "category": "tool",
+      "score": 237,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 168,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 59,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 114,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 194,
+      "category": "model",
       "hot": false
     },
     {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -81,22 +124,60 @@
       "hot": false
     },
     {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "source": "Hacker News",
-      "date": "2026-12-21",
-      "score": 178,
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "date": "2026-12-22",
+      "source": "TechCrunch AI",
       "category": "model",
-      "hot": true
+      "hot": false
     },
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News",
-      "date": "2026-12-21",
-      "score": 842,
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "date": "2026-12-22",
+      "source": "TechCrunch AI",
       "category": "model",
-      "hot": true
+      "hot": false
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-22",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date": "2026-12-22",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "date": "2026-12-22",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-22",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-22",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -107,19 +188,18 @@
       "hot": true
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "source": "Hacker News",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-21",
-      "score": 101,
+      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -136,14 +216,6 @@
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "date": "2026-12-21",
       "source": "BAIR",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "date": "2026-12-21",
-      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -184,30 +256,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "date": "2026-12-21",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "date": "2026-12-21",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "date": "2026-12-21",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "date": "2026-12-21",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -282,54 +330,6 @@
       "source": "OpenAI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "date": "2026-12-21",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "date": "2026-12-21",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "date": "2026-12-21",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "date": "2026-12-21",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "date": "2026-12-20",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "date": "2026-12-18",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
@@ -348,13 +348,6 @@
       "hot": false
     },
     {
-      "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
-      "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
-      "date": "2026-12-20",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
       "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
       "date": "2026-12-20",
@@ -362,9 +355,9 @@
       "hot": false
     },
     {
-      "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
-      "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
-      "date": "2026-12-19",
+      "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
+      "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
+      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
@@ -376,9 +369,9 @@
       "hot": false
     },
     {
-      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
-      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
-      "date": "2026-12-18",
+      "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
+      "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -390,15 +383,22 @@
       "hot": false
     },
     {
-      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
-      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
-      "date": "2026-12-17",
+      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
+      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
       "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
+      "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
