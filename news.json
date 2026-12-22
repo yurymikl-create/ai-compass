@@ -1,30 +1,91 @@
 {
-  "last_updated": "2026-12-22 00:36",
+  "last_updated": "2026-12-22 14:01",
   "news": [
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "Hacker News",
-      "date": "2026-12-21",
-      "score": 325,
+      "date": "2026-12-22",
+      "score": 663,
       "category": "model",
       "hot": true
     },
     {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
       "source": "Hacker News",
-      "date": "2026-12-21",
-      "score": 520,
+      "date": "2026-12-22",
+      "score": 736,
+      "category": "platform",
+      "hot": true
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 882,
       "category": "model",
       "hot": true
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 663,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 1051,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 56,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 109,
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "date": "2026-12-22",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "source": "Hacker News",
       "date": "2026-12-21",
-      "score": 99,
+      "score": 178,
       "category": "model",
       "hot": true
     },
@@ -33,7 +94,7 @@
       "url": "https://commontraces.org/",
       "source": "Hacker News",
       "date": "2026-12-21",
-      "score": 348,
+      "score": 842,
       "category": "model",
       "hot": true
     },
@@ -46,20 +107,19 @@
       "hot": true
     },
     {
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "source": "Hacker News",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-21",
-      "score": 42,
+      "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
       "source": "Hacker News",
       "date": "2026-12-21",
-      "score": 67,
+      "score": 101,
       "category": "model",
       "hot": false
     },
@@ -76,14 +136,6 @@
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "date": "2026-12-21",
       "source": "BAIR",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "date": "2026-12-21",
-      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -132,14 +184,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "date": "2026-12-21",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "date": "2026-12-21",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -224,6 +268,14 @@
       "hot": false
     },
     {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "date": "2026-12-21",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
       "date": "2026-12-21",
@@ -264,46 +316,10 @@
       "hot": false
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "date": "2026-12-20",
-      "score": 1630,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "source": "Hacker News",
-      "date": "2026-12-20",
-      "score": 1703,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "source": "Hacker News",
-      "date": "2026-12-20",
-      "score": 561,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "date": "2026-12-20",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "url": "https://goodrag.design/",
-      "source": "Hacker News",
-      "date": "2026-12-19",
-      "score": 126,
       "category": "model",
       "hot": false
     },
@@ -314,36 +330,20 @@
       "source": "The Verge",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "date": "2026-12-18",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "date": "2026-12-18",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Беларусь формирует собственную модель роботизации, не копирующую чужие - аналитик",
-      "url": "https://belta.by/society/view/belarus-formiruet-sobstvennuju-model-robotizatsii-ne-kopirujuschuju-chuzhie-analitik-816653-2026/",
-      "date": "2026-12-21",
+      "title": "Китай разработает не менее 100 стандартов для человекоподобных роботов к 2028 году",
+      "url": "https://belta.by/tech/view/kitaj-razrabotaet-ne-menee-100-standartov-dlja-chelovekopodobnyh-robotov-k-2028-godu-816802-2026/",
+      "date": "2026-12-22",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
-      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
-      "date": "2026-12-20",
+      "title": "Беларусь формирует собственную модель роботизации, не копирующую чужие - аналитик",
+      "url": "https://belta.by/society/view/belarus-formiruet-sobstvennuju-model-robotizatsii-ne-kopirujuschuju-chuzhie-analitik-816653-2026/",
+      "date": "2026-12-21",
       "source": "БелТА",
       "hot": false
     },
@@ -355,9 +355,9 @@
       "hot": false
     },
     {
-      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
-      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
-      "date": "2026-12-19",
+      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
+      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
+      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
@@ -369,9 +369,9 @@
       "hot": false
     },
     {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
+      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
+      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -383,9 +383,9 @@
       "hot": false
     },
     {
-      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
-      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
-      "date": "2026-12-17",
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
@@ -397,9 +397,9 @@
       "hot": false
     },
     {
-      "title": "В Евросоюзе предупредили о предстоящих на Новый год кибератаках с использованием ИИ",
-      "url": "https://belta.by/world/view/v-evrosojuze-predupredili-o-predstojaschih-na-novyj-god-kiberatakah-s-ispolzovaniem-ii-815938-2026/",
-      "date": "2026-12-16",
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
+      "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
     }
