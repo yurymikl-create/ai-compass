@@ -219,6 +219,11 @@
       "openrouter": null,
       "match": "none",
       "why": "Auto-added from the rankings feed; no stable OpenRouter row to read yet."
+    },
+    "seed-oss-bytedance": {
+      "openrouter": null,
+      "match": "none",
+      "why": "Auto-added from the rankings feed; no stable OpenRouter row to read yet."
     }
   }
 }

@@ -107,6 +107,7 @@
     "InternLM (Shanghai AI Lab)": "internlm-shanghai-ai-lab",
     "Particle (Particle-1)": "particle-particle-1",
     "Jamba (AI21 Labs)": "jamba-ai21-labs",
-    "Pangu (Huawei)": "pangu-huawei"
+    "Pangu (Huawei)": "pangu-huawei",
+    "Seed-OSS (ByteDance)": "seed-oss-bytedance"
   }
 }

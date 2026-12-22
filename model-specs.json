@@ -2,10 +2,10 @@
   "generated_at": "2026-12-21T13:53:52Z",
   "source": "https://openrouter.ai/api/v1/models",
   "counts": {
-    "total": 43,
+    "total": 44,
     "mapped": 20,
     "missing": 0,
-    "unmapped": 23
+    "unmapped": 24
   },
   "missing": [],
   "services": {
