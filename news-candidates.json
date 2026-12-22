@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-21 15:24",
+  "last_updated": "2026-12-22 00:37",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Anthropic",
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "date": "2026-12-21",
+      "reason": "launch wording in a vendor headline"
+    },
+    {
+      "vendor": "Anthropic",
+      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21",
+      "reason": "launch wording in a vendor headline"
+    },
     {
       "vendor": "OpenAI",
       "headline": "OpenAI Voyager announced",
