@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 15:22",
+  "last_updated": "2026-12-22 23:34",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash 1214 deepseek 121T tokens &gt;999% 2 DeepSeek V4.1 Flash",
@@ -62,14 +62,14 @@
       "in_catalog": true
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214",
-      "author": "deepseek-ai",
+      "name": "Muse-Glimmer-1.5-30B",
+      "author": "meta-models",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Muse-Glimmer-1.5-30B",
-      "author": "meta-models",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "author": "deepseek-ai",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -110,16 +110,16 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "author": "AtomicChat",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "LTX-2.5",
@@ -140,26 +140,14 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "dust-research-v1-9b",
-      "author": "Sandflow",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
       "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "author": "nvidia",
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -188,10 +176,28 @@
       "in_catalog": false
     },
     {
+      "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "author": "nvidia",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "Mistral-5-Nano-Basalt",
       "author": "jesdga",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "dust-research-v1-9b",
+      "author": "Sandflow",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
@@ -206,12 +212,6 @@
       "in_catalog": false
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-GGUF",
-      "author": "unsloth",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "SmolSwarm-9B",
       "author": "HuggingFaceSwarms",
       "source": "Hugging Face",
@@ -224,25 +224,25 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "author": "nvidia",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "Comfy-Tatami",
+      "author": "Comfy-Org",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Kimi K3.2 Flash",
+      "name": "Chotu-TTS-v0.3",
+      "author": "KingNish",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Kimi K3.2 Flash (Max)",
       "author": "",
       "source": "Artificial Analysis",
       "in_catalog": true
     },
     {
-      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "name": "GPT-6.3 Astra (Max, Pre-Release, No Default System Prompt)",
       "author": "",
       "source": "Artificial Analysis",
       "in_catalog": true
@@ -308,19 +308,8 @@
       "in_catalog": true
     }
   ],
-  "auto_added": [
-    "Seed-OSS (ByteDance)"
-  ],
-  "auto_added_details": [
-    {
-      "name": "Seed-OSS (ByteDance)",
-      "source": "catalog-candidates.json (backlog)",
-      "rank": null,
-      "downloads": null,
-      "url": "https://huggingface.co/ByteDance-Seed",
-      "reason": "novelty-quota"
-    }
-  ],
+  "auto_added": [],
+  "auto_added_details": [],
   "auto_add_skipped": [
     {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
@@ -339,6 +328,11 @@
     },
     {
       "name": "flux-3-image-klein-comfy",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "Comfy-Tatami",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     },
@@ -366,11 +360,6 @@
       "name": "Muse Ember 1.1",
       "source": "Artificial Analysis",
       "reason": "unknown vendor country or model type"
-    },
-    {
-      "name": "Muse Ember 1.1",
-      "source": "Artificial Analysis",
-      "reason": "unknown vendor country or model type"
     }
   ],
   "candidates": [
@@ -389,13 +378,6 @@
       "rank": null
     },
     {
-      "name": "dust-research-v1-9b",
-      "author": "Sandflow",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
-      "rank": null
-    },
-    {
       "name": "Relic-Y2K-20B-Chat",
       "author": "GeneralReasoning",
       "source": "Hugging Face",
@@ -410,6 +392,13 @@
       "rank": null
     },
     {
+      "name": "dust-research-v1-9b",
+      "author": "Sandflow",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "rank": null
+    },
+    {
       "name": "Minimax-h3_Singularity_V3",
       "author": "DataifyResearch",
       "source": "Hugging Face",
@@ -421,6 +410,13 @@
       "author": "HuggingFaceSwarms",
       "source": "Hugging Face",
       "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "rank": null
+    },
+    {
+      "name": "Chotu-TTS-v0.3",
+      "author": "KingNish",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
       "rank": null
     }
   ],
@@ -6130,14 +6126,14 @@
           "in_catalog": true
         },
         {
-          "name": "DeepSeek-V4.1-Flash-1214",
-          "author": "deepseek-ai",
+          "name": "Muse-Glimmer-1.5-30B",
+          "author": "meta-models",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "Muse-Glimmer-1.5-30B",
-          "author": "meta-models",
+          "name": "DeepSeek-V4.1-Flash-1214",
+          "author": "deepseek-ai",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -6178,16 +6174,16 @@
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
           "author": "AtomicChat",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "LTX-2.5",
@@ -6208,26 +6204,14 @@
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "dust-research-v1-9b",
-          "author": "Sandflow",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
           "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-          "author": "nvidia",
+          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -6256,10 +6240,28 @@
           "in_catalog": false
         },
         {
+          "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "author": "nvidia",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
           "name": "Mistral-5-Nano-Basalt",
           "author": "jesdga",
           "source": "Hugging Face",
           "in_catalog": true
+        },
+        {
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
@@ -6274,12 +6276,6 @@
           "in_catalog": false
         },
         {
-          "name": "DeepSeek-V4.1-Flash-1214-GGUF",
-          "author": "unsloth",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "SmolSwarm-9B",
           "author": "HuggingFaceSwarms",
           "source": "Hugging Face",
@@ -6292,25 +6288,25 @@
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-NVFP4",
-          "author": "nvidia",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "Comfy-Tatami",
+          "author": "Comfy-Org",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "Kimi K3.2 Flash",
+          "name": "Chotu-TTS-v0.3",
+          "author": "KingNish",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Kimi K3.2 Flash (Max)",
           "author": "",
           "source": "Artificial Analysis",
           "in_catalog": true
         },
         {
-          "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+          "name": "GPT-6.3 Astra (Max, Pre-Release, No Default System Prompt)",
           "author": "",
           "source": "Artificial Analysis",
           "in_catalog": true
@@ -6376,9 +6372,7 @@
           "in_catalog": true
         }
       ],
-      "auto_added": [
-        "Seed-OSS (ByteDance)"
-      ],
+      "auto_added": [],
       "candidates": [
         {
           "name": "Muse Ember 1.1",
@@ -6392,13 +6386,6 @@
           "author": "LoyalAI",
           "source": "Hugging Face",
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-          "rank": null
-        },
-        {
-          "name": "dust-research-v1-9b",
-          "author": "Sandflow",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
           "rank": null
         },
         {
@@ -6416,6 +6403,13 @@
           "rank": null
         },
         {
+          "name": "dust-research-v1-9b",
+          "author": "Sandflow",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "rank": null
+        },
+        {
           "name": "Minimax-h3_Singularity_V3",
           "author": "DataifyResearch",
           "source": "Hugging Face",
@@ -6427,6 +6421,13 @@
           "author": "HuggingFaceSwarms",
           "source": "Hugging Face",
           "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+          "rank": null
+        },
+        {
+          "name": "Chotu-TTS-v0.3",
+          "author": "KingNish",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
           "rank": null
         }
       ]
