@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 13:50",
+  "last_updated": "2026-12-23 19:08",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
     {
@@ -8,7 +8,8 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "source": "The Verge",
       "date": "2026-12-21",
-      "reason": "launch wording in a vendor headline"
+      "reason": "launch wording in a vendor headline",
+      "closed": false
     },
     {
       "vendor": "Anthropic",
@@ -16,7 +17,8 @@
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "source": "TechCrunch AI",
       "date": "2026-12-21",
-      "reason": "launch wording in a vendor headline"
+      "reason": "launch wording in a vendor headline",
+      "closed": false
     },
     {
       "vendor": "OpenAI",
@@ -130,5 +132,6 @@
       "date": "2026-11-23",
       "reason": "launch wording in a vendor headline"
     }
-  ]
+  ],
+  "watchlist_hits": []
 }

@@ -1,0 +1,49 @@
+name: weekly novelty report
+
+# Weekly summary of everything the novelty pipelines detected, so closed-product
+# launches are visible even when they never appear in the open rankings. The
+# report is informational only: it never edits the catalog.
+on:
+  schedule:
+    - cron: '30 6 * * 1'   # 06:30 UTC, every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    name: build novelties-report.md
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: build the weekly novelty report
+        run: python3 build_novelty_report.py --days 7
+
+      # A commit pushed with GITHUB_TOKEN does not trigger other workflows,
+      # so the static checks run here instead, before anything is committed.
+      - name: validate the refreshed data
+        run: node tests/run-tests.mjs --no-browser
+
+      - name: commit if changed
+        run: |
+          if [ -z "$(git status --porcelain novelties-report.md)" ]; then
+            echo "novelties-report.md unchanged"
+            exit 0
+          fi
+          git config user.name "news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add novelties-report.md
+          git commit -m "chore(novelties): weekly report ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

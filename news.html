@@ -26,6 +26,10 @@
 
         .release-group-title { font-size: 0.95rem; color: #374151; margin: 1.25rem 0 0.5rem; padding-bottom: 0.45rem; border-bottom: 2px solid #eef2f7; }
 
+        .review-promote { border: none; background: #10b981; color: white; font-weight: 600; font-size: 0.8rem; padding: 0.4rem 0.75rem; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+        .review-promote:hover { background: #059669; }
+        .review-promote:disabled { opacity: 0.6; cursor: default; }
+
         .news-section h2 { margin-top: 0; padding-bottom: 0.75rem; font-size: 1.4rem; display: flex; align-items: center; gap: 0.5rem; color: #111827; }
         
         .news-item { display: flex; justify-content: space-between; align-items: flex-start; padding: 1rem 0; border-bottom: 1px solid #f3f4f6; }
@@ -97,6 +101,17 @@
             <div id="catalog-novelties-container">
                 <p style="color:#6b7280" class="lang-en">Loading...</p>
                 <p style="color:#6b7280; display: none;" class="lang-ru">Загрузка...</p>
+            </div>
+            <!-- Админ-блок: закрытые новинки из news-candidates.json, ожидающие ревью.
+                 Гости его не видят (блок скрыт до ввода токена). Кнопка promote
+                 пишет заявку в pending-additions.json через GitHub contents API,
+                 как кнопка «Добавить в каталог» на главной. -->
+            <div id="review-block" style="display: none; margin-top: 2rem;">
+                <h3 class="lang-en" style="padding-bottom: 0.5rem; font-size: 1.05rem;">🔭 Under review (closed novelties)</h3>
+                <h3 class="lang-ru" style="display: none; padding-bottom: 0.5rem; font-size: 1.05rem;">🔭 На ревью (закрытые новинки)</h3>
+                <div id="review-container">
+                    <p style="color:#6b7280">Loading…</p>
+                </div>
             </div>
         </div>
 
@@ -309,6 +324,146 @@
             `).join('');
         }
 
+        // --- Админ: закрытые новинки в очереди на ревью (news-candidates.json) ---
+        // Блок «Under review» виден только владельцу (токен в localStorage).
+        // Кнопка promote добавляет заявку в pending-additions.json через GitHub
+        // contents API — тот же механизм, что у кнопки «Добавить в каталог» на
+        // главной. Обычные посетители блок не видят.
+        const REVIEW_TOKEN_KEY = 'ai_compass_admin_token';
+        let REVIEW_DATA = null;
+
+        function b64encodeUtf8(str) {
+            const bytes = new TextEncoder().encode(str);
+            let bin = '';
+            bytes.forEach(b => { bin += String.fromCharCode(b); });
+            return btoa(bin);
+        }
+
+        function b64decodeUtf8(b64) {
+            const bin = atob(b64);
+            const bytes = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            return new TextDecoder().decode(bytes);
+        }
+
+        function reviewRepoOwner() {
+            const host = location.hostname || '';
+            const m = host.match(/^([^.]+)\.github\.io$/);
+            const path = (location.pathname || '/').split('/').filter(Boolean)[0];
+            if (m && path) return m[1] + '/' + path;
+            return 'yurymikl-create/ai-compass';
+        }
+
+        function reviewToken() {
+            try { return localStorage.getItem(REVIEW_TOKEN_KEY) || ''; } catch (e) { return ''; }
+        }
+
+        async function loadReviewCandidates() {
+            try {
+                const response = await fetch('news-candidates.json');
+                if (!response.ok) throw new Error('news-candidates.json not reachable');
+                REVIEW_DATA = await response.json();
+            } catch (e) {
+                console.warn('Review candidates unavailable:', e);
+                REVIEW_DATA = null;
+            }
+            renderReviewBlock();
+        }
+
+        function renderReviewBlock() {
+            const block = document.getElementById('review-block');
+            const container = document.getElementById('review-container');
+            if (!block || !container) return;
+            if (!reviewToken()) {
+                block.style.display = 'none';
+                return;
+            }
+            block.style.display = '';
+            const ru = UI_LANG === 'ru';
+            if (!REVIEW_DATA || !Array.isArray(REVIEW_DATA.watchlist_hits) || REVIEW_DATA.watchlist_hits.length === 0) {
+                container.innerHTML = '<p style="color:#6b7280;">' + (ru ? 'Кандидатов на ревью нет.' : 'Nothing to review.') + '</p>';
+                return;
+            }
+            container.innerHTML = REVIEW_DATA.watchlist_hits.map(hit => `
+                <div class="news-item">
+                    <div class="news-content">
+                        <h3 class="news-title">${hit.name} <span class="badge badge-cat badge-cat-tool">${hit.category || ''}</span></h3>
+                        <div class="news-meta">${hit.headline} · ${hit.source} · ${hit.date}</div>
+                    </div>
+                    <button type="button" class="review-promote" data-name="${encodeURIComponent(hit.name)}"
+                        data-url="${encodeURIComponent(hit.url || '')}" data-vendor="${encodeURIComponent(hit.vendor || '')}">
+                        ${ru ? '➕ в каталог' : '➕ to catalog'}
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        async function queueReviewPromote(name, url, vendor, button) {
+            const path = 'pending-additions.json';
+            const apiBase = 'https://api.github.com/repos/' + encodeURIComponent(reviewRepoOwner()) + '/contents/';
+            const headers = {
+                'Authorization': 'Bearer ' + reviewToken(),
+                'Accept': 'application/vnd.github+json',
+                'X-GitHub-Api-Version': '2022-11-28',
+            };
+            let sha = null;
+            let existing = { requests: [] };
+            try {
+                const getRes = await fetch(apiBase + encodeURIComponent(path), { headers });
+                if (getRes.ok) {
+                    const meta = await getRes.json();
+                    sha = meta.sha;
+                    if (meta.encoding === 'base64') {
+                        existing = JSON.parse(b64decodeUtf8(meta.content) || '{}');
+                    }
+                } else if (getRes.status !== 404) {
+                    throw new Error('GET ' + getRes.status);
+                }
+            } catch (e) {
+                button.textContent = 'ERR ' + e.message;
+                return;
+            }
+            existing.requests = Array.isArray(existing.requests) ? existing.requests : [];
+            const payload = { name, url, source: 'news-candidates', author: vendor };
+            if (!existing.requests.some(r => r && r.name === payload.name)) {
+                existing.requests.push(payload);
+            }
+            existing.last_updated = new Date().toISOString().slice(0, 16).replace('T', ' ');
+            const body = {
+                message: 'chore(catalog): queue ' + payload.name + ' for review (promote from news)',
+                content: b64encodeUtf8(JSON.stringify(existing, null, 2) + '\n'),
+            };
+            if (sha) body.sha = sha;
+            try {
+                const putRes = await fetch(apiBase + encodeURIComponent(path), {
+                    method: 'PUT', headers, body: JSON.stringify(body),
+                });
+                if (!putRes.ok) throw new Error('PUT ' + putRes.status);
+                button.textContent = '✓';
+                button.disabled = true;
+            } catch (e) {
+                button.textContent = 'ERR ' + e.message;
+            }
+        }
+
+        function bindReviewClicks() {
+            const block = document.getElementById('review-block');
+            if (!block || block.dataset.reviewBound) return;
+            block.dataset.reviewBound = '1';
+            block.addEventListener('click', (event) => {
+                const btn = event.target.closest && event.target.closest('.review-promote');
+                if (!btn || btn.disabled) return;
+                event.preventDefault();
+                btn.disabled = true;
+                queueReviewPromote(
+                    decodeURIComponent(btn.dataset.name || ''),
+                    decodeURIComponent(btn.dataset.url || ''),
+                    decodeURIComponent(btn.dataset.vendor || ''),
+                    btn
+                );
+            });
+        }
+
         function renderNewsList(container, items, emptyMessage, showCount) {
             if (!container) return;
             if (!items || items.length === 0) {
@@ -395,12 +550,15 @@
             // Динамические блоки перерисовываются на языке интерфейса
             renderReleases();
             renderCatalogNovelties();
+            renderReviewBlock();
             localStorage.setItem('lang', lang);
         }
 
         document.addEventListener('DOMContentLoaded', () => {
             loadNews(); // <--- ВЫЗЫВАЕМ ЗАГРУЗКУ НОВОСТЕЙ
             loadCatalogNovelties(); // <--- НОВИНКИ КАТАЛОГА (из index.html)
+            loadReviewCandidates(); // <--- АДМИН: ЗАКРЫТЫЕ НОВИНКИ НА РЕВЬЮ
+            bindReviewClicks();
             const savedLang = localStorage.getItem('lang') || 'en';
             switchLang(savedLang);
         });

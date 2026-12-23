@@ -370,6 +370,66 @@ function newsCandidatesTests() {
 
   // The review list is allowed to be empty (no launches in the current feed).
   info(g, 'review list size', `${rows.length} launch headline(s) awaiting human review`);
+
+  // Closed-product watchlist section: detect_news_candidates.py writes it when
+  // a watched product is named anywhere in the feed (not only launch wording).
+  const hits = Array.isArray(data.watchlist_hits) ? data.watchlist_hits : [];
+  const hitProblems = [];
+  hits.forEach((h) => {
+    if (!h.name) hitProblems.push('missing name');
+    if (!/^https:\/\//.test(String(h.url || ''))) hitProblems.push(`bad url: ${h.url}`);
+    if (!h.headline) hitProblems.push('missing headline');
+  });
+  ok(g, 'every watchlist hit is complete', hitProblems.length === 0,
+    hitProblems.slice(0, 4).join('; ') || `${hits.length} hit(s) ok`);
+}
+
+/* ------------------------------------------------ closed-novelties watchlist */
+function noveltiesWatchlistTests() {
+  const g = 'static:novelties-watchlist';
+  const file = path.join(ROOT, 'novelties-watchlist.json');
+  if (!existsSync(file)) { ok(g, 'novelties-watchlist.json exists', false, 'closed-product focus list is missing'); return; }
+  let data;
+  try { data = JSON.parse(readFileSync(file, 'utf8')); }
+  catch (e) { ok(g, 'novelties-watchlist.json parses', false, e.message); return; }
+  const list = Array.isArray(data.watchlist) ? data.watchlist : [];
+  ok(g, 'novelties-watchlist.json parses', true, list.length + ' watched product(s)');
+  ok(g, 'watchlist is not empty', list.length > 0, 'at least one closed product to track');
+
+  const problems = [];
+  list.forEach((w) => {
+    ['name', 'vendor', 'url'].forEach((k) => { if (!w[k]) problems.push(`${w.name || '?'}: missing ${k}`); });
+    if (!/^https:\/\//.test(String(w.url || ''))) problems.push(`${w.name}: url is not https`);
+    if (!Array.isArray(w.aliases) || w.aliases.length === 0) problems.push(`${w.name}: no aliases`);
+    if (w.closed !== true) problems.push(`${w.name}: expected closed:true`);
+  });
+  ok(g, 'every watched entry is complete and closed', problems.length === 0, problems.slice(0, 4).join('; ') || `${list.length} entries ok`);
+  const names = list.map((w) => w.name);
+  ok(g, 'watchlist names are unique', new Set(names).size === names.length, `${new Set(names).size}/${names.length} unique`);
+}
+
+/* ---------------------------------------------------- weekly novelty report */
+function noveltiesReportTests() {
+  const g = 'static:novelty-report';
+  const script = path.join(ROOT, 'build_novelty_report.py');
+  ok(g, 'build_novelty_report.py exists', existsSync(script));
+  if (existsSync(script)) {
+    const comp = spawnSync('python3', ['-m', 'py_compile', script], { cwd: ROOT, encoding: 'utf8' });
+    ok(g, 'build_novelty_report.py compiles', comp.status === 0, ((comp.stderr || '').trim().split('\n').slice(-1)[0]) || 'ok');
+    const run = spawnSync('python3', [script, '--days', '7'], { cwd: ROOT, encoding: 'utf8' });
+    ok(g, 'build_novelty_report.py runs and writes the report',
+      run.status === 0 && existsSync(path.join(ROOT, 'novelties-report.md')),
+      (run.stdout || '').trim().split('\n').pop() || 'no output');
+  }
+
+  const workflow = path.join(ROOT, '.github', 'workflows', 'novelty-report.yml');
+  ok(g, 'novelty-report workflow exists', existsSync(workflow));
+  if (existsSync(workflow)) {
+    const yml = readFileSync(workflow, 'utf8');
+    ok(g, 'novelty-report runs weekly and commits the report',
+      /cron:\s*'[^']*[0-9] \* \* 1'/.test(yml) && /build_novelty_report\.py/.test(yml) && /novelties-report\.md/.test(yml),
+      'weekly cron + script + report file');
+  }
 }
 
 /* ------------------------------------------------------- lifecycle status */
@@ -1315,6 +1375,8 @@ async function servicePageTests(base, chrome, profile) {
     rankingsDataTests();
     rankingsFeedTests();
     newsCandidatesTests();
+    noveltiesWatchlistTests();
+    noveltiesReportTests();
     statusTests();
     statusHistoryTests();
     geoChecksTests();

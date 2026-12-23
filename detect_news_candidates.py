@@ -26,6 +26,7 @@ import sys
 NEWS_FILE = "news.json"
 CATALOG_FILE = "index.html"
 OUTPUT_FILE = "news-candidates.json"
+WATCHLIST_FILE = "novelties-watchlist.json"
 
 MAX_CANDIDATES = 40
 MAX_AGE_DAYS = 30
@@ -61,6 +62,7 @@ VENDOR_ALIASES = {
     "stability": "Stability AI",
     "midjourney": "Midjourney",
     "runway": "Runway",
+    "xiangyu": "Xiangyu Labs",
     "elevenlabs": "ElevenLabs",
     "mistral": "Mistral AI",
     "cohere": "Cohere",
@@ -86,6 +88,13 @@ VENDOR_ALIASES = {
     "hume": "Hume AI",
     "elicit": "Elicit",
     "consensus": "Consensus",
+    # Closed / consumer-first vendors whose products never appear in the open
+    # rankings. Added so the news detector flags their launches instead of
+    # dropping them as "unknown vendor".
+    "shengshu": "Shengshu (Vidu)", "vidu": "Shengshu (Vidu)",
+    "kuaishou": "Kuaishou (Kling)", "kling": "Kuaishou (Kling)",
+    "minimax": "MiniMax", "hailuo": "MiniMax",
+    "volcengine": "ByteDance", "jimeng": "ByteDance", "dreamina": "ByteDance",
 }
 
 # Headline wording that signals a launch or a public announcement.
@@ -158,6 +167,72 @@ def load_previous():
         return []
 
 
+def load_watchlist():
+    """Closed-product focus list -> normalized {name, vendor, aliases, category}."""
+    try:
+        with open(WATCHLIST_FILE, encoding="utf-8") as handle:
+            raw = json.load(handle).get("watchlist") or []
+    except (OSError, ValueError):
+        return []
+    rows = []
+    for entry in raw:
+        if not entry or not entry.get("name"):
+            continue
+        aliases = [norm(a) for a in entry.get("aliases", [])]
+        aliases.append(norm(entry["name"]))
+        rows.append({
+            "name": entry["name"],
+            "vendor": entry.get("vendor", ""),
+            "category": entry.get("category", ""),
+            "closed": bool(entry.get("closed", True)),
+            "url": entry.get("url", ""),
+            "aliases": [a for a in aliases if a],
+        })
+    return rows
+
+
+def watchlist_match(title, watch):
+    """Return the watchlist product named in a headline, or None."""
+    low = norm(title)
+    if not low:
+        return None
+    for row in watch:
+        for alias in row["aliases"]:
+            if alias and (alias in low or low in alias):
+                return row
+    return None
+
+
+def watchlist_hits(items, watch):
+    """Headlines that name a watched closed product (any wording, not just launches)."""
+    hits = []
+    seen = set()
+    for item in items:
+        title = (item.get("title") or "").strip()
+        url = item.get("url") or ""
+        if not title or not url:
+            continue
+        row = watchlist_match(title, watch)
+        if not row:
+            continue
+        key = (row["name"], url)
+        if key in seen:
+            continue
+        seen.add(key)
+        hits.append({
+            "name": row["name"],
+            "vendor": row["vendor"],
+            "category": row["category"],
+            "closed": row["closed"],
+            "headline": title,
+            "url": url,
+            "source": item.get("source") or "",
+            "date": item.get("date") or "",
+        })
+    hits.sort(key=lambda r: r["date"], reverse=True)
+    return hits[:MAX_CANDIDATES]
+
+
 def main():
     dry_run = "--dry-run" in sys.argv
     print("AI Compass - news launch detector")
@@ -173,6 +248,9 @@ def main():
     if not items:
         print("! news feed is empty - nothing to scan")
         return 1
+
+    watch = load_watchlist()
+    print(f"watchlist: {len(watch)} closed product(s) to track")
 
     names = load_catalog_names()
     tokens = catalog_tokens(names)
@@ -205,7 +283,12 @@ def main():
             "source": item.get("source") or "",
             "date": item.get("date") or "",
             "reason": "launch wording in a vendor headline",
+            "closed": bool(watchlist_match(title, watch)),
         })
+
+    # Closed-product watchlist hits: any mention (not only launch wording), so a
+    # headline like "Kling update out now" still lands even if it lacks a launch verb.
+    hits = watchlist_hits(items, watch)
 
     # Merge with the previous review list: newest first, dedupe by URL, drop stale.
     merged = []
@@ -225,11 +308,15 @@ def main():
         "last_updated": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
         "note": "Human review only: nothing here is added to the catalog automatically.",
         "candidates": merged,
+        "watchlist_hits": hits,
     }
 
     print(f"flagged {len(flagged)} new launch headline(s); review list now {len(merged)}")
+    print(f"watchlist mentions: {len(hits)} (closed products named in the feed)")
     for row in flagged[:10]:
         print(f"  + {row['vendor']}: {row['headline'][:70]}")
+    for row in hits[:10]:
+        print(f"  w {row['name']}: {row['headline'][:70]}")
 
     if dry_run:
         print(f"dry run - not writing {OUTPUT_FILE}")
