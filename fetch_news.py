@@ -80,8 +80,18 @@ MAX_REGULATION = 10
 MAX_AGE_DAYS = 30
 
 # model / tool / platform classification (word-boundary aware)
-PLATFORM_RE = re.compile(r"(?<![a-z])(?:platform|api|studio|cloud|aggregator|marketplace|subscription)(?![a-z])")
-TOOL_RE = re.compile(r"(?<![a-z])(?:editor|plugin|extension|copilot|cursor|ide|tool|desktop|app)(?![a-z])")
+# Broadened to catch modern headlines: agent apps, studios, IDEs, voice/video
+# cameras and models without inventing noise. The news page uses this field to
+# group the "AI Releases" block into Models / Tools / Platforms.
+PLATFORM_RE = re.compile(
+    r"(?<![a-z])(?:platform|api|studio|cloud|aggregator|marketplace|subscription|"
+    r"sdk|console|hub|suite)(?![a-z])"
+)
+TOOL_RE = re.compile(
+    r"(?<![a-z])(?:editor|plugin|extension|copilot|cursor|ide|tool|desktop|app|"
+    r"agent|assistant|keyboard|camera|glasses|headset|voice|wearable|"
+    r"поисков|чат-бот|помощник|инструмент|плагин)(?![a-z])"
+)
 
 # "sensation" wording: product launches, breakthroughs and milestone claims.
 # Only headlines that actually read like news get the hot flag - a generic

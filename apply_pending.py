@@ -76,6 +76,12 @@ def build_entry(request, kb_entry):
         entry = {key: src.get(key) for key in LINE_KEYS if src.get(key) is not None}
         entry["name"] = name
         entry.setdefault("url", request.get("url") or src.get("url"))
+        # has_video / has_audio живут вне LINE_KEYS, но их нельзя терять:
+        # KB может описывать видеомодель (Seedance, Vidu) или аудио-инструмент.
+        for flag in ("has_video", "has_audio"):
+            if src.get(flag) is None:
+                continue
+            entry[flag] = bool(src[flag])
         entry["id"] = slugify(entry["name"])
         return entry
     # No KB row and an incomplete request: let the feed builder decide. It only

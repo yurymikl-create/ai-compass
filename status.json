@@ -3,7 +3,7 @@
     "moved": 3,
     "ok": 93,
     "shutdown": 1,
-    "unverified": 11
+    "unverified": 13
   },
   "fail_threshold": 2,
   "generated_at": "2026-12-23T12:19:48Z",
@@ -1522,6 +1522,34 @@
       "source": "probe",
       "state": "ok",
       "url": "https://shedevrum.ai"
+    },
+    "Seedance (ByteDance)": {
+      "checked_at": "2026-12-23",
+      "consecutive_failures": 0,
+      "final_host": "jimeng.jianying.com",
+      "host": "jimeng.jianying.com",
+      "http": null,
+      "note_en": "",
+      "note_ru": "",
+      "probe": "code",
+      "reason": "just added to the catalog - not probed yet",
+      "source": "manual",
+      "state": "unverified",
+      "url": "https://jimeng.jianying.com"
+    },
+    "Vidu (Shengshu)": {
+      "checked_at": "2026-12-23",
+      "consecutive_failures": 0,
+      "final_host": "www.vidu.cn",
+      "host": "www.vidu.cn",
+      "http": null,
+      "note_en": "",
+      "note_ru": "",
+      "probe": "code",
+      "reason": "just added to the catalog - not probed yet",
+      "source": "manual",
+      "state": "unverified",
+      "url": "https://www.vidu.cn"
     }
   }
 }

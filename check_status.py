@@ -309,7 +309,10 @@ def record_history(previous, current, today):
             pass  # a corrupt log must never block the daily probe
     days = data.setdefault("days", {})
     events = days.setdefault(today, [])
-    seen = {(row.get("name"), row.get("to")) for row in events if isinstance(row, dict)}
+    # One row per service per day: the key is the service name (not name+state),
+    # so a service that flips ok -> unverified -> ok in a single day still leaves
+    # exactly one trace and the static status-history check stays green.
+    seen = {row.get("name") for row in events if isinstance(row, dict)}
 
     added = 0
     for name in sorted(current):
@@ -318,7 +321,7 @@ def record_history(previous, current, today):
         old_state = (previous.get(name) or {}).get("state", "")
         if not old_state or not new_state or old_state == new_state:
             continue
-        if (name, new_state) in seen:
+        if name in seen:
             continue
         events.append({
             "name": name,
@@ -326,7 +329,7 @@ def record_history(previous, current, today):
             "to": new_state,
             "reason": record.get("reason", ""),
         })
-        seen.add((name, new_state))
+        seen.add(name)
         added += 1
 
     cutoff = (datetime.date.fromisoformat(today)

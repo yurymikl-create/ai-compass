@@ -1,8 +1,7 @@
 {
   "_comment": "Curated knowledge base for the auto-add pipeline (fetch_rankings.py). When one of these aliases shows up in the public rankings and the service is not in index.html yet, the script appends it to the catalog with added_at, so the UI badges it as new. Keep the descriptions bilingual and honest: no invented scores.",
   "planned_for_next": [
-    "Particle (Particle-1)",
-    "InternLM (Shanghai AI Lab)"
+    "Trae (ByteDance)"
   ],
   "candidates": [
     {
@@ -296,6 +295,52 @@
       "vpn": false, "images": false, "code": true, "search": false, "agents": false,
       "servers": "CN", "payment": "OTHER", "free": true,
       "url": "https://huggingface.co/ByteDance-Seed",
+      "developer": "ByteDance", "developer_country": "CN",
+      "has_video": false, "has_audio": false
+    },
+    {
+      "name": "Seedance (ByteDance)",
+      "aliases": ["Seedance", "Seedance 1.0", "Seedance 2", "Seedance 2.6"],
+      "type": "tool",
+      "category": "video",
+      "access_level": "limited",
+      "access_note_ru": "Регистрация в Jimeng может требовать китайский номер",
+      "access_note_en": "Jimeng sign-up may need a Chinese phone number",
+      "desc_en": "ByteDance's Seedance family of text/image-to-video models with natural motion and lip-sync, used across the Jimeng creative studio and the Volcano Engine API. Free tier with limits; registration may need a Chinese phone number.",
+      "desc_ru": "Семейство видеомоделей Seedance от ByteDance: генерация видео из текста и картинок с естественным движением и липсинком. Используется в творческой студии Jimeng и в API Volcano Engine. Есть бесплатный тариф с лимитами; при регистрации может понадобиться китайский номер.",
+      "vpn": false, "images": false, "code": false, "search": false, "agents": false,
+      "servers": "CN", "payment": "OTHER", "free": true,
+      "url": "https://jimeng.jianying.com",
+      "developer": "ByteDance", "developer_country": "CN",
+      "has_video": true, "has_audio": false
+    },
+    {
+      "name": "Vidu (Shengshu)",
+      "aliases": ["Vidu", "Vidu Q1", "Vidu 2.0"],
+      "type": "tool",
+      "category": "video",
+      "access_level": "limited",
+      "access_note_ru": "Регистрация может требовать зарубежный номер",
+      "access_note_en": "Sign-up may need a foreign phone number",
+      "desc_en": "Video generation family from Shengshu (Beijing): realistic motion and fast rendering from text or images, with a free tier on its web studio. Access from Belarus may need a foreign phone number.",
+      "desc_ru": "Семейство видеогенерации от Shengshu (Пекин): реалистичное движение и быстрый рендер из текста или картинок, есть бесплатный тариф на веб-студии. Для доступа из Беларуси может понадобиться зарубежный номер.",
+      "vpn": false, "images": false, "code": false, "search": false, "agents": false,
+      "servers": "CN", "payment": "OTHER", "free": true,
+      "url": "https://www.vidu.cn",
+      "developer": "Shengshu Technology", "developer_country": "CN",
+      "has_video": true, "has_audio": false
+    },
+    {
+      "name": "Trae (ByteDance)",
+      "aliases": ["Trae", "Trae AI", "Trae IDE"],
+      "type": "tool",
+      "category": "code",
+      "access_level": "available",
+      "desc_en": "ByteDance's AI-native IDE for building, debugging and deploying apps from natural-language prompts. Free tier available; heavier cloud features may need a foreign account or card.",
+      "desc_ru": "ИИ-нативный редактор кода от ByteDance: создание, отладка и запуск приложений по запросу на естественном языке. Есть бесплатный тариф; более тяжёлые облачные функции могут требовать зарубежный аккаунт или карту.",
+      "vpn": false, "images": false, "code": true, "search": false, "agents": true,
+      "servers": "CN", "payment": "OTHER", "free": true,
+      "url": "https://www.trae.ai",
       "developer": "ByteDance", "developer_country": "CN",
       "has_video": false, "has_audio": false
     }

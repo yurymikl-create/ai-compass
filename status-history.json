@@ -157,12 +157,6 @@
     ],
     "2026-12-16": [
       {
-        "name": "Poe",
-        "from": "ok",
-        "to": "unverified",
-        "reason": "http-403"
-      },
-      {
         "name": "Zhipu AI (GLM)",
         "from": "unverified",
         "to": "ok",

@@ -212,6 +212,35 @@
     var badSchema = data.news.filter(function (n) { return !n.title || !n.url || !n.date || !n.source; });
     ok(g, 'news.json schema valid', badSchema.length === 0, badSchema.length + ' incomplete items');
     add(g, 'news feed', 'info', data.news.length + ' items, last_updated=' + data.last_updated);
+
+    // Блок «Релизы ИИ»: группы model/tool/platform и подблок «Новинки каталога».
+    // Он строится из того же news.json + services в index.html.
+    var releasesBox = document.getElementById('releases-container');
+    if (releasesBox) {
+      var expectedReleases = data.news.filter(function (n) {
+        return n.hot === true;
+      }).length;
+      var releaseTitles = Array.prototype.slice.call(releasesBox.querySelectorAll('.release-group-title'));
+      var roles = releaseTitles.map(function (el) { return el.textContent; }).join(' ');
+      if (expectedReleases > 0) {
+        ok(g, 'releases block renders groups by role', releaseTitles.length >= 1,
+          roles.slice(0, 120) || 'no groups');
+      } else {
+        ok(g, 'releases block shows an empty state', /releas/i.test(releasesBox.textContent) || /релиз/i.test(releasesBox.textContent),
+          releasesBox.textContent.trim().slice(0, 80));
+      }
+    }
+
+    var noveltiesBox = document.getElementById('catalog-novelties-container');
+    if (noveltiesBox) {
+      for (var k = 0; k < 100; k++) {
+        if (!/Loading/i.test(noveltiesBox.textContent)) break;
+        await sleep(50);
+      }
+      var noveltyLinks = noveltiesBox.querySelectorAll('a[href^="service.html?id="]');
+      ok(g, 'catalog novelties link to service pages', noveltyLinks.length > 0,
+        noveltyLinks.length + ' novelty link(s)');
+    }
   }
 
   async function maskerChecks() {

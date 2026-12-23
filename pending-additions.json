@@ -1,5 +1,5 @@
 {
-  "last_updated": "",
+  "last_updated": "2026-12-23 18:36",
   "note": "Review queue written by the 'Add to catalog' admin button on the site. apply_pending.py (via the apply-pending GitHub Action) turns each request into a full catalog card, then removes it from this file. Requests without a curated knowledge-base row or full card data stay here for a human.",
   "requests": []
 }

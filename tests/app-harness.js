@@ -659,8 +659,8 @@
     } catch (e) { /* first run */ }
     try {
       eval('TREND_DATA = { top: [{ name: "Trend Model X", author: "vendor", source: "OpenRouter", in_catalog: false }, { name: "Catalog Member", author: "vendor3", source: "OpenRouter", in_catalog: true }], candidates: [{ name: "Candidate Y", author: "vendor2", source: "Hugging Face", url: "https://example.com" }] }');
-      eval('TREND_KB = [{ name: "Curated Z", developer: "Vendor Z", url: "https://example.org" }, { name: "Particle (Particle-1)", developer: "Particle", url: "https://particle.ai" }]');
-      eval('TREND_PLANNED = ["Particle (Particle-1)"]');
+      eval('TREND_KB = [{ name: "Curated Z", developer: "Vendor Z", url: "https://example.org" }, { name: "Planned W", developer: "Planned Works", url: "https://example.net" }]');
+      eval('TREND_PLANNED = ["Planned W"]');
       // Logged-out visitors see the lists but never the admin "add" buttons.
       try { localStorage.removeItem('ai_compass_admin_token'); } catch (e) { /* private mode */ }
       // inject a fresh service with added_at so the "moved" column has a row
@@ -684,7 +684,7 @@
     ok(g, 'the moved column lists an added_at day', /\d{4}-\d{2}-\d{2}/.test(movedText), movedText.slice(0, 90));
     ok(g, 'the planned column names a feed candidate', plannedBox.textContent.indexOf('Candidate Y') !== -1, plannedBox.textContent.slice(0, 90));
     ok(g, 'the planned column includes curated candidates', plannedBox.textContent.indexOf('Curated Z') !== -1, plannedBox.textContent.slice(0, 120));
-    ok(g, 'a planned_for_next row carries the next-update badge', /next update/.test(plannedBox.innerHTML) && plannedBox.textContent.indexOf('Particle (Particle-1)') !== -1, plannedBox.innerHTML.slice(0, 200));
+    ok(g, 'a planned_for_next row carries the next-update badge', /next update/.test(plannedBox.innerHTML) && plannedBox.textContent.indexOf('Planned W') !== -1, plannedBox.innerHTML.slice(0, 200));
     ok(g, 'the panel is visible once it has data', section.style.display !== 'none', 'display=' + section.style.display);
 
     // Admin with a token: the buttons appear and each carries a JSON payload.

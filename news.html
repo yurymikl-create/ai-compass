@@ -22,6 +22,9 @@
         .news-section { margin-bottom: 2.5rem; background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border-top: 4px solid #e5e7eb; }
         .news-section.official { border-top-color: #8b5cf6; }
         .news-section.models { border-top-color: #3b82f6; }
+        .news-section.releases { border-top-color: #10b981; }
+
+        .release-group-title { font-size: 0.95rem; color: #374151; margin: 1.25rem 0 0.5rem; padding-bottom: 0.45rem; border-bottom: 2px solid #eef2f7; }
 
         .news-section h2 { margin-top: 0; padding-bottom: 0.75rem; font-size: 1.4rem; display: flex; align-items: center; gap: 0.5rem; color: #111827; }
         
@@ -76,6 +79,22 @@
             <h2 class="lang-en">⚖️ AI &amp; Regulation in Belarus (Auto-updated)</h2>
             <h2 class="lang-ru" style="display: none;">⚖️ ИИ и регулирование в Беларуси (Автообновление)</h2>
             <div id="regulation-container">
+                <p style="color:#6b7280" class="lang-en">Loading...</p>
+                <p style="color:#6b7280; display: none;" class="lang-ru">Загрузка...</p>
+            </div>
+        </div>
+
+        <!-- Блок 1.5: Релизы ИИ (новые модели / тулы / платформы из news.json) -->
+        <div class="news-section releases">
+            <h2 class="lang-en">🚀 AI Releases (Auto-updated)</h2>
+            <h2 class="lang-ru" style="display: none;">🚀 Релизы ИИ (Автообновление)</h2>
+            <div id="releases-container">
+                <p style="color:#6b7280" class="lang-en">Loading...</p>
+                <p style="color:#6b7280; display: none;" class="lang-ru">Загрузка...</p>
+            </div>
+            <h3 class="lang-en" style="margin-top: 2rem; padding-bottom: 0.5rem; font-size: 1.05rem;">🆕 New in the catalog</h3>
+            <h3 class="lang-ru" style="display: none; margin-top: 2rem; padding-bottom: 0.5rem; font-size: 1.05rem;">🆕 Новинки каталога</h3>
+            <div id="catalog-novelties-container">
                 <p style="color:#6b7280" class="lang-en">Loading...</p>
                 <p style="color:#6b7280; display: none;" class="lang-ru">Загрузка...</p>
             </div>
@@ -143,10 +162,151 @@
         // news.json (там уже новинки и сенсации сверху).
         const NEWS_NEW_DAYS = 3;
 
+        // На странице есть блок «Релизы ИИ»: он показывает не весь поток, а только
+        // анонсы/новинки моделей, тулов и платформ, сгруппированные по ролям.
+        // Слова-маркеры релиза: если заголовок их содержит (или запись помечена
+        // hot), она попадает в релизы. Регулярка держится широкой, но не настолько,
+        // чтобы в релизы уезжал каждый «we improved our SDK» пост.
+        const RELEASE_RE = /\b(release\w*|launch\w*|introduc\w*|announc\w*|unveil\w*|debut\w*|now available|public beta|rolls? out|представ\w*|запуст\w*|анонс\w*|выпуст\w*|вышел\w*|доступн\w*)\b/i;
+        const RELEASES_PER_GROUP = 6;
+        let UI_LANG = 'en';
+        let RELEASES_DATA = null;
+        let CATALOG_SERVICES = [];
+
         function categoryLabel(cat) {
             if (cat === 'tool') return 'tool';
             if (cat === 'platform') return 'platform';
             return 'model';
+        }
+
+        // Роль записи для блока релизов: берём категорию из фида, где она задана,
+        // иначе аккуратно угадываем по заголовку. Это только для группировки —
+        // сами данные фида не меняются.
+        function releaseRole(item) {
+            if (!item) return 'model';
+            if (item.category === 'tool' || item.category === 'platform') return item.category;
+            const t = (item.title || '').toLowerCase();
+            if (/(platform|api|studio|cloud|aggregator|marketplace|subscription)/.test(t)) return 'platform';
+            if (/(editor|plugin|extension|copilot|cursor|ide|tool|desktop|app)/.test(t)) return 'tool';
+            return 'model';
+        }
+
+        function releaseBadges(item) {
+            const badges = [];
+            if (item.hot) badges.push('<span class="badge badge-hot">🔥 Hot</span>');
+            else {
+                const day = new Date((item.date || '') + 'T00:00:00Z').getTime();
+                if (!isNaN(day) && (Date.now() - day) / 86400000 <= NEWS_NEW_DAYS) {
+                    badges.push('<span class="badge badge-new">🆕 New</span>');
+                }
+            }
+            const cat = releaseRole(item);
+            badges.push('<span class="badge badge-cat badge-cat-' + cat + '">' + cat + '</span>');
+            return badges.join('');
+        }
+
+        function releaseGroups(items) {
+            const grouped = { model: [], tool: [], platform: [] };
+            (items || []).forEach(item => {
+                const role = releaseRole(item);
+                if (grouped[role]) grouped[role].push(item);
+            });
+            return grouped;
+        }
+
+        // Блок «Релизы ИИ»: не весь поток news.json, а только анонсы/новинки
+        // (hot-метка или слова-маркеры релиза), сгруппированные по ролям
+        // model / tool / platform. Обычные «обсуждения» и «истории» сюда не едут.
+        function renderReleases() {
+            const container = document.getElementById('releases-container');
+            if (!container) return;
+            if (!RELEASES_DATA || !Array.isArray(RELEASES_DATA.news)) return;
+            const items = RELEASES_DATA.news.filter(item =>
+                item && item.title && (item.hot === true || RELEASE_RE.test(item.title))
+            );
+            if (!items.length) {
+                container.innerHTML = '<p style="color:#6b7280;">' + (UI_LANG === 'ru' ? 'Свежих релизов пока нет.' : 'No fresh releases right now.') + '</p>';
+                return;
+            }
+            const grouped = releaseGroups(items);
+            const labels = {
+                model: UI_LANG === 'ru' ? '🤖 Модели' : '🤖 Models',
+                tool: UI_LANG === 'ru' ? '🛠 Инструменты' : '🛠 Tools',
+                platform: UI_LANG === 'ru' ? '🧩 Платформы' : '🧩 Platforms'
+            };
+            let html = '';
+            ['model', 'tool', 'platform'].forEach(role => {
+                const list = grouped[role].slice(0, RELEASES_PER_GROUP);
+                if (!list.length) return;
+                html += `<h3 class="release-group-title">${labels[role]} (${grouped[role].length})</h3>`;
+                html += list.map(item => `
+                    <div class="news-item">
+                        <div class="news-content">
+                            <h3 class="news-title">
+                                <a href="${item.url}" target="_blank">${item.title}</a>
+                            </h3>
+                            <div class="news-meta">
+                                ${item.source} · <span style="color: #6b7280; font-weight: 500;">${item.date}</span>${item.score ? ' · ' + item.score + ' pts' : ''}
+                            </div>
+                        </div>
+                        ${releaseBadges(item)}
+                    </div>
+                `).join('');
+            });
+            container.innerHTML = html;
+        }
+
+        // Подблок «Новинки каталога»: карточки, добавленные в каталог за последние
+        // 30 дней (поле added_at). Парсим массив services из index.html на клиенте —
+        // отдельного JSON для этого нет, а тянуть сервисный API незачем.
+        async function loadCatalogNovelties() {
+            try {
+                const response = await fetch('index.html');
+                if (!response.ok) throw new Error('index.html not reachable');
+                const html = await response.text();
+                const marker = 'const services = [';
+                const start = html.indexOf(marker);
+                if (start < 0) throw new Error('services array not found');
+                const end = html.indexOf('];', start);
+                const block = start >= 0 && end > start ? html.slice(start + marker.length - 1, end + 2) : '[]';
+                CATALOG_SERVICES = new Function('return ' + block)() || [];
+            } catch (e) {
+                console.warn('Catalog novelties unavailable:', e);
+                CATALOG_SERVICES = [];
+            }
+            renderCatalogNovelties();
+        }
+
+        function renderCatalogNovelties() {
+            const container = document.getElementById('catalog-novelties-container');
+            if (!container) return;
+            const cutoff = Date.now() - 30 * 86400000;
+            const fresh = CATALOG_SERVICES
+                .filter(s => s && s.id && s.name && s.added_at)
+                .map(s => {
+                    const t = new Date(String(s.added_at).slice(0, 10) + 'T00:00:00Z').getTime();
+                    return { s, t };
+                })
+                .filter(r => !isNaN(r.t) && r.t >= cutoff)
+                .sort((a, b) => b.t - a.t)
+                .map(r => r.s)
+                .slice(0, 8);
+            if (!fresh.length) {
+                container.innerHTML = '<p style="color:#6b7280;">' + (UI_LANG === 'ru' ? 'За последние 30 дней новых карточек в каталоге не было.' : 'Nothing new in the catalog over the last 30 days.') + '</p>';
+                return;
+            }
+            container.innerHTML = fresh.map(s => `
+                <div class="news-item">
+                    <div class="news-content">
+                        <h3 class="news-title">
+                            <a href="service.html?id=${encodeURIComponent(s.id)}">${s.name}</a>
+                        </h3>
+                        <div class="news-meta">
+                            <span class="badge badge-new">🆕</span> ${UI_LANG === 'ru' ? 'добавлено' : 'added'} ${s.added_at}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
         }
 
         function renderNewsList(container, items, emptyMessage, showCount) {
@@ -198,6 +358,7 @@
                 if (!response.ok) throw new Error('Network response was not ok');
                 
                 const data = await response.json();
+                RELEASES_DATA = data;
                 
                 // Обновляем дату
                 if (dateEl && data.last_updated) {
@@ -206,6 +367,8 @@
                 
                 // Глобальные новости: модели, инструменты, платформы
                 renderNewsList(container, data.news, 'No news available.', true);
+                // Релизы ИИ: модели, инструменты, платформы (отдельный блок)
+                renderReleases();
                 // Новости по ИИ и регулированию в Беларуси
                 renderNewsList(regulationContainer, data.regulation, 'No regulation news available.');
             } catch (e) {
@@ -217,6 +380,7 @@
         }
 
         function switchLang(lang) {
+            UI_LANG = lang;
             document.querySelectorAll('.lang-en').forEach(el => {
                 if (el.tagName === 'SPAN' || el.tagName === 'A') el.style.display = lang === 'en' ? 'inline-block' : 'none';
                 else el.style.display = lang === 'en' ? 'block' : 'none';
@@ -228,11 +392,15 @@
             document.getElementById('btn-en').classList.toggle('active', lang === 'en');
             document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
             document.title = lang === 'en' ? 'AI News — Belarus' : 'Новости ИИ — Беларусь';
+            // Динамические блоки перерисовываются на языке интерфейса
+            renderReleases();
+            renderCatalogNovelties();
             localStorage.setItem('lang', lang);
         }
 
         document.addEventListener('DOMContentLoaded', () => {
             loadNews(); // <--- ВЫЗЫВАЕМ ЗАГРУЗКУ НОВОСТЕЙ
+            loadCatalogNovelties(); // <--- НОВИНКИ КАТАЛОГА (из index.html)
             const savedLang = localStorage.getItem('lang') || 'en';
             switchLang(savedLang);
         });

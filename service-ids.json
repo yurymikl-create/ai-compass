@@ -108,6 +108,8 @@
     "Particle (Particle-1)": "particle-particle-1",
     "Jamba (AI21 Labs)": "jamba-ai21-labs",
     "Pangu (Huawei)": "pangu-huawei",
-    "Seed-OSS (ByteDance)": "seed-oss-bytedance"
+    "Seed-OSS (ByteDance)": "seed-oss-bytedance",
+    "Seedance (ByteDance)": "seedance-bytedance",
+    "Vidu (Shengshu)": "vidu-shengshu"
   }
 }
