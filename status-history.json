@@ -204,7 +204,21 @@
         "to": "unverified",
         "reason": "timeout"
       }
+    ],
+    "2026-12-23": [
+      {
+        "name": "Poe",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      },
+      {
+        "name": "Zhipu AI (GLM)",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      }
     ]
   },
-  "updated_at": "2026-12-22T12:43:04Z"
+  "updated_at": "2026-12-23T12:19:59Z"
 }
