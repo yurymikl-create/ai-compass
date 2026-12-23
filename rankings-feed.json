@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 14:24",
+  "last_updated": "2026-12-23 23:32",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -104,14 +104,20 @@
       "in_catalog": false
     },
     {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
+      "name": "GLM-5.4",
+      "author": "zai-org",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -140,12 +146,6 @@
       "in_catalog": false
     },
     {
-      "name": "ACE-Music-V1-Flash",
-      "author": "ACE-Music",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Relic-Y2K-20B-Chat",
       "author": "GeneralReasoning",
       "source": "Hugging Face",
@@ -158,10 +158,10 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "ACE-Music-V1-Flash",
+      "author": "ACE-Music",
       "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
@@ -170,8 +170,8 @@
       "in_catalog": false
     },
     {
-      "name": "Ideogram-4.6-dev-Comfy",
-      "author": "ideogram-ai",
+      "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -182,10 +182,10 @@
       "in_catalog": true
     },
     {
-      "name": "Minimax-h3_Singularity_V3",
-      "author": "DataifyResearch",
+      "name": "Ideogram-4.6-dev-Comfy",
+      "author": "ideogram-ai",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "SmolSwarm-9B",
@@ -194,8 +194,8 @@
       "in_catalog": false
     },
     {
-      "name": "Comfy-Tatami",
-      "author": "Comfy-Org",
+      "name": "Minimax-h3_Singularity_V3",
+      "author": "DataifyResearch",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -206,32 +206,32 @@
       "in_catalog": false
     },
     {
-      "name": "caramel-2",
-      "author": "naklecha",
+      "name": "Muse-Glimmer-1.5-30B-NVFP4",
+      "author": "meta-models",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Comfy-Tatami",
+      "author": "Comfy-Org",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "sam-3d-body-dinov3",
+      "author": "facebook",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "sabi-noema-1.5",
+      "author": "sabicap",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
       "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "author": "banyohavlusu23",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "dust-research-v1-9b",
-      "author": "Sandflow",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "author": "nvidia",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Muse-Glimmer-1.5-30B-NVFP4",
-      "author": "meta-models",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -355,6 +355,11 @@
       "name": "FLiTo",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "sam-3d-body-dinov3",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
     }
   ],
   "candidates": [
@@ -380,13 +385,6 @@
       "rank": null
     },
     {
-      "name": "Minimax-h3_Singularity_V3",
-      "author": "DataifyResearch",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
-      "rank": null
-    },
-    {
       "name": "SmolSwarm-9B",
       "author": "HuggingFaceSwarms",
       "source": "Hugging Face",
@@ -394,17 +392,17 @@
       "rank": null
     },
     {
-      "name": "caramel-2",
-      "author": "naklecha",
+      "name": "Minimax-h3_Singularity_V3",
+      "author": "DataifyResearch",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/naklecha/caramel-2",
+      "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "rank": null
     },
     {
-      "name": "dust-research-v1-9b",
-      "author": "Sandflow",
+      "name": "sabi-noema-1.5",
+      "author": "sabicap",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
       "rank": null
     }
   ],
@@ -6526,14 +6524,20 @@
           "in_catalog": false
         },
         {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
+          "name": "GLM-5.4",
+          "author": "zai-org",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
           "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -6562,12 +6566,6 @@
           "in_catalog": false
         },
         {
-          "name": "ACE-Music-V1-Flash",
-          "author": "ACE-Music",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "Relic-Y2K-20B-Chat",
           "author": "GeneralReasoning",
           "source": "Hugging Face",
@@ -6580,10 +6578,10 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "ACE-Music-V1-Flash",
+          "author": "ACE-Music",
           "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
@@ -6592,8 +6590,8 @@
           "in_catalog": false
         },
         {
-          "name": "Ideogram-4.6-dev-Comfy",
-          "author": "ideogram-ai",
+          "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -6604,10 +6602,10 @@
           "in_catalog": true
         },
         {
-          "name": "Minimax-h3_Singularity_V3",
-          "author": "DataifyResearch",
+          "name": "Ideogram-4.6-dev-Comfy",
+          "author": "ideogram-ai",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "SmolSwarm-9B",
@@ -6616,8 +6614,8 @@
           "in_catalog": false
         },
         {
-          "name": "Comfy-Tatami",
-          "author": "Comfy-Org",
+          "name": "Minimax-h3_Singularity_V3",
+          "author": "DataifyResearch",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -6628,32 +6626,32 @@
           "in_catalog": false
         },
         {
-          "name": "caramel-2",
-          "author": "naklecha",
+          "name": "Muse-Glimmer-1.5-30B-NVFP4",
+          "author": "meta-models",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Comfy-Tatami",
+          "author": "Comfy-Org",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "sam-3d-body-dinov3",
+          "author": "facebook",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "sabi-noema-1.5",
+          "author": "sabicap",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
           "name": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
           "author": "banyohavlusu23",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "dust-research-v1-9b",
-          "author": "Sandflow",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-          "author": "nvidia",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Muse-Glimmer-1.5-30B-NVFP4",
-          "author": "meta-models",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -6754,13 +6752,6 @@
           "rank": null
         },
         {
-          "name": "Minimax-h3_Singularity_V3",
-          "author": "DataifyResearch",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
-          "rank": null
-        },
-        {
           "name": "SmolSwarm-9B",
           "author": "HuggingFaceSwarms",
           "source": "Hugging Face",
@@ -6768,17 +6759,17 @@
           "rank": null
         },
         {
-          "name": "caramel-2",
-          "author": "naklecha",
+          "name": "Minimax-h3_Singularity_V3",
+          "author": "DataifyResearch",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/naklecha/caramel-2",
+          "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
           "rank": null
         },
         {
-          "name": "dust-research-v1-9b",
-          "author": "Sandflow",
+          "name": "sabi-noema-1.5",
+          "author": "sabicap",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
           "rank": null
         }
       ]
