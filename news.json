@@ -1,48 +1,28 @@
 {
-  "last_updated": "2026-12-23 22:57",
+  "last_updated": "2026-12-24 13:54",
   "news": [
     {
-      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 52,
+      "date": "2026-12-24",
+      "score": 43,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 199,
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 193,
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "date": "2026-12-24",
+      "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 66,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 95,
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "date": "2026-12-24",
+      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -51,7 +31,34 @@
       "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 288,
+      "score": 323,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "score": 543,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "score": 461,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "score": 71,
       "category": "model",
       "hot": false
     },
@@ -60,25 +67,16 @@
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 83,
+      "score": 191,
       "category": "tool",
       "hot": false
     },
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 242,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 288,
+      "score": 80,
       "category": "model",
       "hot": false
     },
@@ -115,6 +113,14 @@
       "hot": false
     },
     {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "date": "2026-12-23",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "date": "2026-12-23",
@@ -131,6 +137,14 @@
       "hot": false
     },
     {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "source": "OpenAI",
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23",
@@ -143,9 +157,17 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 1562,
+      "score": 1578,
       "category": "model",
       "hot": true
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -156,10 +178,20 @@
       "hot": false
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "source": "Hacker News",
       "date": "2026-12-22",
-      "source": "The Verge",
+      "score": 54,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 126,
       "category": "model",
       "hot": false
     },
@@ -236,14 +268,6 @@
       "hot": false
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "date": "2026-12-21",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "date": "2026-12-21",
@@ -252,16 +276,8 @@
       "hot": false
     },
     {
-      "title": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "date": "2026-12-21",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
@@ -280,14 +296,6 @@
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "date": "2026-12-21",
       "source": "BAIR",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "date": "2026-12-21",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -316,14 +324,6 @@
       "hot": false
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "date": "2026-12-21",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "date": "2026-12-21",
@@ -348,13 +348,6 @@
       "hot": false
     },
     {
-      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
-      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
-      "date": "2026-12-20",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
       "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
       "date": "2026-12-20",
@@ -362,9 +355,9 @@
       "hot": false
     },
     {
-      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
-      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
-      "date": "2026-12-19",
+      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
+      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
+      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
@@ -376,9 +369,9 @@
       "hot": false
     },
     {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
+      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
+      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
@@ -390,15 +383,22 @@
       "hot": false
     },
     {
-      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
-      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
-      "date": "2026-12-17",
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
+      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Жители Молдовы из-за выросших тарифов на газ занижают показания счетчиков с помощью ИИ",
       "url": "https://belta.by/world/view/zhiteli-moldovy-iz-za-vyrosshih-tarifov-na-gaz-zanizhajut-pokazanija-schetchikov-s-pomoschjju-ii-816075-2026/",
+      "date": "2026-12-17",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Лукашенко об ИИ: не надо преувеличивать и пугать людей, все в наших руках",
+      "url": "https://belta.by/president/view/lukashenko-ob-ii-ne-nado-preuvelichivat-i-pugat-ljudej-vse-v-nashih-rukah-816083-2026/",
       "date": "2026-12-17",
       "source": "БелТА",
       "hot": false
