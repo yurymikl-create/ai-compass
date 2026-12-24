@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 14:25",
+  "last_updated": "2026-12-24 23:16",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -86,8 +86,8 @@
       "in_catalog": true
     },
     {
-      "name": "NemoChonk-Flash-422B-A24B-Preview",
-      "author": "mistralai",
+      "name": "GLM-5.4",
+      "author": "zai-org",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -96,12 +96,6 @@
       "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "GLM-5.4",
-      "author": "zai-org",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "FLiTo",
@@ -116,6 +110,12 @@
       "in_catalog": false
     },
     {
+      "name": "NemoChonk-Flash-422B-A24B-Preview",
+      "author": "mistralai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "LTX-2.5",
       "author": "Lightricks",
       "source": "Hugging Face",
@@ -128,22 +128,16 @@
       "in_catalog": false
     },
     {
-      "name": "Qwen4-35B-A3B-GGUF",
-      "author": "unsloth",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
       "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Qwen4-35B-A3B-GGUF",
+      "author": "unsloth",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
@@ -152,16 +146,40 @@
       "in_catalog": false
     },
     {
-      "name": "Relic-Y2K-20B-Chat",
-      "author": "GeneralReasoning",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Muse-Glimmer-1.5-30B-GGUF",
       "author": "meta-models",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "Relic-Y2K-20B-Chat",
+      "author": "GeneralReasoning",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Hy4.1-flash",
+      "author": "tencent",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Neutrino-2",
+      "author": "FermionResearch",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Minimax-h3_Singularity_V3",
+      "author": "DataifyResearch",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "Mistral-5-Nano-Basalt",
@@ -176,34 +194,16 @@
       "in_catalog": true
     },
     {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "author": "nvidia",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "ACE-Music-V1-Flash",
       "author": "ACE-Music",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "Minimax-h3_Singularity_V3",
-      "author": "DataifyResearch",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "SmolSwarm-9B",
-      "author": "HuggingFaceSwarms",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Hy4.1-flash",
-      "author": "tencent",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Ideogram-4.6-dev-Comfy",
-      "author": "ideogram-ai",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "flux-3-image-klein-comfy",
@@ -212,22 +212,22 @@
       "in_catalog": false
     },
     {
+      "name": "Ideogram-4.6-dev-Comfy",
+      "author": "ideogram-ai",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "Muse-Glimmer-1.5-30B-NVFP4",
       "author": "meta-models",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "author": "nvidia",
+      "name": "SmolSwarm-9B",
+      "author": "HuggingFaceSwarms",
       "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "embeddinggemma-biomed",
-      "author": "google",
-      "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "ActionMeshV2",
@@ -379,6 +379,13 @@
       "author": "GeneralReasoning",
       "source": "Hugging Face",
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "rank": null
+    },
+    {
+      "name": "Neutrino-2",
+      "author": "FermionResearch",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "rank": null
     },
     {
@@ -6852,8 +6859,8 @@
           "in_catalog": true
         },
         {
-          "name": "NemoChonk-Flash-422B-A24B-Preview",
-          "author": "mistralai",
+          "name": "GLM-5.4",
+          "author": "zai-org",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -6862,12 +6869,6 @@
           "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": false
-        },
-        {
-          "name": "GLM-5.4",
-          "author": "zai-org",
-          "source": "Hugging Face",
-          "in_catalog": true
         },
         {
           "name": "FLiTo",
@@ -6882,6 +6883,12 @@
           "in_catalog": false
         },
         {
+          "name": "NemoChonk-Flash-422B-A24B-Preview",
+          "author": "mistralai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
           "name": "LTX-2.5",
           "author": "Lightricks",
           "source": "Hugging Face",
@@ -6894,22 +6901,16 @@
           "in_catalog": false
         },
         {
-          "name": "Qwen4-35B-A3B-GGUF",
-          "author": "unsloth",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
           "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Qwen4-35B-A3B-GGUF",
+          "author": "unsloth",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
@@ -6918,16 +6919,40 @@
           "in_catalog": false
         },
         {
-          "name": "Relic-Y2K-20B-Chat",
-          "author": "GeneralReasoning",
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "Muse-Glimmer-1.5-30B-GGUF",
           "author": "meta-models",
           "source": "Hugging Face",
           "in_catalog": true
+        },
+        {
+          "name": "Relic-Y2K-20B-Chat",
+          "author": "GeneralReasoning",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Hy4.1-flash",
+          "author": "tencent",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Neutrino-2",
+          "author": "FermionResearch",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Minimax-h3_Singularity_V3",
+          "author": "DataifyResearch",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "Mistral-5-Nano-Basalt",
@@ -6942,34 +6967,16 @@
           "in_catalog": true
         },
         {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "author": "nvidia",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
           "name": "ACE-Music-V1-Flash",
           "author": "ACE-Music",
           "source": "Hugging Face",
           "in_catalog": false
-        },
-        {
-          "name": "Minimax-h3_Singularity_V3",
-          "author": "DataifyResearch",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "SmolSwarm-9B",
-          "author": "HuggingFaceSwarms",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Hy4.1-flash",
-          "author": "tencent",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Ideogram-4.6-dev-Comfy",
-          "author": "ideogram-ai",
-          "source": "Hugging Face",
-          "in_catalog": true
         },
         {
           "name": "flux-3-image-klein-comfy",
@@ -6978,22 +6985,22 @@
           "in_catalog": false
         },
         {
+          "name": "Ideogram-4.6-dev-Comfy",
+          "author": "ideogram-ai",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
           "name": "Muse-Glimmer-1.5-30B-NVFP4",
           "author": "meta-models",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "author": "nvidia",
+          "name": "SmolSwarm-9B",
+          "author": "HuggingFaceSwarms",
           "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "embeddinggemma-biomed",
-          "author": "google",
-          "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "ActionMeshV2",
@@ -7102,6 +7109,13 @@
           "author": "GeneralReasoning",
           "source": "Hugging Face",
           "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+          "rank": null
+        },
+        {
+          "name": "Neutrino-2",
+          "author": "FermionResearch",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2",
           "rank": null
         },
         {
