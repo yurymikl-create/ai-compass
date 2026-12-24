@@ -393,6 +393,18 @@
       ok(g, 'new chip shows only recently added services',
         names().length === newNames.length && names().every(function (n) { return newNames.indexOf(n) !== -1; }),
         names().length + ' shown vs ' + newNames.length);
+
+      // The "New" chip must lead with the most recently added cards: the order
+      // comes from added_at (descending), not from the default priority sort.
+      var orderedNames = names();
+      var dated = DATA.filter(function (s) { return s.added_at; })
+        .sort(function (a, b) { return new Date(b.added_at) - new Date(a.added_at); })
+        .map(function (s) { return s.name; });
+      var firstVisible = orderedNames.filter(function (n) { return dated.indexOf(n) !== -1; });
+      var sortedFirst = dated.filter(function (n) { return firstVisible.indexOf(n) !== -1; });
+      ok(g, 'new chip sorts the most recent additions first',
+        firstVisible.join('|') === sortedFirst.join('|'),
+        (firstVisible[0] || '') + ' … vs … ' + (sortedFirst[0] || ''));
     }
 
     if (allChip) allChip.click();

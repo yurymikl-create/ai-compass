@@ -432,6 +432,40 @@ function noveltiesReportTests() {
   }
 }
 
+/* ------------------------------------------------- auto-apply watchlist hits */
+function applyWatchlistTests() {
+  const g = 'static:apply-watchlist';
+  const script = path.join(ROOT, 'apply_watchlist.py');
+  ok(g, 'apply_watchlist.py exists', existsSync(script));
+  if (!existsSync(script)) return;
+
+  const comp = spawnSync('python3', ['-m', 'py_compile', script], { cwd: ROOT, encoding: 'utf8' });
+  ok(g, 'apply_watchlist.py compiles', comp.status === 0, ((comp.stderr || '').trim().split('\n').slice(-1)[0]) || 'ok');
+
+  // It must reuse the shared card builders so an auto-added card passes the same
+  // checks as every other card.
+  const src = readFileSync(script, 'utf8');
+  ok(g, 'apply_watchlist.py reuses the shared card builders',
+    /from fetch_rankings import/.test(src) && /sync_aux_files/.test(src) && /service_line/.test(src),
+    'imports fetch_rankings builders + sync_aux_files');
+
+  // Dry run must be a safe no-op: nothing added, catalog untouched.
+  const before = readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const dry = spawnSync('python3', [script, '--dry-run'], { cwd: ROOT, encoding: 'utf8' });
+  const after = readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  ok(g, 'apply_watchlist.py --dry-run is a safe no-op',
+    dry.status === 0 && after === before, (dry.stdout || '').trim().split('\n').pop() || 'no output');
+
+  const workflow = path.join(ROOT, '.github', 'workflows', 'apply-watchlist.yml');
+  ok(g, 'apply-watchlist workflow exists', existsSync(workflow));
+  if (existsSync(workflow)) {
+    const yml = readFileSync(workflow, 'utf8');
+    ok(g, 'apply-watchlist runs on a schedule and commits',
+      /cron:/.test(yml) && /apply_watchlist\.py/.test(yml) && /run-tests\.mjs/.test(yml) && /index\.html/.test(yml),
+      'cron + apply_watchlist.py + tests + index.html');
+  }
+}
+
 /* ------------------------------------------------------- lifecycle status */
 function statusTests() {
   const g = 'static:status';
@@ -1377,6 +1411,7 @@ async function servicePageTests(base, chrome, profile) {
     newsCandidatesTests();
     noveltiesWatchlistTests();
     noveltiesReportTests();
+    applyWatchlistTests();
     statusTests();
     statusHistoryTests();
     geoChecksTests();

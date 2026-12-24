@@ -1201,6 +1201,20 @@
             });
         }
 
+        // For the "🆕 New" chip: newest additions first. Services without a date
+        // sort to the end, so the most recently added cards always lead.
+        function sortByAddedDesc(list) {
+            const copy = list.slice(); // never mutate the shared `services` array
+            return copy.sort((a, b) => {
+                const da = new Date(String(a.added_at || '')).getTime();
+                const db = new Date(String(b.added_at || '')).getTime();
+                if (isNaN(da) && isNaN(db)) return a.name.localeCompare(b.name);
+                if (isNaN(da)) return 1;
+                if (isNaN(db)) return -1;
+                return db - da;
+            });
+        }
+
         // --- Second-level grouping: category chips (sub-category + quick filters) ---
         const CATEGORY_CHIPS = {
             model: [
@@ -1448,6 +1462,7 @@
         // 'updated' is the vendor's own last release/update date, never our check date.
         function serviceMetaLine(service, lang) {
             const parts = [];
+            if (service.added_at) parts.push((lang === 'en' ? 'Added' : 'Добавлено') + ': ' + service.added_at);
             if (service.released) parts.push((lang === 'en' ? 'Released' : 'Релиз') + ': ' + service.released);
             if (service.updated) parts.push((lang === 'en' ? 'Latest update' : 'Обновление') + ': ' + service.updated);
             const rankNote = lang === 'en' ? service.rank_note_en : service.rank_note_ru;
@@ -1506,8 +1521,12 @@
                 return tabMatch && searchMatch && catMatch && geoMatch;
             });
 
-            // Сортировка
-            filteredServices = sortServices(filteredServices, sortBy);
+            // Сортировка. Когда выбран фильтр «Новинки», самые свежие добавления
+            // идут первыми, независимо от выбранной сортировки: в окне новинок
+            // пользователь смотрит именно на то, что добавили последним.
+            filteredServices = activeCategory === '__new'
+                ? sortByAddedDesc(filteredServices)
+                : sortServices(filteredServices, sortBy);
 
             if (filteredServices.length === 0) {
                 const emptyText = activeCategory === '__stale'

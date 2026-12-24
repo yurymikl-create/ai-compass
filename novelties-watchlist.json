@@ -33,14 +33,6 @@
       "closed": true,
       "aliases": ["Hailuo", "Hailuo AI", "MiniMax Video"],
       "url": "https://hailuoai.com"
-    },
-    {
-      "name": "Jimeng (ByteDance)",
-      "vendor": "ByteDance",
-      "category": "studio",
-      "closed": true,
-      "aliases": ["Jimeng", "Dreamina"],
-      "url": "https://jimeng.jianying.com"
     }
   ]
 }

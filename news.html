@@ -67,6 +67,18 @@
                 <button id="btn-en" class="active" onclick="switchLang('en')">EN</button> | 
                 <button id="btn-ru" onclick="switchLang('ru')">RU</button>
             </div>
+            <div id="news-admin-link" class="lang-switch" style="top: 3.2rem; right: 0; cursor: pointer;" onclick="toggleNewsAdmin()">
+                🛠 Admin
+            </div>
+            <div id="news-admin-box" style="display: none; position: absolute; top: 3.2rem; right: 0; background: white; padding: 0.75rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); font-size: 0.85rem; text-align: left; z-index: 5;">
+                <label class="lang-en" for="news-admin-token">Token:</label>
+                <label class="lang-ru" style="display: none;" for="news-admin-token">Токен:</label>
+                <input id="news-admin-token" type="password" style="width: 240px; padding: 0.3rem; border: 1px solid #d1d5db; border-radius: 6px;" />
+                <div style="margin-top: 0.4rem;">
+                    <button type="button" onclick="saveNewsAdmin()" class="review-promote">✓</button>
+                    <button type="button" onclick="clearNewsAdmin()" class="review-promote" style="background:#ef4444;">✕</button>
+                </div>
+            </div>
             <h1 class="lang-en">AI News & Updates</h1>
             <h1 class="lang-ru" style="display: none;">Новости и обновления ИИ</h1>
             <p class="subtitle lang-en">Models, regulation, sanctions, and local news for Belarus.</p>
@@ -374,17 +386,16 @@
             const block = document.getElementById('review-block');
             const container = document.getElementById('review-container');
             if (!block || !container) return;
+            const ru = UI_LANG === 'ru';
+            // Блок виден владельцу; без токена показываем подсказку, как его ввести.
             if (!reviewToken()) {
                 block.style.display = 'none';
                 return;
             }
             block.style.display = '';
-            const ru = UI_LANG === 'ru';
-            if (!REVIEW_DATA || !Array.isArray(REVIEW_DATA.watchlist_hits) || REVIEW_DATA.watchlist_hits.length === 0) {
-                container.innerHTML = '<p style="color:#6b7280;">' + (ru ? 'Кандидатов на ревью нет.' : 'Nothing to review.') + '</p>';
-                return;
-            }
-            container.innerHTML = REVIEW_DATA.watchlist_hits.map(hit => `
+            const hits = (REVIEW_DATA && Array.isArray(REVIEW_DATA.watchlist_hits)) ? REVIEW_DATA.watchlist_hits : [];
+            const rows = (REVIEW_DATA && Array.isArray(REVIEW_DATA.candidates)) ? REVIEW_DATA.candidates : [];
+            const watchRows = hits.map(hit => `
                 <div class="news-item">
                     <div class="news-content">
                         <h3 class="news-title">${hit.name} <span class="badge badge-cat badge-cat-tool">${hit.category || ''}</span></h3>
@@ -396,6 +407,55 @@
                     </button>
                 </div>
             `).join('');
+            const launchRows = rows
+                .filter(c => c && c.headline && c.closed !== true)
+                .slice(0, 12)
+                .map(c => `
+                <div class="news-item">
+                    <div class="news-content">
+                        <h3 class="news-title"><a href="${c.url}" target="_blank">${c.headline}</a></h3>
+                        <div class="news-meta">${c.vendor} · ${c.source} · ${c.date}</div>
+                    </div>
+                </div>
+            `).join('');
+            const body = (watchRows + launchRows) ||
+                '<p style="color:#6b7280;">' + (ru ? 'Кандидатов на ревью нет.' : 'Nothing to review.') + '</p>';
+            container.innerHTML = (hits.length
+                ? '<h4 style="margin:0 0 0.5rem; font-size:0.95rem; color:#10b981;">' + (ru ? 'Закрытые новинки' : 'Closed novelties') + '</h4>' + watchRows
+                : '') + (launchRows
+                ? '<h4 style="margin:1rem 0 0.5rem; font-size:0.95rem; color:#3b82f6;">' + (ru ? 'Релизы вендоров' : 'Vendor launches') + '</h4>' + launchRows
+                : '') || body;
+        }
+
+        function toggleNewsAdmin() {
+            const box = document.getElementById('news-admin-box');
+            if (!box) return;
+            const shown = box.style.display !== 'none';
+            box.style.display = shown ? 'none' : '';
+            if (!shown) {
+                const input = document.getElementById('news-admin-token');
+                if (input) input.value = reviewToken();
+            }
+        }
+
+        function saveNewsAdmin() {
+            const input = document.getElementById('news-admin-token');
+            const value = (input && input.value || '').trim();
+            if (!value) return;
+            try { localStorage.setItem(REVIEW_TOKEN_KEY, value); } catch (e) { /* private mode */ }
+            const box = document.getElementById('news-admin-box');
+            if (box) box.style.display = 'none';
+            if (input) input.value = '';
+            renderReviewBlock();
+        }
+
+        function clearNewsAdmin() {
+            try { localStorage.removeItem(REVIEW_TOKEN_KEY); } catch (e) { /* private mode */ }
+            const input = document.getElementById('news-admin-token');
+            if (input) input.value = '';
+            const box = document.getElementById('news-admin-box');
+            if (box) box.style.display = 'none';
+            renderReviewBlock();
         }
 
         async function queueReviewPromote(name, url, vendor, button) {
