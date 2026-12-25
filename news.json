@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-25 13:48",
+  "last_updated": "2026-12-25 22:56",
   "news": [
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "date": "2026-12-25",
+      "score": 99,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "date": "2026-12-25",
+      "score": 227,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "date": "2026-12-25",
+      "score": 52,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "date": "2026-12-25",
+      "score": 249,
+      "category": "model",
+      "hot": false
+    },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -34,47 +70,20 @@
       "hot": false
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 336,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 489,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 1725,
+      "score": 1889,
       "category": "model",
       "hot": true
-    },
-    {
-      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-      "source": "Hacker News",
-      "date": "2026-12-23",
-      "score": 137,
-      "category": "model",
-      "hot": false
     },
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 216,
+      "score": 217,
       "category": "tool",
       "hot": false
     },
@@ -151,15 +160,6 @@
       "hot": false
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "Hacker News",
-      "date": "2026-12-22",
-      "score": 1407,
-      "category": "model",
-      "hot": true
-    },
-    {
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News",
@@ -173,13 +173,13 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 1589,
+      "score": 1591,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -194,8 +194,8 @@
       "hot": false
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -206,7 +206,7 @@
       "url": "https://thinkingmachines.ai/news/inkling-interaction/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 241,
+      "score": 252,
       "category": "model",
       "hot": false
     },
@@ -279,21 +279,21 @@
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News",
       "date": "2026-12-21",
-      "score": 1228,
+      "score": 1375,
       "category": "model",
       "hot": true
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
@@ -334,15 +334,36 @@
   ],
   "regulation": [
     {
-      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
-      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
-      "date": "2026-12-24",
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "date": "2026-12-25",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Искусственный интеллект не заменит душу: мастер рассказала, как отличить настоящую вытинанку от подделки",
+      "url": "https://belta.by/culture/view/iskusstvennyj-intellekt-ne-zamenit-dushu-master-rasskazala-kak-otlichit-nastojaschuju-vytinanku-ot-817287-2026/",
+      "date": "2026-12-25",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
       "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
@@ -362,15 +383,15 @@
       "hot": false
     },
     {
-      "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
-      "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
+      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
+      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
       "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
-      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
+      "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
+      "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
       "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
@@ -379,27 +400,6 @@
       "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
       "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
       "date": "2026-12-19",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
-      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
-      "date": "2026-12-19",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
-      "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
-      "date": "2026-12-18",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
     }
