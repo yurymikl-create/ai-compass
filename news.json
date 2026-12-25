@@ -1,33 +1,6 @@
 {
-  "last_updated": "2026-12-24 22:56",
+  "last_updated": "2026-12-25 13:48",
   "news": [
-    {
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "source": "Hacker News",
-      "date": "2026-12-24",
-      "score": 118,
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-      "source": "Hacker News",
-      "date": "2026-12-24",
-      "score": 51,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-24",
-      "score": 84,
-      "category": "model",
-      "hot": false
-    },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -61,20 +34,20 @@
       "hot": false
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 486,
+      "score": 336,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 633,
+      "score": 489,
       "category": "model",
       "hot": true
     },
@@ -83,16 +56,16 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 740,
+      "score": 1725,
       "category": "model",
       "hot": true
     },
     {
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 181,
+      "score": 137,
       "category": "model",
       "hot": false
     },
@@ -101,7 +74,7 @@
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
       "date": "2026-12-23",
-      "score": 208,
+      "score": 216,
       "category": "tool",
       "hot": false
     },
@@ -178,8 +151,35 @@
       "hot": false
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 1407,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 1764,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "date": "2026-12-22",
+      "score": 1589,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -194,8 +194,8 @@
       "hot": false
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -206,7 +206,7 @@
       "url": "https://thinkingmachines.ai/news/inkling-interaction/",
       "source": "Hacker News",
       "date": "2026-12-22",
-      "score": 214,
+      "score": 241,
       "category": "model",
       "hot": false
     },
@@ -279,21 +279,21 @@
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News",
       "date": "2026-12-21",
-      "score": 454,
+      "score": 1228,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
@@ -334,15 +334,15 @@
   ],
   "regulation": [
     {
-      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
-      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
-      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
+      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
+      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
@@ -362,13 +362,6 @@
       "hot": false
     },
     {
-      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
-      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
-      "date": "2026-12-20",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
       "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
       "date": "2026-12-20",
@@ -376,9 +369,9 @@
       "hot": false
     },
     {
-      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
-      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
-      "date": "2026-12-19",
+      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
+      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
+      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     },
@@ -390,15 +383,22 @@
       "hot": false
     },
     {
-      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
-      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
-      "date": "2026-12-18",
+      "title": "В США планируют передать ИИ контроль над полетами на больших высотах",
+      "url": "https://belta.by/world/view/v-ssha-planirujut-peredat-ii-kontrol-nad-poletami-na-bolshih-vysotah-816400-2026/",
+      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Хакеры атаковали Международный союз биатлонистов и похитили персональные данные",
       "url": "https://belta.by/world/view/hakery-atakovali-mezhdunarodnyj-sojuz-biatlonistov-i-pohitili-personalnye-dannye-816375-2026/",
+      "date": "2026-12-18",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Как искусственный интеллект помогает готовить специалистов будущего, рассказал делегат ВНС",
+      "url": "https://belta.by/society/view/kak-iskusstvennyj-intellekt-pomogaet-gotovit-spetsialistov-buduschego-rasskazal-delegat-vns-816355-2026/",
       "date": "2026-12-18",
       "source": "БелТА",
       "hot": false
