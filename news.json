@@ -1,9 +1,36 @@
 {
-  "last_updated": "2026-12-27 13:18",
+  "last_updated": "2026-12-27 22:17",
   "news": [
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "score": 469,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "score": 98,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "score": 308,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
       "source": "Hacker News",
       "date": "2026-12-27",
       "score": 75,
@@ -11,47 +38,63 @@
       "hot": false
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "source": "Hacker News",
       "date": "2026-12-27",
-      "score": 191,
+      "score": 92,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News",
-      "date": "2026-12-26",
-      "score": 238,
+      "date": "2026-12-27",
+      "score": 137,
       "category": "model",
-      "hot": true
+      "hot": false
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "score": 183,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "date": "2026-12-27",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27",
+      "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "date": "2026-12-26",
-      "score": 1090,
+      "score": 1163,
       "category": "model",
       "hot": true
-    },
-    {
-      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "url": "https://news.ycombinator.com/item?id=51060903",
-      "source": "Hacker News",
-      "date": "2026-12-26",
-      "score": 60,
-      "category": "model",
-      "hot": false
     },
     {
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "Hacker News",
       "date": "2026-12-26",
-      "score": 195,
+      "score": 211,
       "category": "model",
       "hot": false
     },
@@ -69,33 +112,6 @@
       "date": "2026-12-26",
       "source": "TechCrunch AI",
       "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "date": "2026-12-25",
-      "score": 469,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "date": "2026-12-25",
-      "score": 426,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "source": "Hacker News",
-      "date": "2026-12-25",
-      "score": 81,
-      "category": "platform",
       "hot": false
     },
     {
@@ -220,16 +236,8 @@
       "hot": false
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -244,18 +252,18 @@
       "hot": false
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "date": "2026-12-22",
-      "source": "TechCrunch AI",
+      "source": "Google DeepMind",
       "category": "model",
       "hot": false
     },
@@ -284,16 +292,16 @@
       "hot": false
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "date": "2026-12-21",
       "source": "The Verge",
       "category": "model",
@@ -322,20 +330,26 @@
       "source": "Google AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "date": "2026-12-21",
-      "source": "OpenAI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
+      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
+      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -348,22 +362,22 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
-      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
       "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
@@ -386,20 +400,6 @@
       "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
       "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
       "date": "2026-12-20",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Цех по подготовке специалистов в сфере роботизации планируется создать в каждой области - Минобразования",
-      "url": "https://belta.by/society/view/tseh-po-podgotovke-spetsialistov-v-sfere-robotizatsii-planiruetsja-sozdat-v-kazhdoj-oblasti-816520-2026/",
-      "date": "2026-12-20",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Роботизация экономики поспособствует промышленному ускорению - эксперт",
-      "url": "https://belta.by/economics/view/robotizatsija-ekonomiki-posposobstvuet-promyshlennomu-uskoreniju-ekspert-816421-2026/",
-      "date": "2026-12-19",
       "source": "БелТА",
       "hot": false
     }
