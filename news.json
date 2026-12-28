@@ -1,21 +1,64 @@
 {
-  "last_updated": "2026-12-27 22:17",
+  "last_updated": "2026-12-28 16:41",
   "news": [
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 172,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 104,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 280,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "date": "2026-12-28",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "date": "2026-12-28",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "Hacker News",
       "date": "2026-12-27",
-      "score": 469,
+      "score": 557,
       "category": "model",
       "hot": true
     },
     {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
       "source": "Hacker News",
       "date": "2026-12-27",
-      "score": 98,
+      "score": 535,
       "category": "model",
       "hot": true
     },
@@ -24,34 +67,25 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News",
       "date": "2026-12-27",
-      "score": 308,
+      "score": 424,
       "category": "model",
       "hot": true
-    },
-    {
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 75,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Things AI won't do in 2027",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 92,
-      "category": "model",
-      "hot": false
     },
     {
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News",
       "date": "2026-12-27",
-      "score": 137,
+      "score": 145,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "score": 72,
       "category": "model",
       "hot": false
     },
@@ -60,7 +94,7 @@
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "source": "Hacker News",
       "date": "2026-12-27",
-      "score": 183,
+      "score": 288,
       "category": "model",
       "hot": false
     },
@@ -85,18 +119,9 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "date": "2026-12-26",
-      "score": 1163,
+      "score": 1192,
       "category": "model",
       "hot": true
-    },
-    {
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "Hacker News",
-      "date": "2026-12-26",
-      "score": 211,
-      "category": "model",
-      "hot": false
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -155,13 +180,12 @@
       "hot": false
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "date": "2026-12-23",
-      "score": 2003,
+      "source": "The Verge",
       "category": "model",
-      "hot": true
+      "hot": false
     },
     {
       "title": "Friend’s AI pendant is now $999 per month",
@@ -172,16 +196,16 @@
       "hot": false
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "date": "2026-12-23",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "date": "2026-12-23",
       "source": "The Verge",
       "category": "model",
@@ -244,16 +268,8 @@
       "hot": false
     },
     {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "date": "2026-12-22",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
       "date": "2026-12-22",
       "source": "The Verge",
       "category": "model",
@@ -292,18 +308,10 @@
       "hot": false
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "date": "2026-12-21",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "date": "2026-12-21",
-      "source": "The Verge",
+      "source": "Google AI",
       "category": "model",
       "hot": false
     },
@@ -322,21 +330,13 @@
       "source": "BAIR",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "date": "2026-12-21",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
     }
   ],
   "regulation": [
     {
-      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
-      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
-      "date": "2026-12-27",
+      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
+      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -348,8 +348,15 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
+      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -362,22 +369,22 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
-      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
       "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
+      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
@@ -393,13 +400,6 @@
       "title": "Беларусь формирует собственную модель роботизации, не копирующую чужие - аналитик",
       "url": "https://belta.by/society/view/belarus-formiruet-sobstvennuju-model-robotizatsii-ne-kopirujuschuju-chuzhie-analitik-816653-2026/",
       "date": "2026-12-21",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Великобритания задействует ИИ для анализа боевых действий в Украине - FT",
-      "url": "https://belta.by/world/view/velikobritanija-zadejstvuet-ii-dlja-analiza-boevyh-dejstvij-v-ukraine-ft-816531-2026/",
-      "date": "2026-12-20",
       "source": "БелТА",
       "hot": false
     }
