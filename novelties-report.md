@@ -1,6 +1,6 @@
 # AI Compass — weekly novelty report
 
-_Generated 2026-12-24 (window: last 7 days, from 2026-12-17)._
+_Generated 2026-12-28 (window: last 7 days, from 2026-12-21)._
 
 > This report is a summary only. Nothing here edits the catalog: closed
 > products are always reviewed by a human before they are added.
@@ -12,7 +12,6 @@ _Generated 2026-12-24 (window: last 7 days, from 2026-12-17)._
 | Anthropic | 2026-12-21 | Anthropic debuts new models with controversial restrictions on AI research |
 | Anthropic | 2026-12-21 | Anthropic releases new Sonnet and Opus models with enhanced 3D skills |
 | OpenAI | 2026-12-21 | OpenAI Voyager announced |
-| Google | 2026-12-18 | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension |
 
 ## 2. Closed-product watchlist mentions
 
@@ -26,7 +25,7 @@ _All watched products are in the catalog._
 
 - Planned next: Trae (ByteDance)
 - Knowledge-base candidates not yet in the catalog: 1
-- Catalog cards added in the window: 5 (2026-12-23, 2026-12-23, 2026-12-22, 2026-12-19, 2026-12-19)
+- Catalog cards added in the window: 3 (2026-12-23, 2026-12-23, 2026-12-22)
 
 ## 5. What to do
 
