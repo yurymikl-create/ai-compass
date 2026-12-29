@@ -1,75 +1,100 @@
 {
-  "last_updated": "2026-12-29 01:55",
+  "last_updated": "2026-12-29 15:01",
   "news": [
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
       "source": "Hacker News",
-      "date": "2026-12-28",
-      "score": 1825,
+      "date": "2026-12-29",
+      "score": 528,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "Hacker News",
-      "date": "2026-12-28",
-      "score": 405,
+      "date": "2026-12-29",
+      "score": 921,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News",
-      "date": "2026-12-28",
-      "score": 682,
+      "date": "2026-12-29",
+      "score": 365,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
       "source": "Hacker News",
-      "date": "2026-12-28",
-      "score": 110,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Claude Desktop ran hidden system checks on users' PCs",
-      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
-      "source": "Hacker News",
-      "date": "2026-12-28",
-      "score": 60,
-      "category": "tool",
-      "hot": false
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "Hacker News",
-      "date": "2026-12-28",
-      "score": 144,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "source": "Hacker News",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "score": 56,
       "category": "model",
       "hot": false
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "source": "Hacker News",
+      "date": "2026-12-29",
+      "score": 119,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "date": "2026-12-29",
+      "score": 221,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 1059,
+      "category": "tool",
+      "hot": true
     },
     {
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
       "date": "2026-12-28",
-      "score": 286,
+      "score": 778,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 136,
       "category": "model",
       "hot": false
     },
@@ -122,6 +147,15 @@
       "hot": false
     },
     {
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "source": "Hacker News",
+      "date": "2026-12-27",
+      "score": 191,
+      "category": "model",
+      "hot": false
+    },
+    {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "date": "2026-12-27",
@@ -134,24 +168,6 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "date": "2026-12-27",
       "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "source": "Hacker News",
-      "date": "2026-12-26",
-      "score": 51,
-      "category": "platform",
-      "hot": false
-    },
-    {
-      "title": "Biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "source": "Hacker News",
-      "date": "2026-12-26",
-      "score": 125,
       "category": "model",
       "hot": false
     },
@@ -180,16 +196,16 @@
       "hot": false
     },
     {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "date": "2026-12-24",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "date": "2026-12-24",
       "source": "The Verge",
       "category": "model",
@@ -220,27 +236,19 @@
       "hot": false
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "date": "2026-12-23",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "date": "2026-12-23",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "The year AI broke our faith in the written world",
       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "date": "2026-12-23",
       "source": "The Verge",
       "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "category": "platform",
       "hot": false
     },
     {
@@ -264,14 +272,6 @@
       "url": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23",
       "source": "OpenAI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "date": "2026-12-22",
-      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -334,9 +334,9 @@
   ],
   "regulation": [
     {
-      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
-      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
-      "date": "2026-12-28",
+      "title": "ИИ, облачные сервисы, цифровая инфраструктура - А1 предлагает комплексные решения для бизнеса",
+      "url": "https://belta.by/economics/view/ii-oblachnye-servisy-tsifrovaja-infrastruktura-a1-predlagaet-kompleksnye-reshenija-dlja-biznesa-817699-2026/",
+      "date": "2026-12-29",
       "source": "БелТА",
       "hot": false
     },
@@ -348,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
-      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
-      "date": "2026-12-27",
+      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
+      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -362,8 +362,15 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
+      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -376,16 +383,9 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
-      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
@@ -397,9 +397,9 @@
       "hot": false
     },
     {
-      "title": "Китай разработает не менее 100 стандартов для человекоподобных роботов к 2028 году",
-      "url": "https://belta.by/tech/view/kitaj-razrabotaet-ne-menee-100-standartov-dlja-chelovekopodobnyh-robotov-k-2028-godu-816802-2026/",
-      "date": "2026-12-22",
+      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
+      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     }
