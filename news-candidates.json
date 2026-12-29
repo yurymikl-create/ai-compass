@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-29 15:01",
+  "last_updated": "2026-12-29 23:40",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Google",
+      "headline": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "date": "2026-12-29",
+      "reason": "launch wording in a vendor headline",
+      "closed": false
+    },
+    {
+      "vendor": "Google",
+      "headline": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "date": "2026-12-29",
+      "reason": "launch wording in a vendor headline",
+      "closed": false
+    },
     {
       "vendor": "OpenAI",
       "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
