@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 15:28",
+  "last_updated": "2026-12-29 23:56",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -74,16 +74,16 @@
       "in_catalog": true
     },
     {
-      "name": "Muse-Glimmer-1.5-30B",
-      "author": "meta-models",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "Neutrino-2",
       "author": "FermionResearch",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B",
+      "author": "meta-models",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Qwen4-35B-A3B",
@@ -98,28 +98,28 @@
       "in_catalog": true
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214",
-      "author": "deepseek-ai",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "neutts-mini-1",
       "author": "neuphonic",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "Ling-3.3-flash",
-      "author": "inclusionAI",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "author": "deepseek-ai",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Hy4.1-flash",
       "author": "tencent",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "Ling-3.3-flash",
+      "author": "inclusionAI",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "MAGI-2",
@@ -146,13 +146,13 @@
       "in_catalog": true
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": false
@@ -170,16 +170,16 @@
       "in_catalog": false
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GGUF",
-      "author": "unsloth",
+      "name": "MiniCPM-o-5_5",
+      "author": "openbmb",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "Muse-Glimmer-1.5-30B-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -188,20 +188,8 @@
       "in_catalog": true
     },
     {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "ZONOS3-Small",
-      "author": "Zyphra",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-      "author": "nvidia",
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -212,10 +200,34 @@
       "in_catalog": false
     },
     {
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "daughter-eim1",
       "author": "Sauers",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "ZONOS3-Small",
+      "author": "Zyphra",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Agent-Venus-35BA3B",
+      "author": "inclusionAI",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "author": "nvidia",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
@@ -228,18 +240,6 @@
       "author": "apple",
       "source": "Hugging Face",
       "in_catalog": false
-    },
-    {
-      "name": "sam3",
-      "author": "facebook",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Ideogram-4.6-dev-Comfy",
-      "author": "ideogram-ai",
-      "source": "Hugging Face",
-      "in_catalog": true
     },
     {
       "name": "Kimi K3.2 Flash (Low)",
@@ -338,11 +338,6 @@
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "sam3",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
-    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
@@ -364,6 +359,11 @@
     },
     {
       "name": "FLiTo",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "Ling-3.3-flash",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     }
@@ -419,6 +419,13 @@
       "rank": null
     },
     {
+      "name": "daughter-eim1",
+      "author": "Sauers",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Sauers/daughter-eim1",
+      "rank": null
+    },
+    {
       "name": "ZONOS3-Small",
       "author": "Zyphra",
       "source": "Hugging Face",
@@ -426,10 +433,10 @@
       "rank": null
     },
     {
-      "name": "daughter-eim1",
-      "author": "Sauers",
+      "name": "Agent-Venus-35BA3B",
+      "author": "inclusionAI",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/Sauers/daughter-eim1",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
       "rank": null
     }
   ],
@@ -8751,16 +8758,16 @@
           "in_catalog": true
         },
         {
-          "name": "Muse-Glimmer-1.5-30B",
-          "author": "meta-models",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "Neutrino-2",
           "author": "FermionResearch",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Muse-Glimmer-1.5-30B",
+          "author": "meta-models",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "Qwen4-35B-A3B",
@@ -8775,28 +8782,28 @@
           "in_catalog": true
         },
         {
-          "name": "DeepSeek-V4.1-Flash-1214",
-          "author": "deepseek-ai",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "neutts-mini-1",
           "author": "neuphonic",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "Ling-3.3-flash",
-          "author": "inclusionAI",
+          "name": "DeepSeek-V4.1-Flash-1214",
+          "author": "deepseek-ai",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "Hy4.1-flash",
           "author": "tencent",
           "source": "Hugging Face",
           "in_catalog": true
+        },
+        {
+          "name": "Ling-3.3-flash",
+          "author": "inclusionAI",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "MAGI-2",
@@ -8823,13 +8830,13 @@
           "in_catalog": true
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+          "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
           "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
           "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": false
@@ -8847,16 +8854,16 @@
           "in_catalog": false
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-GGUF",
-          "author": "unsloth",
+          "name": "MiniCPM-o-5_5",
+          "author": "openbmb",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "Muse-Glimmer-1.5-30B-GGUF",
+          "author": "unsloth",
           "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "Qwen4-35B-A3B-Uncensored-GGUF",
@@ -8865,20 +8872,8 @@
           "in_catalog": true
         },
         {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "ZONOS3-Small",
-          "author": "Zyphra",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-          "author": "nvidia",
+          "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -8889,10 +8884,34 @@
           "in_catalog": false
         },
         {
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
           "name": "daughter-eim1",
           "author": "Sauers",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "ZONOS3-Small",
+          "author": "Zyphra",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Agent-Venus-35BA3B",
+          "author": "inclusionAI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "author": "nvidia",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
@@ -8905,18 +8924,6 @@
           "author": "apple",
           "source": "Hugging Face",
           "in_catalog": false
-        },
-        {
-          "name": "sam3",
-          "author": "facebook",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Ideogram-4.6-dev-Comfy",
-          "author": "ideogram-ai",
-          "source": "Hugging Face",
-          "in_catalog": true
         },
         {
           "name": "Kimi K3.2 Flash (Low)",
@@ -9043,6 +9050,13 @@
           "rank": null
         },
         {
+          "name": "daughter-eim1",
+          "author": "Sauers",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Sauers/daughter-eim1",
+          "rank": null
+        },
+        {
           "name": "ZONOS3-Small",
           "author": "Zyphra",
           "source": "Hugging Face",
@@ -9050,10 +9064,10 @@
           "rank": null
         },
         {
-          "name": "daughter-eim1",
-          "author": "Sauers",
+          "name": "Agent-Venus-35BA3B",
+          "author": "inclusionAI",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/Sauers/daughter-eim1",
+          "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
           "rank": null
         }
       ]
