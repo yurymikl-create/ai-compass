@@ -1,30 +1,75 @@
 {
-  "last_updated": "2026-12-28 16:41",
+  "last_updated": "2026-12-29 01:55",
   "news": [
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News",
       "date": "2026-12-28",
-      "score": 172,
+      "score": 1825,
       "category": "model",
-      "hot": false
+      "hot": true
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 405,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 682,
+      "category": "model",
+      "hot": true
     },
     {
       "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
       "url": "https://echo.ls/smb1-ace/",
       "source": "Hacker News",
       "date": "2026-12-28",
-      "score": 104,
+      "score": 110,
       "category": "model",
       "hot": false
     },
     {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
       "source": "Hacker News",
       "date": "2026-12-28",
-      "score": 280,
+      "score": 60,
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 144,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 56,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "date": "2026-12-28",
+      "score": 286,
       "category": "model",
       "hot": false
     },
@@ -45,56 +90,34 @@
       "hot": false
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 557,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 535,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 424,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 145,
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "date": "2026-12-28",
+      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 72,
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-28",
+      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "source": "Hacker News",
-      "date": "2026-12-27",
-      "score": 288,
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28",
+      "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28",
+      "source": "Google AI",
       "category": "model",
       "hot": false
     },
@@ -115,13 +138,22 @@
       "hot": false
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
       "source": "Hacker News",
       "date": "2026-12-26",
-      "score": 1192,
+      "score": 51,
+      "category": "platform",
+      "hot": false
+    },
+    {
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "source": "Hacker News",
+      "date": "2026-12-26",
+      "score": 125,
       "category": "model",
-      "hot": true
+      "hot": false
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -180,16 +212,16 @@
       "hot": false
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "date": "2026-12-23",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "date": "2026-12-23",
       "source": "The Verge",
       "category": "model",
@@ -208,30 +240,6 @@
       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "date": "2026-12-23",
       "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "date": "2026-12-23",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "date": "2026-12-23",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "date": "2026-12-23",
-      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -308,14 +316,6 @@
       "hot": false
     },
     {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "date": "2026-12-21",
-      "source": "Google AI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Learning Continually from Inference Compute",
       "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "date": "2026-12-21",
@@ -341,9 +341,9 @@
       "hot": false
     },
     {
-      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
-      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
-      "date": "2026-12-27",
+      "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
+      "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -355,8 +355,15 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
+      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -369,16 +376,9 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
-      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
@@ -390,16 +390,16 @@
       "hot": false
     },
     {
-      "title": "Китай разработает не менее 100 стандартов для человекоподобных роботов к 2028 году",
-      "url": "https://belta.by/tech/view/kitaj-razrabotaet-ne-menee-100-standartov-dlja-chelovekopodobnyh-robotov-k-2028-godu-816802-2026/",
-      "date": "2026-12-22",
+      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
+      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
-      "title": "Беларусь формирует собственную модель роботизации, не копирующую чужие - аналитик",
-      "url": "https://belta.by/society/view/belarus-formiruet-sobstvennuju-model-robotizatsii-ne-kopirujuschuju-chuzhie-analitik-816653-2026/",
-      "date": "2026-12-21",
+      "title": "Китай разработает не менее 100 стандартов для человекоподобных роботов к 2028 году",
+      "url": "https://belta.by/tech/view/kitaj-razrabotaet-ne-menee-100-standartov-dlja-chelovekopodobnyh-robotov-k-2028-godu-816802-2026/",
+      "date": "2026-12-22",
       "source": "БелТА",
       "hot": false
     }
