@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-30 14:20",
+  "last_updated": "2026-12-30 23:38",
   "news": [
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "date": "2026-12-30",
+      "score": 407,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
@@ -10,11 +19,54 @@
       "hot": true
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "source": "Hacker News",
       "date": "2026-12-30",
-      "score": 180,
+      "score": 85,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "Hacker News",
+      "date": "2026-12-30",
+      "score": 162,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "source": "Hacker News",
+      "date": "2026-12-30",
+      "score": 40,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "source": "Hacker News",
+      "date": "2026-12-30",
+      "score": 63,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "category": "platform",
+      "hot": false
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "date": "2026-12-30",
+      "source": "The Verge",
       "category": "model",
       "hot": false
     },
@@ -27,38 +79,19 @@
       "hot": false
     },
     {
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 742,
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "date": "2026-12-30",
+      "source": "TechCrunch AI",
       "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 1102,
-      "category": "model",
-      "hot": true
+      "hot": false
     },
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 712,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 979,
+      "score": 721,
       "category": "model",
       "hot": true
     },
@@ -67,34 +100,25 @@
       "url": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 561,
+      "score": 595,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 238,
+      "score": 1018,
       "category": "model",
-      "hot": false
+      "hot": true
     },
     {
       "title": "An image diffusion model inside a font",
       "url": "https://glyphs.maxbridgland.com/",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 53,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 285,
+      "score": 57,
       "category": "model",
       "hot": false
     },
@@ -103,7 +127,7 @@
       "url": "https://github.com/colombo-77/trapman",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 156,
+      "score": 189,
       "category": "model",
       "hot": false
     },
@@ -220,18 +244,18 @@
       "hot": false
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "date": "2026-12-27",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "date": "2026-12-27",
       "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27",
+      "source": "Google DeepMind",
       "category": "model",
       "hot": false
     },
@@ -249,30 +273,6 @@
       "date": "2026-12-26",
       "source": "TechCrunch AI",
       "category": "model",
-      "hot": false
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "date": "2026-12-25",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "date": "2026-12-24",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "date": "2026-12-23",
-      "source": "The Verge",
-      "category": "platform",
       "hot": false
     },
     {
@@ -341,13 +341,6 @@
       "hot": false
     },
     {
-      "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
-      "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
-      "date": "2026-12-28",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
       "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
       "date": "2026-12-28",
@@ -355,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
-      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
-      "date": "2026-12-27",
+      "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
+      "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -369,8 +362,15 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
+      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -383,22 +383,22 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
-      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
       "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
