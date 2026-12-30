@@ -1,7 +1,16 @@
 {
-  "last_updated": "2026-12-29 23:40",
+  "last_updated": "2026-12-30 14:20",
   "note": "Human review only: nothing here is added to the catalog automatically.",
   "candidates": [
+    {
+      "vendor": "Google",
+      "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "date": "2026-12-30",
+      "reason": "launch wording in a vendor headline",
+      "closed": false
+    },
     {
       "vendor": "Google",
       "headline": "The latest AI news we announced in December 2026",
