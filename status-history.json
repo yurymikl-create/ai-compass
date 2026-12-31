@@ -226,7 +226,15 @@
         "to": "ok",
         "reason": "ok"
       }
+    ],
+    "2026-12-31": [
+      {
+        "name": "Veda AI",
+        "from": "ok",
+        "to": "unverified",
+        "reason": "http-429"
+      }
     ]
   },
-  "updated_at": "2026-12-24T12:28:55Z"
+  "updated_at": "2026-12-31T06:38:09Z"
 }
