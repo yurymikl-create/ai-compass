@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 15:51",
+  "last_updated": "2026-12-31 23:54",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -74,28 +74,28 @@
       "in_catalog": false
     },
     {
-      "name": "Neutrino-2",
-      "author": "FermionResearch",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Qwen4-35B-A3B",
       "author": "Qwen",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
-      "name": "Muse-Glimmer-1.5-30B",
-      "author": "meta-models",
+      "name": "Neutrino-2",
+      "author": "FermionResearch",
       "source": "Hugging Face",
-      "in_catalog": true
+      "in_catalog": false
     },
     {
       "name": "MAGI-2",
       "author": "sand-ai",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B",
+      "author": "meta-models",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "neutts-mini-1",
@@ -110,6 +110,12 @@
       "in_catalog": false
     },
     {
+      "name": "Qwen4-35B-A3B-GGUF",
+      "author": "unsloth",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
       "name": "GLM-5.4",
       "author": "zai-org",
       "source": "Hugging Face",
@@ -122,8 +128,8 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-GGUF",
-      "author": "unsloth",
+      "name": "LTX-2.5",
+      "author": "Lightricks",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -134,14 +140,8 @@
       "in_catalog": true
     },
     {
-      "name": "LTX-2.5",
-      "author": "Lightricks",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "stem-fission",
+      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -152,14 +152,8 @@
       "in_catalog": true
     },
     {
-      "name": "stem-fission",
-      "author": "facebook",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Hy4.1-flash",
-      "author": "tencent",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
       "source": "Hugging Face",
       "in_catalog": true
     },
@@ -170,10 +164,22 @@
       "in_catalog": true
     },
     {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
+      "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Hy4.1-flash",
+      "author": "tencent",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "author": "oracomputing",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "flux-3-image-klein-comfy",
@@ -188,26 +194,14 @@
       "in_catalog": false
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
-      "author": "oracomputing",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Agent-Venus-35BA3B",
       "author": "inclusionAI",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Agnes-3.1-Flash",
+      "author": "Agnes-AI",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -218,14 +212,26 @@
       "in_catalog": false
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GGUF",
-      "author": "unsloth",
+      "name": "sam-3d-body-dinov3",
+      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "sam-3d-body-dinov3",
-      "author": "facebook",
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-GGUF",
+      "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -236,10 +242,28 @@
       "in_catalog": true
     },
     {
-      "name": "sam3",
-      "author": "facebook",
-      "source": "Hugging Face",
-      "in_catalog": false
+      "name": "Grok 5 (Low)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
+    },
+    {
+      "name": "Grok 5 (Medium)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
+    },
+    {
+      "name": "Grok 5 (High)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
+    },
+    {
+      "name": "Grok 5 (Max)",
+      "author": "",
+      "source": "Artificial Analysis",
+      "in_catalog": true
     },
     {
       "name": "Xing4.1-flash",
@@ -288,45 +312,10 @@
       "author": "",
       "source": "Artificial Analysis",
       "in_catalog": false
-    },
-    {
-      "name": "dfs-flash1 Methodology updated · 23 Dec Artificial Analysis",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": false
-    },
-    {
-      "name": "Kimi K3.2 Flash (Max)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": true
-    },
-    {
-      "name": "Muse Ember 1.1 (High)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": false
-    },
-    {
-      "name": "Muse Ember 1.1 (Xhigh)",
-      "author": "",
-      "source": "Artificial Analysis",
-      "in_catalog": false
     }
   ],
-  "auto_added": [
-    "Trae (ByteDance)"
-  ],
-  "auto_added_details": [
-    {
-      "name": "Trae (ByteDance)",
-      "source": "catalog-candidates.json (planned)",
-      "rank": null,
-      "downloads": null,
-      "url": "https://www.trae.ai",
-      "reason": "novelty-quota"
-    }
-  ],
+  "auto_added": [],
+  "auto_added_details": [],
   "auto_add_skipped": [
     {
       "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
@@ -344,17 +333,12 @@
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "flux-3-image-klein-comfy",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
-    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "sam3",
+      "name": "flux-3-image-klein-comfy",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     },
@@ -374,7 +358,12 @@
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "Ling-3.3-flash",
+      "name": "neutts-mini-1",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "Neutrino-2",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     }
@@ -382,20 +371,6 @@
   "candidates": [
     {
       "name": "Xing4.1-flash",
-      "author": "",
-      "source": "Artificial Analysis",
-      "url": "https://artificialanalysis.ai/",
-      "rank": null
-    },
-    {
-      "name": "dfs-flash1 Methodology updated · 23 Dec Artificial Analysis",
-      "author": "",
-      "source": "Artificial Analysis",
-      "url": "https://artificialanalysis.ai/",
-      "rank": null
-    },
-    {
-      "name": "Muse Ember 1.1",
       "author": "",
       "source": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/",
@@ -430,17 +405,24 @@
       "rank": null
     },
     {
-      "name": "loyal-6gb",
-      "author": "LoyalAI",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "rank": null
-    },
-    {
       "name": "Agent-Venus-35BA3B",
       "author": "inclusionAI",
       "source": "Hugging Face",
       "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "rank": null
+    },
+    {
+      "name": "Agnes-3.1-Flash",
+      "author": "Agnes-AI",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "rank": null
+    },
+    {
+      "name": "loyal-6gb",
+      "author": "LoyalAI",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "rank": null
     }
   ],
@@ -9535,28 +9517,28 @@
           "in_catalog": false
         },
         {
-          "name": "Neutrino-2",
-          "author": "FermionResearch",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "Qwen4-35B-A3B",
           "author": "Qwen",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
-          "name": "Muse-Glimmer-1.5-30B",
-          "author": "meta-models",
+          "name": "Neutrino-2",
+          "author": "FermionResearch",
           "source": "Hugging Face",
-          "in_catalog": true
+          "in_catalog": false
         },
         {
           "name": "MAGI-2",
           "author": "sand-ai",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Muse-Glimmer-1.5-30B",
+          "author": "meta-models",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "neutts-mini-1",
@@ -9571,6 +9553,12 @@
           "in_catalog": false
         },
         {
+          "name": "Qwen4-35B-A3B-GGUF",
+          "author": "unsloth",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
           "name": "GLM-5.4",
           "author": "zai-org",
           "source": "Hugging Face",
@@ -9583,8 +9571,8 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-GGUF",
-          "author": "unsloth",
+          "name": "LTX-2.5",
+          "author": "Lightricks",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -9595,14 +9583,8 @@
           "in_catalog": true
         },
         {
-          "name": "LTX-2.5",
-          "author": "Lightricks",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "stem-fission",
+          "author": "facebook",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -9613,14 +9595,8 @@
           "in_catalog": true
         },
         {
-          "name": "stem-fission",
-          "author": "facebook",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Hy4.1-flash",
-          "author": "tencent",
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
           "source": "Hugging Face",
           "in_catalog": true
         },
@@ -9631,10 +9607,22 @@
           "in_catalog": true
         },
         {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
+          "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Hy4.1-flash",
+          "author": "tencent",
           "source": "Hugging Face",
           "in_catalog": true
+        },
+        {
+          "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
+          "author": "oracomputing",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "flux-3-image-klein-comfy",
@@ -9649,26 +9637,14 @@
           "in_catalog": false
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-Ora-GGUF",
-          "author": "oracomputing",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "Agent-Venus-35BA3B",
           "author": "inclusionAI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Agnes-3.1-Flash",
+          "author": "Agnes-AI",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -9679,14 +9655,26 @@
           "in_catalog": false
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-GGUF",
-          "author": "unsloth",
+          "name": "sam-3d-body-dinov3",
+          "author": "facebook",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "sam-3d-body-dinov3",
-          "author": "facebook",
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Muse-Glimmer-1.5-30B-GGUF",
+          "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -9697,10 +9685,28 @@
           "in_catalog": true
         },
         {
-          "name": "sam3",
-          "author": "facebook",
-          "source": "Hugging Face",
-          "in_catalog": false
+          "name": "Grok 5 (Low)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "Grok 5 (Medium)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "Grok 5 (High)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
+        },
+        {
+          "name": "Grok 5 (Max)",
+          "author": "",
+          "source": "Artificial Analysis",
+          "in_catalog": true
         },
         {
           "name": "Xing4.1-flash",
@@ -9749,52 +9755,12 @@
           "author": "",
           "source": "Artificial Analysis",
           "in_catalog": false
-        },
-        {
-          "name": "dfs-flash1 Methodology updated · 23 Dec Artificial Analysis",
-          "author": "",
-          "source": "Artificial Analysis",
-          "in_catalog": false
-        },
-        {
-          "name": "Kimi K3.2 Flash (Max)",
-          "author": "",
-          "source": "Artificial Analysis",
-          "in_catalog": true
-        },
-        {
-          "name": "Muse Ember 1.1 (High)",
-          "author": "",
-          "source": "Artificial Analysis",
-          "in_catalog": false
-        },
-        {
-          "name": "Muse Ember 1.1 (Xhigh)",
-          "author": "",
-          "source": "Artificial Analysis",
-          "in_catalog": false
         }
       ],
-      "auto_added": [
-        "Trae (ByteDance)"
-      ],
+      "auto_added": [],
       "candidates": [
         {
           "name": "Xing4.1-flash",
-          "author": "",
-          "source": "Artificial Analysis",
-          "url": "https://artificialanalysis.ai/",
-          "rank": null
-        },
-        {
-          "name": "dfs-flash1 Methodology updated · 23 Dec Artificial Analysis",
-          "author": "",
-          "source": "Artificial Analysis",
-          "url": "https://artificialanalysis.ai/",
-          "rank": null
-        },
-        {
-          "name": "Muse Ember 1.1",
           "author": "",
           "source": "Artificial Analysis",
           "url": "https://artificialanalysis.ai/",
@@ -9829,17 +9795,24 @@
           "rank": null
         },
         {
-          "name": "loyal-6gb",
-          "author": "LoyalAI",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-          "rank": null
-        },
-        {
           "name": "Agent-Venus-35BA3B",
           "author": "inclusionAI",
           "source": "Hugging Face",
           "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+          "rank": null
+        },
+        {
+          "name": "Agnes-3.1-Flash",
+          "author": "Agnes-AI",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+          "rank": null
+        },
+        {
+          "name": "loyal-6gb",
+          "author": "LoyalAI",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
           "rank": null
         }
       ]
