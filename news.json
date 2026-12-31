@@ -1,12 +1,75 @@
 {
-  "last_updated": "2026-12-30 23:38",
+  "last_updated": "2026-12-31 14:33",
   "news": [
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 785,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 277,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 57,
+      "category": "tool",
+      "hot": false
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 156,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 53,
+      "category": "platform",
+      "hot": false
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "date": "2026-12-30",
+      "score": 324,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "date": "2026-12-30",
+      "score": 1408,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "SpaceX used Anthropic AI to train Grok",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News",
       "date": "2026-12-30",
-      "score": 407,
+      "score": 542,
       "category": "model",
       "hot": true
     },
@@ -19,38 +82,11 @@
       "hot": true
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
       "source": "Hacker News",
       "date": "2026-12-30",
-      "score": 85,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "source": "Hacker News",
-      "date": "2026-12-30",
-      "score": 162,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
-      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-      "source": "Hacker News",
-      "date": "2026-12-30",
-      "score": 40,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "source": "Hacker News",
-      "date": "2026-12-30",
-      "score": 63,
+      "score": 131,
       "category": "model",
       "hot": false
     },
@@ -87,47 +123,11 @@
       "hot": false
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 721,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 595,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 1018,
-      "category": "model",
-      "hot": true
-    },
-    {
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 57,
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "url": "https://github.com/colombo-77/trapman",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 189,
+      "score": 196,
       "category": "model",
       "hot": false
     },
@@ -188,16 +188,16 @@
       "hot": false
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "date": "2026-12-28",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "date": "2026-12-28",
       "source": "The Verge",
       "category": "model",
@@ -341,13 +341,6 @@
       "hot": false
     },
     {
-      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
-      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
-      "date": "2026-12-28",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
       "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
       "date": "2026-12-28",
@@ -355,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
-      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
-      "date": "2026-12-27",
+      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
+      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -369,8 +362,15 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
+      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -383,22 +383,22 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
-      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
       "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
+      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
