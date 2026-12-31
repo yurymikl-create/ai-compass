@@ -233,8 +233,14 @@
         "from": "ok",
         "to": "unverified",
         "reason": "http-429"
+      },
+      {
+        "name": "Zhipu AI (GLM)",
+        "from": "ok",
+        "to": "unverified",
+        "reason": "timeout"
       }
     ]
   },
-  "updated_at": "2026-12-31T06:38:09Z"
+  "updated_at": "2026-12-31T13:10:11Z"
 }

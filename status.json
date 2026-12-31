@@ -6,7 +6,7 @@
     "unverified": 12
   },
   "fail_threshold": 2,
-  "generated_at": "2026-12-31T06:37:58Z",
+  "generated_at": "2026-12-31T13:07:29Z",
   "generated_by": "check_status.py",
   "note": "Lifecycle only. Access from Belarus lives in access_level/vpn in index.html and is not probed here.",
   "services": {
@@ -1346,13 +1346,13 @@
       "consecutive_failures": 0,
       "final_host": "apps.apple.com",
       "host": "apps.apple.com",
-      "http": 429,
-      "note_en": "The probe got a refusal from the US server, so the service could not be confirmed. That usually means the site blocks foreign IPs, not that it is gone.",
-      "note_ru": "Проверка получила отказ с сервера в США, поэтому сервис не подтверждён. Обычно это значит, что сайт блокирует зарубежные IP, а не что он закрыт.",
-      "probe": "forbidden",
-      "reason": "http-429",
+      "http": 200,
+      "note_en": "",
+      "note_ru": "",
+      "probe": "ok",
+      "reason": "ok",
       "source": "probe",
-      "state": "unverified",
+      "state": "ok",
       "url": "https://apps.apple.com/ua/app/veda-ai/id6764795240"
     },
     "Veo (Google)": {
@@ -1472,13 +1472,13 @@
       "consecutive_failures": 0,
       "final_host": "zhipuai.cn",
       "host": "zhipuai.cn",
-      "http": 200,
-      "note_en": "",
-      "note_ru": "",
-      "probe": "ok",
-      "reason": "ok",
+      "http": null,
+      "note_en": "One check failed because the server did not answer in time; not confirmed yet, so nothing is marked on the card.",
+      "note_ru": "Одна проверка не прошла: сервер не ответил вовремя. Пока не подтверждено, поэтому на карточке ничего не помечено.",
+      "probe": "unreachable",
+      "reason": "timeout",
       "source": "probe",
-      "state": "ok",
+      "state": "unverified",
       "url": "https://zhipuai.cn"
     },
     "v0 (Vercel)": {
