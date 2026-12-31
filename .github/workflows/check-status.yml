@@ -45,5 +45,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add status.json status-history.json
           git commit -m "chore(status): refresh status.json ($(date -u +%Y-%m-%d))"
+          # The test suite regenerates some derived files (e.g. novelties-report.md).
+          # Only status files belong in this commit, so drop anything else the
+          # pipeline dirtied before touching the remote.
+          git checkout -- .
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"

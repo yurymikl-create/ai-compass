@@ -416,10 +416,22 @@ function noveltiesReportTests() {
   if (existsSync(script)) {
     const comp = spawnSync('python3', ['-m', 'py_compile', script], { cwd: ROOT, encoding: 'utf8' });
     ok(g, 'build_novelty_report.py compiles', comp.status === 0, ((comp.stderr || '').trim().split('\n').slice(-1)[0]) || 'ok');
+    // The generator writes the report into the repo root. Pipelines run this
+    // suite right before committing and pulling (check-status.yml), so a
+    // regenerated report with a fresh date would leave the working tree dirty
+    // and make the following `git pull --rebase` die with "cannot pull with
+    // rebase: You have unstaged changes". Keep the pre-test file untouched.
+    const reportPath = path.join(ROOT, 'novelties-report.md');
+    const pristine = existsSync(reportPath) ? readFileSync(reportPath, 'utf8') : null;
     const run = spawnSync('python3', [script, '--days', '7'], { cwd: ROOT, encoding: 'utf8' });
     ok(g, 'build_novelty_report.py runs and writes the report',
-      run.status === 0 && existsSync(path.join(ROOT, 'novelties-report.md')),
+      run.status === 0 && existsSync(reportPath),
       (run.stdout || '').trim().split('\n').pop() || 'no output');
+    if (pristine !== null) {
+      writeFileSync(reportPath, pristine, 'utf8');
+    } else if (existsSync(reportPath)) {
+      unlinkSync(reportPath);
+    }
   }
 
   const workflow = path.join(ROOT, '.github', 'workflows', 'novelty-report.yml');
