@@ -1,57 +1,57 @@
 {
-  "last_updated": "2026-12-31 23:37",
+  "last_updated": "2027-01-01 14:58",
   "news": [
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 401,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 928,
+      "category": "model",
+      "hot": true
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 458,
+      "category": "model",
+      "hot": true
+    },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 438,
+      "score": 949,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 66,
+      "score": 146,
       "category": "model",
       "hot": false
     },
     {
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 297,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Unrequested \"safety\" changes by Claude",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 116,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 246,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 94,
+      "score": 50,
       "category": "model",
       "hot": false
     },
@@ -60,16 +60,7 @@
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 236,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 245,
+      "score": 274,
       "category": "model",
       "hot": false
     },
@@ -78,7 +69,16 @@
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 63,
+      "score": 204,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 65,
       "category": "model",
       "hot": false
     },
@@ -151,7 +151,7 @@
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
       "source": "Hacker News",
       "date": "2026-12-29",
-      "score": 126,
+      "score": 139,
       "category": "tool",
       "hot": true
     },
@@ -212,16 +212,16 @@
       "hot": false
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "date": "2026-12-28",
       "source": "The Verge",
       "category": "model",
       "hot": false
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "date": "2026-12-28",
       "source": "The Verge",
       "category": "model",
@@ -268,18 +268,18 @@
       "hot": false
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "date": "2026-12-27",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "date": "2026-12-27",
       "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "date": "2026-12-27",
+      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -341,13 +341,6 @@
       "hot": false
     },
     {
-      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
-      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
-      "date": "2026-12-28",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
       "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
       "date": "2026-12-28",
@@ -355,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
-      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
-      "date": "2026-12-27",
+      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
+      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -369,8 +362,15 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
+      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -383,22 +383,22 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
-      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
       "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
+      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
