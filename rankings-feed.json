@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 15:25",
+  "last_updated": "2027-01-01 16:11",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -194,12 +194,6 @@
       "in_catalog": false
     },
     {
-      "name": "Hy4.1-flash",
-      "author": "tencent",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "Agnes-3.1-Pro",
       "author": "Agnes-AI",
       "source": "Hugging Face",
@@ -210,6 +204,12 @@
       "author": "AtomicChat",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "Hy4.1-flash",
+      "author": "tencent",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "sam-3d-body-dinov3",
@@ -230,10 +230,10 @@
       "in_catalog": false
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "author": "meta-llama",
       "source": "Hugging Face",
-      "in_catalog": false
+      "in_catalog": true
     },
     {
       "name": "Grok 5 (Low)",
@@ -317,11 +317,6 @@
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
-    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
@@ -358,6 +353,11 @@
     },
     {
       "name": "neutts-mini-1",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "Neutrino-2",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     }
@@ -10021,12 +10021,6 @@
           "in_catalog": false
         },
         {
-          "name": "Hy4.1-flash",
-          "author": "tencent",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "Agnes-3.1-Pro",
           "author": "Agnes-AI",
           "source": "Hugging Face",
@@ -10037,6 +10031,12 @@
           "author": "AtomicChat",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "Hy4.1-flash",
+          "author": "tencent",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "sam-3d-body-dinov3",
@@ -10057,10 +10057,10 @@
           "in_catalog": false
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "Meta-Llama-3-8B-Instruct",
+          "author": "meta-llama",
           "source": "Hugging Face",
-          "in_catalog": false
+          "in_catalog": true
         },
         {
           "name": "Grok 5 (Low)",
