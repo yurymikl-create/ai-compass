@@ -1,86 +1,103 @@
 {
-  "last_updated": "2027-01-01 14:58",
+  "last_updated": "2027-01-01 23:38",
   "news": [
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 401,
+      "date": "2027-01-01",
+      "score": 362,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
       "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 928,
+      "date": "2027-01-01",
+      "score": 66,
       "category": "model",
-      "hot": true
+      "hot": false
     },
     {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
       "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 458,
+      "date": "2027-01-01",
+      "score": 78,
       "category": "model",
-      "hot": true
+      "hot": false
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 97,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 52,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 236,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 260,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 91,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 84,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "date": "2027-01-01",
+      "source": "The Verge",
+      "category": "model",
+      "hot": false
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 949,
+      "score": 1072,
       "category": "model",
       "hot": true
-    },
-    {
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 146,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 50,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 274,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 204,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-31",
-      "score": 65,
-      "category": "model",
-      "hot": false
     },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -95,6 +112,14 @@
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "date": "2026-12-31",
       "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-31",
+      "source": "Hugging Face",
       "category": "model",
       "hot": false
     },
@@ -137,23 +162,6 @@
       "source": "TechCrunch AI",
       "category": "model",
       "hot": false
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "date": "2026-12-30",
-      "source": "Hugging Face",
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "source": "Hacker News",
-      "date": "2026-12-29",
-      "score": 139,
-      "category": "tool",
-      "hot": true
     },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -220,14 +228,6 @@
       "hot": false
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "date": "2026-12-28",
-      "source": "The Verge",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "date": "2026-12-28",
@@ -268,18 +268,18 @@
       "hot": false
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "date": "2026-12-27",
-      "source": "Google DeepMind",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "date": "2026-12-27",
       "source": "TechCrunch AI",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27",
+      "source": "Google DeepMind",
       "category": "model",
       "hot": false
     },
@@ -341,13 +341,6 @@
       "hot": false
     },
     {
-      "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
-      "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
-      "date": "2026-12-28",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
       "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
       "date": "2026-12-28",
@@ -355,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
-      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
-      "date": "2026-12-27",
+      "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
+      "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -369,8 +362,15 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Роботы с ИИ становятся партнерами для тренировок теннисистов на корте",
+      "url": "https://belta.by/tech/view/roboty-s-ii-stanovjatsja-partnerami-dlja-trenirovok-tennisistov-na-korte-817445-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -383,22 +383,22 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
-      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
       "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
+      "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
