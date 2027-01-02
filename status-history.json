@@ -278,7 +278,45 @@
         "to": "unverified",
         "reason": "timeout"
       }
+    ],
+    "2027-01-02": [
+      {
+        "name": "Poe",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      },
+      {
+        "name": "ProxyAPI",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      },
+      {
+        "name": "SourceCraft (Яндекс)",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      },
+      {
+        "name": "VseGPT",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      },
+      {
+        "name": "Yandex AI Studio",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      },
+      {
+        "name": "МТС PomogAI",
+        "from": "unverified",
+        "to": "ok",
+        "reason": "ok"
+      }
     ]
   },
-  "updated_at": "2027-01-01T13:41:06Z"
+  "updated_at": "2027-01-02T12:17:51Z"
 }
