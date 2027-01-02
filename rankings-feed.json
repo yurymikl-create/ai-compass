@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 00:14",
+  "last_updated": "2027-01-02 14:05",
   "top": [
     {
       "name": "DeepSeek V4.1 Flash",
@@ -92,22 +92,28 @@
       "in_catalog": false
     },
     {
-      "name": "Neutrino-2",
-      "author": "FermionResearch",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Qwen4-35B-A3B-GGUF",
       "author": "unsloth",
       "source": "Hugging Face",
       "in_catalog": true
     },
     {
+      "name": "Neutrino-2",
+      "author": "FermionResearch",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
       "name": "Muse-Glimmer-1.5-30B",
       "author": "meta-models",
       "source": "Hugging Face",
       "in_catalog": true
+    },
+    {
+      "name": "River-1-Base",
+      "author": "riverai-org",
+      "source": "Hugging Face",
+      "in_catalog": false
     },
     {
       "name": "LTX-2.5",
@@ -128,8 +134,8 @@
       "in_catalog": true
     },
     {
-      "name": "River-1-Base",
-      "author": "riverai-org",
+      "name": "stem-fission",
+      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -140,37 +146,19 @@
       "in_catalog": true
     },
     {
-      "name": "stem-fission",
-      "author": "facebook",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Ling-3.3-flash",
-      "author": "inclusionAI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
       "name": "Agnes-3.1-Flash",
       "author": "Agnes-AI",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "author": "nvidia",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
-      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": true
-    },
-    {
       "name": "Ajax-9B-GGUF",
+      "author": "pewdsiepie",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "Ajax-9B",
       "author": "pewdsiepie",
       "source": "Hugging Face",
       "in_catalog": false
@@ -182,10 +170,22 @@
       "in_catalog": false
     },
     {
-      "name": "flux-3-image-klein-comfy",
-      "author": "black-forest-labs",
+      "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+      "author": "AtomicChat",
+      "source": "Hugging Face",
+      "in_catalog": true
+    },
+    {
+      "name": "Agnes-3.1-Pro",
+      "author": "Agnes-AI",
       "source": "Hugging Face",
       "in_catalog": false
+    },
+    {
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "author": "nvidia",
+      "source": "Hugging Face",
+      "in_catalog": true
     },
     {
       "name": "mobius-1-flash",
@@ -194,8 +194,14 @@
       "in_catalog": false
     },
     {
-      "name": "Agnes-3.1-Pro",
-      "author": "Agnes-AI",
+      "name": "Ling-3.3-flash",
+      "author": "inclusionAI",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "flux-3-image-klein-comfy",
+      "author": "black-forest-labs",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -206,14 +212,20 @@
       "in_catalog": true
     },
     {
-      "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-      "author": "ISTA-DASLab",
+      "name": "sam-3d-body-dinov3",
+      "author": "facebook",
       "source": "Hugging Face",
       "in_catalog": false
     },
     {
-      "name": "sam-3d-body-dinov3",
-      "author": "facebook",
+      "name": "DreamLite2",
+      "author": "ByteDance",
+      "source": "Hugging Face",
+      "in_catalog": false
+    },
+    {
+      "name": "MAGI-2-ComfyUI",
+      "author": "Alissonerdx",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -224,20 +236,8 @@
       "in_catalog": true
     },
     {
-      "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "author": "AtomicChat",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "Agent-Venus-35BA3B",
-      "author": "inclusionAI",
-      "source": "Hugging Face",
-      "in_catalog": false
-    },
-    {
-      "name": "MAGI-2-ComfyUI",
-      "author": "Alissonerdx",
+      "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "author": "ISTA-DASLab",
       "source": "Hugging Face",
       "in_catalog": false
     },
@@ -318,11 +318,6 @@
   "auto_added_details": [],
   "auto_add_skipped": [
     {
-      "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "source": "Hugging Face",
-      "reason": "unknown vendor country or model type"
-    },
-    {
       "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
@@ -348,12 +343,17 @@
       "reason": "unknown vendor country or model type"
     },
     {
-      "name": "sam-3d-body-dinov3",
+      "name": "Ajax-9B-GGUF",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     },
     {
       "name": "neutts-mini-1",
+      "source": "Hugging Face",
+      "reason": "unknown vendor country or model type"
+    },
+    {
+      "name": "sam-3d-body-dinov3",
       "source": "Hugging Face",
       "reason": "unknown vendor country or model type"
     },
@@ -405,17 +405,17 @@
       "rank": null
     },
     {
-      "name": "Ling-3.3-flash",
-      "author": "inclusionAI",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "rank": null
-    },
-    {
       "name": "Agnes-3.1-Flash",
       "author": "Agnes-AI",
       "source": "Hugging Face",
       "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "rank": null
+    },
+    {
+      "name": "Ajax-9B",
+      "author": "pewdsiepie",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
       "rank": null
     },
     {
@@ -426,10 +426,17 @@
       "rank": null
     },
     {
-      "name": "Agent-Venus-35BA3B",
+      "name": "Ling-3.3-flash",
       "author": "inclusionAI",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "rank": null
+    },
+    {
+      "name": "DreamLite2",
+      "author": "ByteDance",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/ByteDance/DreamLite2",
       "rank": null
     },
     {
@@ -10309,22 +10316,28 @@
           "in_catalog": false
         },
         {
-          "name": "Neutrino-2",
-          "author": "FermionResearch",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "Qwen4-35B-A3B-GGUF",
           "author": "unsloth",
           "source": "Hugging Face",
           "in_catalog": true
         },
         {
+          "name": "Neutrino-2",
+          "author": "FermionResearch",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
           "name": "Muse-Glimmer-1.5-30B",
           "author": "meta-models",
           "source": "Hugging Face",
           "in_catalog": true
+        },
+        {
+          "name": "River-1-Base",
+          "author": "riverai-org",
+          "source": "Hugging Face",
+          "in_catalog": false
         },
         {
           "name": "LTX-2.5",
@@ -10345,8 +10358,8 @@
           "in_catalog": true
         },
         {
-          "name": "River-1-Base",
-          "author": "riverai-org",
+          "name": "stem-fission",
+          "author": "facebook",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -10357,37 +10370,19 @@
           "in_catalog": true
         },
         {
-          "name": "stem-fission",
-          "author": "facebook",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Ling-3.3-flash",
-          "author": "inclusionAI",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
           "name": "Agnes-3.1-Flash",
           "author": "Agnes-AI",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-          "author": "nvidia",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
-          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-          "author": "AtomicChat",
-          "source": "Hugging Face",
-          "in_catalog": true
-        },
-        {
           "name": "Ajax-9B-GGUF",
+          "author": "pewdsiepie",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "Ajax-9B",
           "author": "pewdsiepie",
           "source": "Hugging Face",
           "in_catalog": false
@@ -10399,10 +10394,22 @@
           "in_catalog": false
         },
         {
-          "name": "flux-3-image-klein-comfy",
-          "author": "black-forest-labs",
+          "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+          "author": "AtomicChat",
+          "source": "Hugging Face",
+          "in_catalog": true
+        },
+        {
+          "name": "Agnes-3.1-Pro",
+          "author": "Agnes-AI",
           "source": "Hugging Face",
           "in_catalog": false
+        },
+        {
+          "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "author": "nvidia",
+          "source": "Hugging Face",
+          "in_catalog": true
         },
         {
           "name": "mobius-1-flash",
@@ -10411,8 +10418,14 @@
           "in_catalog": false
         },
         {
-          "name": "Agnes-3.1-Pro",
-          "author": "Agnes-AI",
+          "name": "Ling-3.3-flash",
+          "author": "inclusionAI",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "flux-3-image-klein-comfy",
+          "author": "black-forest-labs",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -10423,14 +10436,20 @@
           "in_catalog": true
         },
         {
-          "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-          "author": "ISTA-DASLab",
+          "name": "sam-3d-body-dinov3",
+          "author": "facebook",
           "source": "Hugging Face",
           "in_catalog": false
         },
         {
-          "name": "sam-3d-body-dinov3",
-          "author": "facebook",
+          "name": "DreamLite2",
+          "author": "ByteDance",
+          "source": "Hugging Face",
+          "in_catalog": false
+        },
+        {
+          "name": "MAGI-2-ComfyUI",
+          "author": "Alissonerdx",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -10441,20 +10460,8 @@
           "in_catalog": true
         },
         {
-          "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-          "author": "AtomicChat",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "Agent-Venus-35BA3B",
-          "author": "inclusionAI",
-          "source": "Hugging Face",
-          "in_catalog": false
-        },
-        {
-          "name": "MAGI-2-ComfyUI",
-          "author": "Alissonerdx",
+          "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+          "author": "ISTA-DASLab",
           "source": "Hugging Face",
           "in_catalog": false
         },
@@ -10569,17 +10576,17 @@
           "rank": null
         },
         {
-          "name": "Ling-3.3-flash",
-          "author": "inclusionAI",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-          "rank": null
-        },
-        {
           "name": "Agnes-3.1-Flash",
           "author": "Agnes-AI",
           "source": "Hugging Face",
           "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+          "rank": null
+        },
+        {
+          "name": "Ajax-9B",
+          "author": "pewdsiepie",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
           "rank": null
         },
         {
@@ -10590,10 +10597,17 @@
           "rank": null
         },
         {
-          "name": "Agent-Venus-35BA3B",
+          "name": "Ling-3.3-flash",
           "author": "inclusionAI",
           "source": "Hugging Face",
-          "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "rank": null
+        },
+        {
+          "name": "DreamLite2",
+          "author": "ByteDance",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/ByteDance/DreamLite2",
           "rank": null
         },
         {
