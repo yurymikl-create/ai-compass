@@ -1,27 +1,54 @@
 {
-  "last_updated": "2027-01-01 23:38",
+  "last_updated": "2027-01-02 13:45",
   "news": [
     {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "Hacker News",
       "date": "2027-01-01",
-      "score": 362,
+      "score": 327,
       "category": "model",
       "hot": true
     },
     {
-      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
-      "url": "https://opengamemaster.com/",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
       "source": "Hacker News",
       "date": "2027-01-01",
-      "score": 66,
+      "score": 420,
       "category": "model",
-      "hot": false
+      "hot": true
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 627,
+      "category": "model",
+      "hot": true
     },
     {
       "title": "DINO.mp4: A tiny vision model compiled to H.264",
       "url": "https://github.com/dimentary/dino-mp4",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 90,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "source": "Hacker News",
+      "date": "2027-01-01",
+      "score": 67,
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
       "source": "Hacker News",
       "date": "2027-01-01",
       "score": 78,
@@ -33,34 +60,7 @@
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "source": "Hacker News",
       "date": "2027-01-01",
-      "score": 97,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Fil-C's Legacy Capability Models",
-      "url": "https://fil-c.org/legacy_capability_models",
-      "source": "Hacker News",
-      "date": "2027-01-01",
-      "score": 52,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "Hacker News",
-      "date": "2027-01-01",
-      "score": 236,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "source": "Hacker News",
-      "date": "2027-01-01",
-      "score": 260,
+      "score": 117,
       "category": "model",
       "hot": false
     },
@@ -69,16 +69,7 @@
       "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News",
       "date": "2027-01-01",
-      "score": 91,
-      "category": "model",
-      "hot": false
-    },
-    {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "Hacker News",
-      "date": "2027-01-01",
-      "score": 84,
+      "score": 266,
       "category": "model",
       "hot": false
     },
@@ -91,11 +82,20 @@
       "hot": false
     },
     {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "date": "2026-12-31",
+      "score": 970,
+      "category": "model",
+      "hot": true
+    },
+    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
       "date": "2026-12-31",
-      "score": 1072,
+      "score": 1130,
       "category": "model",
       "hot": true
     },
@@ -268,18 +268,18 @@
       "hot": false
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "date": "2026-12-27",
-      "source": "TechCrunch AI",
-      "category": "model",
-      "hot": false
-    },
-    {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "date": "2026-12-27",
       "source": "Google DeepMind",
+      "category": "model",
+      "hot": false
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "date": "2026-12-27",
+      "source": "TechCrunch AI",
       "category": "model",
       "hot": false
     },
@@ -341,13 +341,6 @@
       "hot": false
     },
     {
-      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
-      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
-      "date": "2026-12-28",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
       "title": "Суды в Германии завалены написанными ИИ жалобами и исками - Bild",
       "url": "https://belta.by/world/view/sudy-v-germanii-zavaleny-napisannymi-ii-zhalobami-i-iskami-bild-817583-2026/",
       "date": "2026-12-28",
@@ -355,9 +348,9 @@
       "hot": false
     },
     {
-      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
-      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
-      "date": "2026-12-27",
+      "title": "Персональная ответственность и эффективность госуправления: принято постановление Совмина",
+      "url": "https://belta.by/economics/view/personalnaja-otvetstvennost-i-effektivnost-gosupravlenija-prinjato-postanovlenie-sovmina-817571-2026/",
+      "date": "2026-12-28",
       "source": "БелТА",
       "hot": false
     },
@@ -369,8 +362,15 @@
       "hot": false
     },
     {
-      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
-      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
+      "title": "Американцы стали активнее покупать оружие из-за страха перед выходом ИИ из-под контроля - СМИ",
+      "url": "https://belta.by/world/view/amerikantsy-stali-aktivnee-pokupat-oruzhie-iz-za-straha-pered-vyhodom-ii-iz-pod-kontrolja-smi-817422-2026/",
+      "date": "2026-12-27",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
+      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
       "date": "2026-12-25",
       "source": "БелТА",
       "hot": false
@@ -383,22 +383,22 @@
       "hot": false
     },
     {
-      "title": "Папа Римский в рождественском послании призвал человечество осознать опасность ИИ",
-      "url": "https://belta.by/world/view/papa-rimskij-v-rozhdestvenskom-poslanii-prizval-chelovechestvo-osoznat-opasnost-ii-817290-2026/",
+      "title": "Капибары, ИИ-актеры и спецэффекты. Музыкальную сказку \"Тайна Снежной Капибары\" представили в Минске",
+      "url": "https://belta.by/culture/view/kapibary-ii-aktery-i-spetseffekty-muzykalnuju-skazku-tajna-snezhnoj-kapibary-predstavili-v-minske-817284-2026/",
       "date": "2026-12-25",
-      "source": "БелТА",
-      "hot": false
-    },
-    {
-      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
-      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
-      "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
     },
     {
       "title": "Может ли ИИ создать универсальное лекарство от рака? Ответил эксперт",
       "url": "https://belta.by/society/view/mozhet-li-ii-sozdat-universalnoe-lekarstvo-ot-raka-otvetil-ekspert-817242-2026/",
+      "date": "2026-12-24",
+      "source": "БелТА",
+      "hot": false
+    },
+    {
+      "title": "Трамп намерен подписать закон об ужесточении контроля за экспортом чипов для ИИ",
+      "url": "https://belta.by/world/view/tramp-nameren-podpisat-zakon-ob-uzhestochenii-kontrolja-za-eksportom-chipov-dlja-ii-817237-2026/",
       "date": "2026-12-24",
       "source": "БелТА",
       "hot": false
